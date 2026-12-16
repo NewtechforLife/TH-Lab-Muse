@@ -1,0 +1,627 @@
+{
+ "nampt": {
+  "rows": [
+   {
+    "slug": "atorvastatin",
+    "name": "atorvastatin",
+    "vina": -9.368,
+    "vinardo": -5.598,
+    "mmgbsa": -70.5,
+    "vina_rank": 9,
+    "vinardo_rank": 5,
+    "mmgbsa_rank": 1
+   },
+   {
+    "slug": "cb30865",
+    "name": "CB30865",
+    "vina": -9.911,
+    "vinardo": -5.71,
+    "mmgbsa": -39.64,
+    "vina_rank": 4,
+    "vinardo_rank": 4,
+    "mmgbsa_rank": 2
+   },
+   {
+    "slug": "gne-618",
+    "name": "GNE-618",
+    "vina": -9.61,
+    "vinardo": -5.517,
+    "mmgbsa": -7.28,
+    "vina_rank": 7,
+    "vinardo_rank": 7,
+    "mmgbsa_rank": 11
+   },
+   {
+    "slug": "kpt-9274",
+    "name": "KPT-9274",
+    "vina": -11.039,
+    "vinardo": -5.417,
+    "mmgbsa": -25.44,
+    "vina_rank": 1,
+    "vinardo_rank": 8,
+    "mmgbsa_rank": 6
+   },
+   {
+    "slug": "losartan",
+    "name": "losartan",
+    "vina": -9.419,
+    "vinardo": -6.438,
+    "mmgbsa": -26.65,
+    "vina_rank": 8,
+    "vinardo_rank": 1,
+    "mmgbsa_rank": 5
+   },
+   {
+    "slug": "nat",
+    "name": "NAT",
+    "vina": -8.2,
+    "vinardo": -4.674,
+    "mmgbsa": -20.38,
+    "vina_rank": 11,
+    "vinardo_rank": 10,
+    "mmgbsa_rank": 8
+   },
+   {
+    "slug": "np-a1-r",
+    "name": "NP-A1-R",
+    "vina": -10.05,
+    "vinardo": -5.972,
+    "mmgbsa": -29.98,
+    "vina_rank": 3,
+    "vinardo_rank": 3,
+    "mmgbsa_rank": 4
+   },
+   {
+    "slug": "sbi-797812",
+    "name": "SBI-797812",
+    "vina": -8.754,
+    "vinardo": -4.357,
+    "mmgbsa": -12.35,
+    "vina_rank": 10,
+    "vinardo_rank": 11,
+    "mmgbsa_rank": 10
+   },
+   {
+    "slug": "srt1720",
+    "name": "SRT1720",
+    "vina": -10.197,
+    "vinardo": -5.579,
+    "mmgbsa": -39.52,
+    "vina_rank": 2,
+    "vinardo_rank": 6,
+    "mmgbsa_rank": 3
+   },
+   {
+    "slug": "stf-118804",
+    "name": "STF-118804",
+    "vina": -9.67,
+    "vinardo": -6.318,
+    "mmgbsa": -19.01,
+    "vina_rank": 6,
+    "vinardo_rank": 2,
+    "mmgbsa_rank": 9
+   },
+   {
+    "slug": "ursolic_acid",
+    "name": "ursolic acid",
+    "vina": -9.801,
+    "vinardo": -5.254,
+    "mmgbsa": -22.39,
+    "vina_rank": 5,
+    "vinardo_rank": 9,
+    "mmgbsa_rank": 7
+   }
+  ],
+  "spearman": {
+   "vina_mmgbsa": 0.355,
+   "vinardo_mmgbsa": 0.436,
+   "vina_vinardo": 0.255
+  },
+  "consensus_top5": [
+   "cb30865",
+   "np-a1-r"
+  ]
+ },
+ "mtor": {
+  "rows": [
+   {
+    "slug": "azd8055",
+    "name": "AZD8055",
+    "vina": -9.523,
+    "vinardo": -5.438,
+    "mmgbsa": -40.31,
+    "vina_rank": 6,
+    "vinardo_rank": 11,
+    "mmgbsa_rank": 3
+   },
+   {
+    "slug": "bez235",
+    "name": "BEZ235",
+    "vina": -11.456,
+    "vinardo": -7.915,
+    "mmgbsa": -32.41,
+    "vina_rank": 1,
+    "vinardo_rank": 1,
+    "mmgbsa_rank": 8
+   },
+   {
+    "slug": "dasatinib",
+    "name": "dasatinib",
+    "vina": -9.022,
+    "vinardo": -6.338,
+    "mmgbsa": -44.08,
+    "vina_rank": 9,
+    "vinardo_rank": 4,
+    "mmgbsa_rank": 2
+   },
+   {
+    "slug": "genistein",
+    "name": "genistein",
+    "vina": -8.626,
+    "vinardo": -6.744,
+    "mmgbsa": -63.9,
+    "vina_rank": 12,
+    "vinardo_rank": 2,
+    "mmgbsa_rank": 1
+   },
+   {
+    "slug": "navitoclax",
+    "name": "navitoclax",
+    "vina": -8.866,
+    "vinardo": -4.749,
+    "mmgbsa": -20.44,
+    "vina_rank": 10,
+    "vinardo_rank": 12,
+    "mmgbsa_rank": 11
+   },
+   {
+    "slug": "pi-103",
+    "name": "PI-103",
+    "vina": -9.089,
+    "vinardo": -5.783,
+    "mmgbsa": -36.66,
+    "vina_rank": 8,
+    "vinardo_rank": 7,
+    "mmgbsa_rank": 5
+   },
+   {
+    "slug": "pp242",
+    "name": "PP242",
+    "vina": -8.824,
+    "vinardo": -6.13,
+    "mmgbsa": -28.36,
+    "vina_rank": 11,
+    "vinardo_rank": 5,
+    "mmgbsa_rank": 10
+   },
+   {
+    "slug": "srt1720",
+    "name": "SRT1720",
+    "vina": -10.051,
+    "vinardo": -5.505,
+    "mmgbsa": -35.15,
+    "vina_rank": 4,
+    "vinardo_rank": 9,
+    "mmgbsa_rank": 7
+   },
+   {
+    "slug": "torin1",
+    "name": "Torin1",
+    "vina": -10.503,
+    "vinardo": -5.942,
+    "mmgbsa": -35.29,
+    "vina_rank": 2,
+    "vinardo_rank": 6,
+    "mmgbsa_rank": 6
+   },
+   {
+    "slug": "torin2",
+    "name": "Torin2",
+    "vina": -10.113,
+    "vinardo": -6.668,
+    "mmgbsa": -18.75,
+    "vina_rank": 3,
+    "vinardo_rank": 3,
+    "mmgbsa_rank": 12
+   },
+   {
+    "slug": "vistusertib",
+    "name": "Vistusertib",
+    "vina": -9.592,
+    "vinardo": -5.489,
+    "mmgbsa": -28.43,
+    "vina_rank": 5,
+    "vinardo_rank": 10,
+    "mmgbsa_rank": 9
+   },
+   {
+    "slug": "wye-354",
+    "name": "WYE-354",
+    "vina": -9.467,
+    "vinardo": -5.755,
+    "mmgbsa": -38.51,
+    "vina_rank": 7,
+    "vinardo_rank": 8,
+    "mmgbsa_rank": 4
+   }
+  ],
+  "spearman": {
+   "vina_mmgbsa": -0.294,
+   "vinardo_mmgbsa": 0.126,
+   "vina_vinardo": 0.098
+  },
+  "consensus_top5": []
+ },
+ "bclxl": {
+  "rows": [
+   {
+    "slug": "a-1155463",
+    "name": "A-1155463",
+    "vina": -13.404,
+    "vinardo": -9.869,
+    "mmgbsa": -74.7,
+    "vina_rank": 1,
+    "vinardo_rank": 1,
+    "mmgbsa_rank": 1,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "a-1331852",
+    "name": "A-1331852",
+    "vina": -11.382,
+    "vinardo": -8.501,
+    "mmgbsa": -43.55,
+    "vina_rank": 4,
+    "vinardo_rank": 4,
+    "mmgbsa_rank": 7,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "apigenin",
+    "name": "apigenin",
+    "vina": -10.063,
+    "vinardo": -7.709,
+    "mmgbsa": -19.86,
+    "vina_rank": 8,
+    "vinardo_rank": 7,
+    "mmgbsa_rank": 10,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "dasatinib",
+    "name": "dasatinib",
+    "vina": -9.986,
+    "vinardo": -6.801,
+    "mmgbsa": -55.13,
+    "vina_rank": 9,
+    "vinardo_rank": 10,
+    "mmgbsa_rank": 5,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "losartan",
+    "name": "losartan",
+    "vina": -10.311,
+    "vinardo": -8.759,
+    "mmgbsa": -34.8,
+    "vina_rank": 6,
+    "vinardo_rank": 3,
+    "mmgbsa_rank": 8,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "navitoclax",
+    "name": "navitoclax",
+    "vina": -10.393,
+    "vinardo": -7.41,
+    "mmgbsa": -54.67,
+    "vina_rank": 5,
+    "vinardo_rank": 9,
+    "mmgbsa_rank": 6,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "nordihydroguaiaretic_acid",
+    "name": "nordihydroguaiaretic acid",
+    "vina": -10.194,
+    "vinardo": -8.174,
+    "mmgbsa": -60.99,
+    "vina_rank": 7,
+    "vinardo_rank": 5,
+    "mmgbsa_rank": 3,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "pioglitazone",
+    "name": "pioglitazone",
+    "vina": -9.706,
+    "vinardo": -7.625,
+    "mmgbsa": -32.48,
+    "vina_rank": 10,
+    "vinardo_rank": 8,
+    "mmgbsa_rank": 9,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "venetoclax",
+    "name": "venetoclax",
+    "vina": -12.005,
+    "vinardo": -8.024,
+    "mmgbsa": -56.36,
+    "vina_rank": 3,
+    "vinardo_rank": 6,
+    "mmgbsa_rank": 4,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "wehi-539",
+    "name": "WEHI-539",
+    "vina": -12.303,
+    "vinardo": -9.287,
+    "mmgbsa": -67.97,
+    "vina_rank": 2,
+    "vinardo_rank": 2,
+    "mmgbsa_rank": 2,
+    "mmgbsa_outlier": false
+   }
+  ],
+  "spearman": {
+   "vina_mmgbsa": 0.685,
+   "vinardo_mmgbsa": 0.479,
+   "vina_vinardo": 0.733
+  },
+  "consensus_top5": [
+   "a-1155463",
+   "wehi-539"
+  ],
+  "mmgbsa_outliers": []
+ },
+ "sirt1": {
+  "rows": [
+   {
+    "slug": "17alpha-estradiol",
+    "name": "17alpha-estradiol",
+    "vina": -5.782,
+    "vinardo": -4.891,
+    "mmgbsa": -11.49,
+    "vina_rank": 8,
+    "vinardo_rank": 2,
+    "mmgbsa_rank": 10,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "4tq",
+    "name": "4TQ",
+    "vina": -7.16,
+    "vinardo": -5.398,
+    "mmgbsa": -23.98,
+    "vina_rank": 1,
+    "vinardo_rank": 1,
+    "mmgbsa_rank": 6,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "dasatinib",
+    "name": "dasatinib",
+    "vina": -5.782,
+    "vinardo": -4.249,
+    "mmgbsa": -27.14,
+    "vina_rank": 9,
+    "vinardo_rank": 8,
+    "mmgbsa_rank": 2,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "dehydroepiandrosterone",
+    "name": "dehydroepiandrosterone",
+    "vina": -5.851,
+    "vinardo": -4.713,
+    "mmgbsa": -11.68,
+    "vina_rank": 6,
+    "vinardo_rank": 4,
+    "mmgbsa_rank": 9,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "navitoclax",
+    "name": "navitoclax",
+    "vina": -6.077,
+    "vinardo": -4.019,
+    "mmgbsa": -16.05,
+    "vina_rank": 5,
+    "vinardo_rank": 10,
+    "mmgbsa_rank": 8,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "simvastatin",
+    "name": "simvastatin",
+    "vina": -5.459,
+    "vinardo": -4.527,
+    "mmgbsa": -26.91,
+    "vina_rank": 10,
+    "vinardo_rank": 7,
+    "mmgbsa_rank": 3,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "srt1720",
+    "name": "SRT1720",
+    "vina": -6.363,
+    "vinardo": -4.622,
+    "mmgbsa": -28.22,
+    "vina_rank": 2,
+    "vinardo_rank": 5,
+    "mmgbsa_rank": 1,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "srt2104",
+    "name": "SRT2104",
+    "vina": -5.85,
+    "vinardo": -4.112,
+    "mmgbsa": -26.08,
+    "vina_rank": 7,
+    "vinardo_rank": 9,
+    "mmgbsa_rank": 4,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "srt2183",
+    "name": "SRT2183",
+    "vina": -6.239,
+    "vinardo": -4.584,
+    "mmgbsa": -25.26,
+    "vina_rank": 4,
+    "vinardo_rank": 6,
+    "mmgbsa_rank": 5,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "ursolic_acid",
+    "name": "ursolic acid",
+    "vina": -6.307,
+    "vinardo": -4.829,
+    "mmgbsa": -18.1,
+    "vina_rank": 3,
+    "vinardo_rank": 3,
+    "mmgbsa_rank": 7,
+    "mmgbsa_outlier": false
+   }
+  ],
+  "spearman": {
+   "vina_mmgbsa": 0.006,
+   "vinardo_mmgbsa": -0.382,
+   "vina_vinardo": 0.407
+  },
+  "consensus_top5": [
+   "srt1720"
+  ],
+  "mmgbsa_outliers": []
+ },
+ "ampk": {
+  "rows": [
+   {
+    "slug": "17alpha-estradiol",
+    "name": "17alpha-estradiol",
+    "vina": -8.618,
+    "vinardo": -5.847,
+    "mmgbsa": -16.8,
+    "vina_rank": 7,
+    "vinardo_rank": 7,
+    "mmgbsa_rank": 8,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "a-769662",
+    "name": "A-769662",
+    "vina": -9.414,
+    "vinardo": -6.508,
+    "mmgbsa": -16.9,
+    "vina_rank": 4,
+    "vinardo_rank": 4,
+    "mmgbsa_rank": 7,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "apigenin",
+    "name": "apigenin",
+    "vina": -8.365,
+    "vinardo": -5.851,
+    "mmgbsa": -7.51,
+    "vina_rank": 8,
+    "vinardo_rank": 6,
+    "mmgbsa_rank": 10,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "compound_991",
+    "name": "compound 991",
+    "vina": -11.026,
+    "vinardo": -8.582,
+    "mmgbsa": -47.2,
+    "vina_rank": 1,
+    "vinardo_rank": 1,
+    "mmgbsa_rank": 1,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "dasatinib",
+    "name": "dasatinib",
+    "vina": -8.686,
+    "vinardo": -5.567,
+    "mmgbsa": -47.19,
+    "vina_rank": 6,
+    "vinardo_rank": 9,
+    "mmgbsa_rank": 2,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "genistein",
+    "name": "genistein",
+    "vina": -8.123,
+    "vinardo": -6.08,
+    "mmgbsa": -8.93,
+    "vina_rank": 9,
+    "vinardo_rank": 5,
+    "mmgbsa_rank": 9,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "mk-8722",
+    "name": "MK-8722",
+    "vina": -10.91,
+    "vinardo": -7.662,
+    "mmgbsa": -36.34,
+    "vina_rank": 2,
+    "vinardo_rank": 2,
+    "mmgbsa_rank": 4,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "navitoclax",
+    "name": "navitoclax",
+    "vina": -8.089,
+    "vinardo": -5.42,
+    "mmgbsa": -22.11,
+    "vina_rank": 10,
+    "vinardo_rank": 10,
+    "mmgbsa_rank": 5,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "pf-739",
+    "name": "PF-739",
+    "vina": -10.181,
+    "vinardo": -7.279,
+    "mmgbsa": -40.78,
+    "vina_rank": 3,
+    "vinardo_rank": 3,
+    "mmgbsa_rank": 3,
+    "mmgbsa_outlier": false
+   },
+   {
+    "slug": "srt1720",
+    "name": "SRT1720",
+    "vina": -8.998,
+    "vinardo": -5.706,
+    "mmgbsa": -21.24,
+    "vina_rank": 5,
+    "vinardo_rank": 8,
+    "mmgbsa_rank": 6,
+    "mmgbsa_outlier": false
+   }
+  ],
+  "spearman": {
+   "vina_mmgbsa": 0.636,
+   "vinardo_mmgbsa": 0.248,
+   "vina_vinardo": 0.77
+  },
+  "consensus_top5": [
+   "compound_991",
+   "mk-8722",
+   "pf-739"
+  ],
+  "mmgbsa_outliers": []
+ }
+}

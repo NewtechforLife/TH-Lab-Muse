@@ -1,0 +1,436 @@
+{
+  "bclxl:netarsudil": {
+    "netarsudil_conf01": {
+      "status": "ok",
+      "top_affinity": -12.343,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf02": {
+      "status": "ok",
+      "top_affinity": -12.506,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf03": {
+      "status": "ok",
+      "top_affinity": -12.256,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf04": {
+      "status": "ok",
+      "top_affinity": -12.485,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf05": {
+      "status": "ok",
+      "top_affinity": -12.274,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf06": {
+      "status": "ok",
+      "top_affinity": -12.436,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf07": {
+      "status": "ok",
+      "top_affinity": -12.376,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf08": {
+      "status": "ok",
+      "top_affinity": -12.495,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf09": {
+      "status": "ok",
+      "top_affinity": -12.403,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "netarsudil_conf10": {
+      "status": "ok",
+      "top_affinity": -12.371,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "bclxl:pranlukast": {
+    "pranlukast_conf01": {
+      "status": "ok",
+      "top_affinity": -11.717,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf02": {
+      "status": "ok",
+      "top_affinity": -11.589,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf03": {
+      "status": "ok",
+      "top_affinity": -11.668,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf04": {
+      "status": "ok",
+      "top_affinity": -11.695,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf05": {
+      "status": "ok",
+      "top_affinity": -11.591,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf06": {
+      "status": "ok",
+      "top_affinity": -11.574,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf07": {
+      "status": "ok",
+      "top_affinity": -11.608,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf08": {
+      "status": "ok",
+      "top_affinity": -11.637,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "pranlukast_conf09": {
+      "status": "ok",
+      "top_affinity": -11.529,
+      "n_poses": 9,
+      "seconds": 74.1
+    },
+    "pranlukast_conf10": {
+      "status": "ok",
+      "top_affinity": -11.623,
+      "n_poses": 9,
+      "seconds": 72.0
+    }
+  },
+  "bclxl:indacaterol": {
+    "indacaterol_conf01": {
+      "status": "ok",
+      "top_affinity": -11.311,
+      "n_poses": 9,
+      "seconds": 40.2
+    },
+    "indacaterol_conf02": {
+      "status": "ok",
+      "top_affinity": -11.339,
+      "n_poses": 8,
+      "seconds": 39.5
+    },
+    "indacaterol_conf03": {
+      "status": "ok",
+      "top_affinity": -11.305,
+      "n_poses": 9,
+      "seconds": 39.4
+    },
+    "indacaterol_conf04": {
+      "status": "ok",
+      "top_affinity": -11.312,
+      "n_poses": 9,
+      "seconds": 42.3
+    },
+    "indacaterol_conf05": {
+      "status": "ok",
+      "top_affinity": -10.65,
+      "n_poses": 9,
+      "seconds": 46.7
+    },
+    "indacaterol_conf06": {
+      "status": "ok",
+      "top_affinity": -10.63,
+      "n_poses": 9,
+      "seconds": 46.9
+    },
+    "indacaterol_conf07": {
+      "status": "ok",
+      "top_affinity": -11.319,
+      "n_poses": 9,
+      "seconds": 41.9
+    },
+    "indacaterol_conf08": {
+      "status": "ok",
+      "top_affinity": -10.463,
+      "n_poses": 9,
+      "seconds": 46.1
+    },
+    "indacaterol_conf09": {
+      "status": "ok",
+      "top_affinity": -10.433,
+      "n_poses": 9,
+      "seconds": 45.2
+    },
+    "indacaterol_conf10": {
+      "status": "ok",
+      "top_affinity": -11.301,
+      "n_poses": 8,
+      "seconds": 40.4
+    }
+  },
+  "mtor:pranlukast": {
+    "pranlukast_conf01": {
+      "status": "ok",
+      "top_affinity": -10.37,
+      "n_poses": 9,
+      "seconds": 90.5
+    },
+    "pranlukast_conf02": {
+      "status": "ok",
+      "top_affinity": -10.276,
+      "n_poses": 9,
+      "seconds": 91.3
+    },
+    "pranlukast_conf03": {
+      "status": "ok",
+      "top_affinity": -10.15,
+      "n_poses": 9,
+      "seconds": 100.6
+    },
+    "pranlukast_conf04": {
+      "status": "ok",
+      "top_affinity": -10.346,
+      "n_poses": 9,
+      "seconds": 97.7
+    },
+    "pranlukast_conf05": {
+      "status": "ok",
+      "top_affinity": -10.395,
+      "n_poses": 9,
+      "seconds": 96.6
+    },
+    "pranlukast_conf06": {
+      "status": "ok",
+      "top_affinity": -10.156,
+      "n_poses": 9,
+      "seconds": 95.0
+    },
+    "pranlukast_conf07": {
+      "status": "ok",
+      "top_affinity": -10.343,
+      "n_poses": 9,
+      "seconds": 95.4
+    },
+    "pranlukast_conf08": {
+      "status": "ok",
+      "top_affinity": -10.421,
+      "n_poses": 9,
+      "seconds": 94.5
+    },
+    "pranlukast_conf09": {
+      "status": "ok",
+      "top_affinity": -10.339,
+      "n_poses": 9,
+      "seconds": 94.5
+    },
+    "pranlukast_conf10": {
+      "status": "ok",
+      "top_affinity": -10.298,
+      "n_poses": 9,
+      "seconds": 95.9
+    }
+  },
+  "mtor:perampanel": {
+    "perampanel_conf01": {
+      "status": "ok",
+      "top_affinity": -10.743,
+      "n_poses": 9,
+      "seconds": 20.9
+    },
+    "perampanel_conf02": {
+      "status": "ok",
+      "top_affinity": -9.906,
+      "n_poses": 9,
+      "seconds": 23.1
+    },
+    "perampanel_conf03": {
+      "status": "ok",
+      "top_affinity": -8.837,
+      "n_poses": 9,
+      "seconds": 23.0
+    },
+    "perampanel_conf04": {
+      "status": "ok",
+      "top_affinity": -9.885,
+      "n_poses": 9,
+      "seconds": 23.1
+    },
+    "perampanel_conf05": {
+      "status": "ok",
+      "top_affinity": -8.821,
+      "n_poses": 9,
+      "seconds": 23.4
+    },
+    "perampanel_conf06": {
+      "status": "ok",
+      "top_affinity": -10.643,
+      "n_poses": 9,
+      "seconds": 22.7
+    },
+    "perampanel_conf07": {
+      "status": "ok",
+      "top_affinity": -9.834,
+      "n_poses": 9,
+      "seconds": 21.9
+    },
+    "perampanel_conf08": {
+      "status": "ok",
+      "top_affinity": -10.706,
+      "n_poses": 9,
+      "seconds": 21.1
+    },
+    "perampanel_conf09": {
+      "status": "ok",
+      "top_affinity": -9.921,
+      "n_poses": 9,
+      "seconds": 21.9
+    },
+    "perampanel_conf10": {
+      "status": "ok",
+      "top_affinity": -9.911,
+      "n_poses": 9,
+      "seconds": 21.9
+    }
+  },
+  "mtor:canagliflozin": {
+    "canagliflozin_conf01": {
+      "status": "ok",
+      "top_affinity": -9.886,
+      "n_poses": 9,
+      "seconds": 58.0
+    },
+    "canagliflozin_conf02": {
+      "status": "ok",
+      "top_affinity": -9.743,
+      "n_poses": 9,
+      "seconds": 57.1
+    },
+    "canagliflozin_conf03": {
+      "status": "ok",
+      "top_affinity": -9.747,
+      "n_poses": 9,
+      "seconds": 57.1
+    },
+    "canagliflozin_conf04": {
+      "status": "ok",
+      "top_affinity": -9.858,
+      "n_poses": 9,
+      "seconds": 56.9
+    },
+    "canagliflozin_conf05": {
+      "status": "ok",
+      "top_affinity": -9.778,
+      "n_poses": 9,
+      "seconds": 57.9
+    },
+    "canagliflozin_conf06": {
+      "status": "ok",
+      "top_affinity": -9.854,
+      "n_poses": 9,
+      "seconds": 57.8
+    },
+    "canagliflozin_conf07": {
+      "status": "ok",
+      "top_affinity": -9.755,
+      "n_poses": 9,
+      "seconds": 53.6
+    },
+    "canagliflozin_conf08": {
+      "status": "ok",
+      "top_affinity": -9.817,
+      "n_poses": 9,
+      "seconds": 55.1
+    },
+    "canagliflozin_conf09": {
+      "status": "ok",
+      "top_affinity": -9.905,
+      "n_poses": 9,
+      "seconds": 60.0
+    },
+    "canagliflozin_conf10": {
+      "status": "ok",
+      "top_affinity": -9.851,
+      "n_poses": 9,
+      "seconds": 55.0
+    }
+  },
+  "ampk:pranlukast": {
+    "pranlukast_conf01": {
+      "status": "ok",
+      "top_affinity": -10.065,
+      "n_poses": 9,
+      "seconds": 93.4
+    },
+    "pranlukast_conf02": {
+      "status": "ok",
+      "top_affinity": -9.575,
+      "n_poses": 9,
+      "seconds": 93.6
+    },
+    "pranlukast_conf03": {
+      "status": "ok",
+      "top_affinity": -9.997,
+      "n_poses": 9,
+      "seconds": 107.7
+    },
+    "pranlukast_conf04": {
+      "status": "ok",
+      "top_affinity": -9.777,
+      "n_poses": 9,
+      "seconds": 102.5
+    },
+    "pranlukast_conf05": {
+      "status": "ok",
+      "top_affinity": -9.784,
+      "n_poses": 9,
+      "seconds": 102.8
+    },
+    "pranlukast_conf06": {
+      "status": "ok",
+      "top_affinity": -10.033,
+      "n_poses": 9,
+      "seconds": 103.8
+    },
+    "pranlukast_conf07": {
+      "status": "ok",
+      "top_affinity": -9.787,
+      "n_poses": 9,
+      "seconds": 98.5
+    },
+    "pranlukast_conf08": {
+      "status": "ok",
+      "top_affinity": -9.962,
+      "n_poses": 9,
+      "seconds": 99.0
+    },
+    "pranlukast_conf09": {
+      "status": "ok",
+      "top_affinity": -9.472,
+      "n_poses": 9,
+      "seconds": 101.6
+    },
+    "pranlukast_conf10": {
+      "status": "ok",
+      "top_affinity": -10.016,
+      "n_poses": 9,
+      "seconds": 86.6
+    }
+  }
+}

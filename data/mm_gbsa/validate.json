@@ -1,0 +1,87 @@
+[
+ {
+  "name": "NP-A1-R",
+  "dG_kcal": -65.58,
+  "charge_method": "mmff94",
+  "removed_residues": [
+   "LYS42 (999 A from pocket)",
+   "LYS77 (999 A from pocket)"
+  ],
+  "min_time_s": 142.4,
+  "E_complex_kcal": -28215.0,
+  "E_receptor_kcal": -27992.83,
+  "E_ligand_kcal": -156.59
+ },
+ {
+  "name": "NAT",
+  "dG_kcal": -27.18,
+  "charge_method": "mmff94",
+  "removed_residues": [],
+  "min_time_s": 135.0,
+  "E_complex_kcal": -27382.25,
+  "E_receptor_kcal": -27432.34,
+  "E_ligand_kcal": 77.27
+ },
+ {
+  "name": "PP242",
+  "dG_kcal": -43.42,
+  "charge_method": "mmff94",
+  "removed_residues": [],
+  "min_time_s": 173.4,
+  "E_complex_kcal": -31841.19,
+  "E_receptor_kcal": -31641.33,
+  "E_ligand_kcal": -156.44
+ },
+ {
+  "name": "A-1155463",
+  "dG_kcal": -79.31,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "ligand_prep": "smiles_template_crystal_coords",
+  "removed_residues": [],
+  "min_time_s": 3.2,
+  "E_complex_kcal": -4846.38,
+  "E_receptor_kcal": -4713.22,
+  "E_ligand_kcal": -53.85
+ },
+ {
+  "name": "4TQ",
+  "dG_kcal": -7.38,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "ligand_prep": "smiles_template_crystal_coords",
+  "removed_residues": [],
+  "min_time_s": 18.7,
+  "E_complex_kcal": -8394.5,
+  "E_receptor_kcal": -8652.29,
+  "E_ligand_kcal": 265.17
+ },
+ {
+  "name": "compound 991",
+  "dG_kcal": -44.3,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "ligand_prep": "smiles_template_crystal_coords",
+  "removed_residues": [
+   "ASP289 (38 A from pocket)",
+   "ASP290 (38 A from pocket)",
+   "GLU291 (41 A from pocket)",
+   "VAL293 (38 A from pocket)",
+   "ALA292 (38 A from pocket)",
+   "LYS294 (41 A from pocket)",
+   "GLU295 (42 A from pocket)",
+   "LEU363 (66 A from pocket)",
+   "LYS398 (68 A from pocket)",
+   "LYS399 (65 A from pocket)",
+   "ASP461 (50 A from pocket)",
+   "GLU190 (50 A from pocket)",
+   "PRO191 (48 A from pocket)",
+   "TYR192 (48 A from pocket)",
+   "VAL193 (45 A from pocket)"
+  ],
+  "min_time_s": 104.0,
+  "E_complex_kcal": -17466.91,
+  "E_receptor_kcal": -17403.93,
+  "E_ligand_kcal": -18.67
+ }
+]

@@ -1,0 +1,337 @@
+[
+ {
+  "target": "bclxl",
+  "key": "netarsudil",
+  "slug": "chembl4594250",
+  "name": "netarsudil",
+  "role": "new_candidate_expansion",
+  "vina_top": -12.564,
+  "dG_kcal": -44.98,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -44.98
+  },
+  "min_time_s": 3.3,
+  "E_complex_kcal": -4628.32,
+  "E_receptor_kcal": -4629.11,
+  "E_ligand_kcal": 45.78
+ },
+ {
+  "target": "bclxl",
+  "key": "pranlukast",
+  "slug": "chembl21333",
+  "name": "pranlukast",
+  "role": "new_candidate_expansion",
+  "vina_top": -11.507,
+  "dG_kcal": -46.69,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -46.69
+  },
+  "min_time_s": 2.7,
+  "E_complex_kcal": -4778.42,
+  "E_receptor_kcal": -4735.63,
+  "E_ligand_kcal": 3.9
+ },
+ {
+  "target": "bclxl",
+  "key": "indacaterol",
+  "slug": "chembl1095777",
+  "name": "indacaterol",
+  "role": "new_candidate_expansion",
+  "vina_top": -11.337,
+  "dG_kcal": -36.13,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -36.13
+  },
+  "min_time_s": 2.7,
+  "E_complex_kcal": -4691.96,
+  "E_receptor_kcal": -4719.61,
+  "E_ligand_kcal": 63.78
+ },
+ {
+  "target": "mtor",
+  "key": "pranlukast",
+  "slug": "chembl21333",
+  "name": "pranlukast",
+  "role": "new_candidate_expansion",
+  "vina_top": -10.24,
+  "dG_kcal": -27.32,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -27.32
+  },
+  "min_time_s": 165.7,
+  "E_complex_kcal": -32339.03,
+  "E_receptor_kcal": -32300.62,
+  "E_ligand_kcal": -11.09
+ },
+ {
+  "target": "mtor",
+  "key": "perampanel",
+  "slug": "chembl1214124",
+  "name": "perampanel",
+  "role": "new_candidate_expansion",
+  "vina_top": -9.907,
+  "dG_kcal": -28.73,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -28.73
+  },
+  "min_time_s": 163.5,
+  "E_complex_kcal": -31801.26,
+  "E_receptor_kcal": -31815.74,
+  "E_ligand_kcal": 43.2
+ },
+ {
+  "target": "mtor",
+  "key": "canagliflozin",
+  "slug": "chembl2048484",
+  "name": "canagliflozin",
+  "role": "new_candidate_expansion",
+  "vina_top": -9.745,
+  "dG_kcal": -29.94,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -29.94
+  },
+  "min_time_s": 177.9,
+  "E_complex_kcal": -32364.21,
+  "E_receptor_kcal": -32462.22,
+  "E_ligand_kcal": 127.95
+ },
+ {
+  "target": "ampk",
+  "key": "pranlukast",
+  "slug": "chembl21333",
+  "name": "pranlukast",
+  "role": "new_candidate_expansion",
+  "vina_top": -9.968,
+  "dG_kcal": -16.62,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -16.62
+  },
+  "min_time_s": 52.5,
+  "E_complex_kcal": -17512.89,
+  "E_receptor_kcal": -17493.08,
+  "E_ligand_kcal": -3.2
+ },
+ {
+  "target": "bclxl",
+  "key": "a-1155463",
+  "slug": "a-1155463",
+  "name": "A-1155463",
+  "role": "reference_inhibitor",
+  "vina_top": -13.404,
+  "dG_kcal": -71.54,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -71.54
+  },
+  "min_time_s": 3.4,
+  "E_complex_kcal": -4801.92,
+  "E_receptor_kcal": -4680.39,
+  "E_ligand_kcal": -49.99,
+  "archived_dG_kcal": -74.7
+ },
+ {
+  "target": "bclxl",
+  "key": "wehi-539",
+  "slug": "wehi-539",
+  "name": "WEHI-539",
+  "role": "reference_inhibitor",
+  "vina_top": -12.303,
+  "dG_kcal": -66.36,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -66.36
+  },
+  "min_time_s": 3.1,
+  "E_complex_kcal": -4747.57,
+  "E_receptor_kcal": -4716.53,
+  "E_ligand_kcal": 35.33,
+  "archived_dG_kcal": -67.97
+ },
+ {
+  "target": "bclxl",
+  "key": "venetoclax",
+  "slug": "venetoclax",
+  "name": "venetoclax",
+  "role": "bcl2_selective_reference",
+  "vina_top": -12.005,
+  "dG_kcal": -51.96,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -51.96
+  },
+  "min_time_s": 3.3,
+  "E_complex_kcal": -4624.77,
+  "E_receptor_kcal": -4665.1,
+  "E_ligand_kcal": 92.3,
+  "archived_dG_kcal": -56.36
+ },
+ {
+  "target": "bclxl",
+  "key": "losartan",
+  "slug": "losartan",
+  "name": "losartan",
+  "role": "previous_candidate",
+  "vina_top": -10.311,
+  "dG_kcal": -34.56,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -34.56
+  },
+  "min_time_s": 3.1,
+  "E_complex_kcal": -4741.86,
+  "E_receptor_kcal": -4734.06,
+  "E_ligand_kcal": 26.76,
+  "archived_dG_kcal": -34.8
+ },
+ {
+  "target": "mtor",
+  "key": "bez235",
+  "slug": "bez235",
+  "name": "BEZ235",
+  "role": "reference_inhibitor",
+  "vina_top": -11.456,
+  "dG_kcal": -31.22,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -31.22
+  },
+  "min_time_s": 194.8,
+  "E_complex_kcal": -31698.61,
+  "E_receptor_kcal": -31704.61,
+  "E_ligand_kcal": 37.21,
+  "archived_dG_kcal": -32.41
+ },
+ {
+  "target": "mtor",
+  "key": "torin1",
+  "slug": "torin1",
+  "name": "Torin1",
+  "role": "reference_inhibitor",
+  "vina_top": -10.503,
+  "dG_kcal": -34.37,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -34.37
+  },
+  "min_time_s": 169.1,
+  "E_complex_kcal": -32335.18,
+  "E_receptor_kcal": -32392.01,
+  "E_ligand_kcal": 91.19,
+  "archived_dG_kcal": -35.29
+ },
+ {
+  "target": "mtor",
+  "key": "pp242",
+  "slug": "pp242",
+  "name": "PP242",
+  "role": "reference_inhibitor_gate_ligand",
+  "vina_top": -8.824,
+  "dG_kcal": -59.78,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -59.78
+  },
+  "min_time_s": 176.8,
+  "E_complex_kcal": -32576.46,
+  "E_receptor_kcal": -32423.04,
+  "E_ligand_kcal": -93.64,
+  "archived_dG_kcal": -28.36
+ },
+ {
+  "target": "mtor",
+  "key": "srt1720",
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "previous_candidate",
+  "vina_top": -10.051,
+  "dG_kcal": -34.04,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -34.04
+  },
+  "min_time_s": 169.8,
+  "E_complex_kcal": -32101.48,
+  "E_receptor_kcal": -32220.85,
+  "E_ligand_kcal": 153.41,
+  "archived_dG_kcal": -35.15
+ },
+ {
+  "target": "ampk",
+  "key": "compound_991",
+  "slug": "compound_991",
+  "name": "compound 991",
+  "role": "reference_activator",
+  "vina_top": -11.026,
+  "dG_kcal": -47.66,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -47.66
+  },
+  "min_time_s": 53.8,
+  "E_complex_kcal": -17625.59,
+  "E_receptor_kcal": -17558.21,
+  "E_ligand_kcal": -19.72,
+  "archived_dG_kcal": -48.26
+ },
+ {
+  "target": "ampk",
+  "key": "ozanimod",
+  "slug": "chembl3707246",
+  "name": "ozanimod",
+  "role": "validated_new_candidate",
+  "vina_top": -9.887,
+  "dG_kcal": -34.25,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -34.25
+  },
+  "min_time_s": 55.9,
+  "E_complex_kcal": -17390.45,
+  "E_receptor_kcal": -17390.95,
+  "E_ligand_kcal": 34.75,
+  "archived_dG_kcal": -27.05
+ },
+ {
+  "target": "ampk",
+  "key": "srt1720",
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "previous_consensus_candidate",
+  "vina_top": -8.998,
+  "dG_kcal": -23.86,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -23.86
+  },
+  "min_time_s": 53.3,
+  "E_complex_kcal": -17347.58,
+  "E_receptor_kcal": -17533.87,
+  "E_ligand_kcal": 210.15,
+  "archived_dG_kcal": -17.44
+ }
+]

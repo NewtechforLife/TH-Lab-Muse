@@ -1,0 +1,170 @@
+[
+ {
+  "slug": "bez235",
+  "name": "BEZ235",
+  "vina_top": -11.456,
+  "dG_kcal": -32.41,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -32.41
+  },
+  "min_time_s": 193.4,
+  "E_complex_kcal": -32123.08,
+  "E_receptor_kcal": -32112.74,
+  "E_ligand_kcal": 22.07
+ },
+ {
+  "slug": "torin1",
+  "name": "Torin1",
+  "vina_top": -10.503,
+  "dG_kcal": -35.29,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -35.29
+  },
+  "min_time_s": 178.6,
+  "E_complex_kcal": -32425.28,
+  "E_receptor_kcal": -32482.15,
+  "E_ligand_kcal": 92.16
+ },
+ {
+  "slug": "torin2",
+  "name": "Torin2",
+  "vina_top": -10.113,
+  "dG_kcal": -18.75,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -18.75
+  },
+  "min_time_s": 177.5,
+  "E_complex_kcal": -32557.58,
+  "E_receptor_kcal": -32528.52,
+  "E_ligand_kcal": -10.32
+ },
+ {
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "vina_top": -10.051,
+  "dG_kcal": -35.15,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -35.15
+  },
+  "min_time_s": 175.3,
+  "E_complex_kcal": -32288.73,
+  "E_receptor_kcal": -32408.79,
+  "E_ligand_kcal": 155.21
+ },
+ {
+  "slug": "vistusertib",
+  "name": "Vistusertib",
+  "vina_top": -9.592,
+  "dG_kcal": -28.43,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -28.43
+  },
+  "min_time_s": 177.5,
+  "E_complex_kcal": -32571.02,
+  "E_receptor_kcal": -32511.25,
+  "E_ligand_kcal": -31.34
+ },
+ {
+  "slug": "azd8055",
+  "name": "AZD8055",
+  "vina_top": -9.523,
+  "dG_kcal": -40.31,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -40.31
+  },
+  "min_time_s": 176.3,
+  "E_complex_kcal": -32615.73,
+  "E_receptor_kcal": -32543.69,
+  "E_ligand_kcal": -31.73
+ },
+ {
+  "slug": "wye-354",
+  "name": "WYE-354",
+  "vina_top": -9.467,
+  "dG_kcal": -38.51,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -38.51
+  },
+  "min_time_s": 174.0,
+  "E_complex_kcal": -32125.21,
+  "E_receptor_kcal": -32000.85,
+  "E_ligand_kcal": -85.85
+ },
+ {
+  "slug": "pi-103",
+  "name": "PI-103",
+  "vina_top": -9.089,
+  "dG_kcal": -36.66,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -36.66
+  },
+  "min_time_s": 183.7,
+  "E_complex_kcal": -32118.78,
+  "E_receptor_kcal": -32101.68,
+  "E_ligand_kcal": 19.55
+ },
+ {
+  "slug": "dasatinib",
+  "name": "dasatinib",
+  "vina_top": -9.022,
+  "dG_kcal": -44.08,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -44.08
+  },
+  "min_time_s": 184.0,
+  "E_complex_kcal": -32195.25,
+  "E_receptor_kcal": -32103.05,
+  "E_ligand_kcal": -48.12
+ },
+ {
+  "slug": "navitoclax",
+  "name": "navitoclax",
+  "vina_top": -8.866,
+  "dG_kcal": -20.44,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -20.44
+  },
+  "min_time_s": 184.9,
+  "E_complex_kcal": -32168.1,
+  "E_receptor_kcal": -32325.11,
+  "E_ligand_kcal": 177.46
+ },
+ {
+  "slug": "pp242",
+  "name": "PP242",
+  "vina_top": -8.824,
+  "dG_kcal": -28.36,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -28.36
+  },
+  "min_time_s": 185.5,
+  "E_complex_kcal": -32214.27,
+  "E_receptor_kcal": -32102.55,
+  "E_ligand_kcal": -83.36
+ },
+ {
+  "slug": "genistein",
+  "name": "genistein",
+  "vina_top": -8.626,
+  "dG_kcal": -63.9,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -63.9
+  },
+  "min_time_s": 190.8,
+  "E_complex_kcal": -31844.07,
+  "E_receptor_kcal": -31719.73,
+  "E_ligand_kcal": -60.43
+ }
+]

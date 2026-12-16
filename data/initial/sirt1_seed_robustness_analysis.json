@@ -1,0 +1,570 @@
+{
+  "seeds": [
+    11,
+    23,
+    47,
+    101,
+    202
+  ],
+  "protocol": "Vina exhaustiveness 8, 9 poses, 20 A box, 4ZZJ receptor, library inputs (gate_input supplement = crystal conformer)",
+  "candidates": [
+    "17alpha-estradiol",
+    "ursolic_acid",
+    "dehydroepiandrosterone",
+    "simvastatin",
+    "dasatinib"
+  ],
+  "controls": [
+    "4tq",
+    "srt1720",
+    "srt2104"
+  ],
+  "compounds": {
+    "17alpha-estradiol": {
+      "top_by_seed": {
+        "11": -5.796,
+        "23": -5.782,
+        "47": -5.8,
+        "101": -5.779,
+        "202": -5.79
+      },
+      "n_ok": 5,
+      "mean_top": -5.789,
+      "sd_top": 0.008,
+      "range_top": [
+        -5.8,
+        -5.779
+      ],
+      "screen_top": -5.782,
+      "screen_rank": 9
+    },
+    "ursolic_acid": {
+      "top_by_seed": {
+        "11": -6.242,
+        "23": -6.316,
+        "47": -6.291,
+        "101": -6.254,
+        "202": -6.241
+      },
+      "n_ok": 5,
+      "mean_top": -6.269,
+      "sd_top": 0.03,
+      "range_top": [
+        -6.316,
+        -6.241
+      ],
+      "screen_top": -6.307,
+      "screen_rank": 3
+    },
+    "dehydroepiandrosterone": {
+      "top_by_seed": {
+        "11": -5.852,
+        "23": -5.838,
+        "47": -5.842,
+        "101": -5.851,
+        "202": -5.858
+      },
+      "n_ok": 5,
+      "mean_top": -5.848,
+      "sd_top": 0.007,
+      "range_top": [
+        -5.858,
+        -5.838
+      ],
+      "screen_top": -5.851,
+      "screen_rank": 6
+    },
+    "simvastatin": {
+      "top_by_seed": {
+        "11": -5.47,
+        "23": -5.457,
+        "47": -5.433,
+        "101": -5.456,
+        "202": -5.462
+      },
+      "n_ok": 5,
+      "mean_top": -5.456,
+      "sd_top": 0.012,
+      "range_top": [
+        -5.47,
+        -5.433
+      ],
+      "screen_top": -5.459,
+      "screen_rank": 10
+    },
+    "dasatinib": {
+      "top_by_seed": {
+        "11": -5.825,
+        "23": -5.823,
+        "47": -5.772,
+        "101": -5.831,
+        "202": -5.833
+      },
+      "n_ok": 5,
+      "mean_top": -5.817,
+      "sd_top": 0.023,
+      "range_top": [
+        -5.833,
+        -5.772
+      ],
+      "screen_top": -5.782,
+      "screen_rank": 8
+    },
+    "4tq": {
+      "top_by_seed": {
+        "11": -7.229,
+        "23": -7.294,
+        "47": -7.245,
+        "101": -7.318,
+        "202": -7.227
+      },
+      "n_ok": 5,
+      "mean_top": -7.263,
+      "sd_top": 0.037,
+      "range_top": [
+        -7.318,
+        -7.227
+      ],
+      "screen_top": -7.16,
+      "screen_rank": 1
+    },
+    "srt1720": {
+      "top_by_seed": {
+        "11": -6.36,
+        "23": -6.364,
+        "47": -6.366,
+        "101": -6.285,
+        "202": -6.335
+      },
+      "n_ok": 5,
+      "mean_top": -6.342,
+      "sd_top": 0.031,
+      "range_top": [
+        -6.366,
+        -6.285
+      ],
+      "screen_top": -6.363,
+      "screen_rank": 2
+    },
+    "srt2104": {
+      "top_by_seed": {
+        "11": -5.831,
+        "23": -5.804,
+        "47": -5.826,
+        "101": -5.815,
+        "202": -5.816
+      },
+      "n_ok": 5,
+      "mean_top": -5.818,
+      "sd_top": 0.009,
+      "range_top": [
+        -5.831,
+        -5.804
+      ],
+      "screen_top": -5.85,
+      "screen_rank": 7
+    },
+    "gate_input_4tq": {
+      "top_by_seed": {
+        "11": -6.65,
+        "23": -6.657,
+        "47": -6.668,
+        "101": -6.666,
+        "202": -6.678
+      },
+      "n_ok": 5,
+      "mean_top": -6.664,
+      "sd_top": 0.01,
+      "range_top": [
+        -6.678,
+        -6.65
+      ],
+      "screen_top": -7.16,
+      "screen_rank": null
+    }
+  },
+  "per_seed_ranking_among_8": {
+    "11": [
+      "4tq",
+      "srt1720",
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "srt2104",
+      "dasatinib",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "23": [
+      "4tq",
+      "srt1720",
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "srt2104",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "47": [
+      "4tq",
+      "srt1720",
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "srt2104",
+      "17alpha-estradiol",
+      "dasatinib",
+      "simvastatin"
+    ],
+    "101": [
+      "4tq",
+      "srt1720",
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "srt2104",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "202": [
+      "4tq",
+      "srt1720",
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "srt2104",
+      "17alpha-estradiol",
+      "simvastatin"
+    ]
+  },
+  "candidate_order_per_seed": {
+    "11": [
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "23": [
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "47": [
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "17alpha-estradiol",
+      "dasatinib",
+      "simvastatin"
+    ],
+    "101": [
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "17alpha-estradiol",
+      "simvastatin"
+    ],
+    "202": [
+      "ursolic_acid",
+      "dehydroepiandrosterone",
+      "dasatinib",
+      "17alpha-estradiol",
+      "simvastatin"
+    ]
+  },
+  "control_rank_among_8_per_seed": {
+    "4tq": {
+      "11": 1,
+      "23": 1,
+      "47": 1,
+      "101": 1,
+      "202": 1
+    },
+    "srt1720": {
+      "11": 2,
+      "23": 2,
+      "47": 2,
+      "101": 2,
+      "202": 2
+    },
+    "srt2104": {
+      "11": 5,
+      "23": 6,
+      "47": 5,
+      "101": 6,
+      "202": 6
+    }
+  },
+  "gate_4tq_reproduction": {
+    "library_input": {
+      "per_seed": {
+        "11": {
+          "top_pose_rmsd": 1.015,
+          "best_rmsd": 1.015,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.015,
+            2.565,
+            7.007,
+            6.585,
+            6.998,
+            8.267,
+            6.984,
+            6.97,
+            6.952
+          ]
+        },
+        "23": {
+          "top_pose_rmsd": 0.773,
+          "best_rmsd": 0.773,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.773,
+            2.581,
+            6.998,
+            6.582,
+            7.002,
+            7.088,
+            8.663,
+            8.294,
+            8.821
+          ]
+        },
+        "47": {
+          "top_pose_rmsd": 0.795,
+          "best_rmsd": 0.795,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.795,
+            2.551,
+            7.005,
+            6.573,
+            7.3,
+            4.05,
+            7.227,
+            7.15,
+            7.822
+          ]
+        },
+        "101": {
+          "top_pose_rmsd": 0.973,
+          "best_rmsd": 0.973,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.973,
+            2.556,
+            7.005,
+            6.575,
+            7.008,
+            8.686,
+            7.03,
+            7.258,
+            5.845
+          ]
+        },
+        "202": {
+          "top_pose_rmsd": 1.018,
+          "best_rmsd": 1.018,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.018,
+            2.566,
+            7.002,
+            6.572,
+            7.128,
+            11.222,
+            8.807,
+            6.93,
+            6.825
+          ]
+        }
+      },
+      "strict_pass": "5/5",
+      "relaxed_top3_pass": "5/5"
+    },
+    "gate_input": {
+      "per_seed": {
+        "11": {
+          "top_pose_rmsd": 1.213,
+          "best_rmsd": 1.213,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.213,
+            2.255,
+            5.751,
+            6.872,
+            6.605,
+            2.92,
+            7.04,
+            7.782,
+            5.801
+          ]
+        },
+        "23": {
+          "top_pose_rmsd": 1.212,
+          "best_rmsd": 1.212,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.212,
+            8.468,
+            5.752,
+            6.9,
+            8.994,
+            7.038,
+            6.622,
+            2.745,
+            6.92
+          ]
+        },
+        "47": {
+          "top_pose_rmsd": 1.213,
+          "best_rmsd": 1.213,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.213,
+            8.457,
+            2.271,
+            5.731,
+            6.887,
+            9.066,
+            2.915,
+            8.668,
+            6.918
+          ]
+        },
+        "101": {
+          "top_pose_rmsd": 8.262,
+          "best_rmsd": 1.232,
+          "best_pose_rank": 2,
+          "all_pose_rmsds": [
+            8.262,
+            1.232,
+            8.454,
+            5.768,
+            6.878,
+            9.09,
+            6.62,
+            2.927,
+            6.887
+          ]
+        },
+        "202": {
+          "top_pose_rmsd": 8.388,
+          "best_rmsd": 1.211,
+          "best_pose_rank": 2,
+          "all_pose_rmsds": [
+            8.388,
+            1.211,
+            8.49,
+            2.26,
+            5.73,
+            6.87,
+            9.101,
+            4.768,
+            7.056
+          ]
+        }
+      },
+      "strict_pass": "3/5",
+      "relaxed_top3_pass": "5/5"
+    }
+  },
+  "seed_determinism_check": {
+    "compound": "17alpha-estradiol",
+    "seed": 11,
+    "runs": [
+      {
+        "label": "run1",
+        "energies": [
+          {
+            "pose": 1,
+            "affinity": -5.796
+          },
+          {
+            "pose": 2,
+            "affinity": -5.573
+          },
+          {
+            "pose": 3,
+            "affinity": -5.372
+          },
+          {
+            "pose": 4,
+            "affinity": -5.346
+          },
+          {
+            "pose": 5,
+            "affinity": -5.228
+          },
+          {
+            "pose": 6,
+            "affinity": -5.205
+          },
+          {
+            "pose": 7,
+            "affinity": -5.095
+          },
+          {
+            "pose": 8,
+            "affinity": -5.049
+          },
+          {
+            "pose": 9,
+            "affinity": -4.975
+          }
+        ],
+        "pose_coords_sha256": "35e19b5466091ad038d38aebb6e5ca5d28228dfba41d3632dc385cc414036bdf"
+      },
+      {
+        "label": "run2",
+        "energies": [
+          {
+            "pose": 1,
+            "affinity": -5.796
+          },
+          {
+            "pose": 2,
+            "affinity": -5.573
+          },
+          {
+            "pose": 3,
+            "affinity": -5.372
+          },
+          {
+            "pose": 4,
+            "affinity": -5.346
+          },
+          {
+            "pose": 5,
+            "affinity": -5.228
+          },
+          {
+            "pose": 6,
+            "affinity": -5.205
+          },
+          {
+            "pose": 7,
+            "affinity": -5.095
+          },
+          {
+            "pose": 8,
+            "affinity": -5.049
+          },
+          {
+            "pose": 9,
+            "affinity": -4.975
+          }
+        ],
+        "pose_coords_sha256": "35e19b5466091ad038d38aebb6e5ca5d28228dfba41d3632dc385cc414036bdf"
+      }
+    ],
+    "energies_identical": true,
+    "poses_identical": true
+  },
+  "limitations": [
+    "Seed robustness only checks ranking stability; it does not prove binding or function.",
+    "Binding at the allosteric site does not guarantee activation; function can only be confirmed by enzyme activity assays, which we cannot perform.",
+    "Direct SIRT1 activation is contested in the literature and the controls themselves are controversial.",
+    "All compounds remain activator candidates only (hypothesis stage without experimental validation)."
+  ]
+}

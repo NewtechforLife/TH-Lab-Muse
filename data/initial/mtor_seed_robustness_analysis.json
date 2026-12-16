@@ -1,0 +1,336 @@
+{
+  "pp242": {
+    "name": "PP242",
+    "slug": "pp242",
+    "top_scores_by_seed": {
+      "11": -8.845,
+      "23": -8.85,
+      "47": -8.84,
+      "101": -8.862,
+      "202": -8.865
+    },
+    "top_score_mean": -8.852,
+    "top_score_min": -8.865,
+    "top_score_max": -8.84,
+    "top_score_range": 0.025,
+    "top_score_std": 0.011,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 6,
+      "23": 7,
+      "47": 6,
+      "101": 7,
+      "202": 6
+    },
+    "hinge_poses_mean": 6.4,
+    "centroid_top_by_seed": {
+      "11": 0.33,
+      "23": 0.33,
+      "47": 0.36,
+      "101": 0.28,
+      "202": 0.32
+    },
+    "pp242_rmsd_by_seed": {
+      "11": {
+        "top_pose_symm_rmsd": 6.711,
+        "best_in_top3_symm_rmsd": 3.099,
+        "best_overall_symm_rmsd": 3.099,
+        "all_symm_rmsd": [
+          6.711,
+          5.95,
+          3.099,
+          6.462,
+          9.225,
+          6.966,
+          6.846,
+          5.802,
+          6.907
+        ]
+      },
+      "23": {
+        "top_pose_symm_rmsd": 6.715,
+        "best_in_top3_symm_rmsd": 6.448,
+        "best_overall_symm_rmsd": 5.101,
+        "all_symm_rmsd": [
+          6.715,
+          6.448,
+          6.732,
+          6.462,
+          9.409,
+          5.101,
+          6.73,
+          6.132,
+          9.682
+        ]
+      },
+      "47": {
+        "top_pose_symm_rmsd": 6.724,
+        "best_in_top3_symm_rmsd": 2.917,
+        "best_overall_symm_rmsd": 2.917,
+        "all_symm_rmsd": [
+          6.724,
+          5.898,
+          2.917,
+          6.963,
+          6.994,
+          5.821,
+          6.459,
+          5.179,
+          6.74
+        ]
+      },
+      "101": {
+        "top_pose_symm_rmsd": 6.735,
+        "best_in_top3_symm_rmsd": 5.911,
+        "best_overall_symm_rmsd": 2.856,
+        "all_symm_rmsd": [
+          6.735,
+          6.599,
+          5.911,
+          2.856,
+          7.007,
+          6.475,
+          5.814,
+          4.364,
+          6.749
+        ]
+      },
+      "202": {
+        "top_pose_symm_rmsd": 6.716,
+        "best_in_top3_symm_rmsd": 3.057,
+        "best_overall_symm_rmsd": 3.057,
+        "all_symm_rmsd": [
+          6.716,
+          5.714,
+          3.057,
+          6.995,
+          5.852,
+          6.452,
+          7.055,
+          6.465,
+          6.724
+        ]
+      }
+    },
+    "pp242_strict_pass_count": "0/5",
+    "pp242_relaxed_pass_count": "0/5",
+    "top_pose_pairwise_rmsd_across_seeds": {
+      "11-23": 0.051,
+      "11-47": 0.053,
+      "11-101": 0.066,
+      "11-202": 0.036,
+      "23-47": 0.051,
+      "23-101": 0.077,
+      "23-202": 0.035,
+      "47-101": 0.105,
+      "47-202": 0.062,
+      "101-202": 0.061
+    },
+    "top_pose_pairwise_rmsd_max": 0.105
+  },
+  "srt1720": {
+    "name": "SRT1720",
+    "slug": "srt1720",
+    "top_scores_by_seed": {
+      "11": -9.737,
+      "23": -9.819,
+      "47": -9.841,
+      "101": -9.908,
+      "202": -9.868
+    },
+    "top_score_mean": -9.835,
+    "top_score_min": -9.908,
+    "top_score_max": -9.737,
+    "top_score_range": 0.171,
+    "top_score_std": 0.064,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 7,
+      "23": 9,
+      "47": 8,
+      "101": 8,
+      "202": 7
+    },
+    "hinge_poses_mean": 7.8,
+    "centroid_top_by_seed": {
+      "11": 2.96,
+      "23": 3.02,
+      "47": 2.96,
+      "101": 3.0,
+      "202": 3.04
+    },
+    "top_pose_pairwise_rmsd_across_seeds": {
+      "11-23": 0.124,
+      "11-47": 0.051,
+      "11-101": 0.159,
+      "11-202": 0.192,
+      "23-47": 0.115,
+      "23-101": 0.116,
+      "23-202": 0.135,
+      "47-101": 0.128,
+      "47-202": 0.159,
+      "101-202": 0.076
+    },
+    "top_pose_pairwise_rmsd_max": 0.192
+  },
+  "dasatinib": {
+    "name": "dasatinib",
+    "slug": "dasatinib",
+    "top_scores_by_seed": {
+      "11": -8.995,
+      "23": -8.852,
+      "47": -8.656,
+      "101": -8.668,
+      "202": -8.799
+    },
+    "top_score_mean": -8.794,
+    "top_score_min": -8.995,
+    "top_score_max": -8.656,
+    "top_score_range": 0.339,
+    "top_score_std": 0.14,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 9,
+      "23": 9,
+      "47": 9,
+      "101": 9,
+      "202": 9
+    },
+    "hinge_poses_mean": 9.0,
+    "centroid_top_by_seed": {
+      "11": 1.52,
+      "23": 1.63,
+      "47": 4.05,
+      "101": 4.15,
+      "202": 1.67
+    }
+  },
+  "genistein": {
+    "name": "genistein",
+    "slug": "genistein",
+    "top_scores_by_seed": {
+      "11": -8.63,
+      "23": -8.631,
+      "47": -8.63,
+      "101": -8.629,
+      "202": -8.628
+    },
+    "top_score_mean": -8.63,
+    "top_score_min": -8.631,
+    "top_score_max": -8.628,
+    "top_score_range": 0.003,
+    "top_score_std": 0.001,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 9,
+      "23": 8,
+      "47": 9,
+      "101": 9,
+      "202": 8
+    },
+    "hinge_poses_mean": 8.6,
+    "centroid_top_by_seed": {
+      "11": 0.4,
+      "23": 0.39,
+      "47": 0.39,
+      "101": 0.39,
+      "202": 0.39
+    }
+  },
+  "bez235": {
+    "name": "BEZ235",
+    "slug": "bez235",
+    "top_scores_by_seed": {
+      "11": -11.415,
+      "23": -11.462,
+      "47": -11.434,
+      "101": -11.454,
+      "202": -11.453
+    },
+    "top_score_mean": -11.444,
+    "top_score_min": -11.462,
+    "top_score_max": -11.415,
+    "top_score_range": 0.047,
+    "top_score_std": 0.019,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 5,
+      "23": 5,
+      "47": 6,
+      "101": 7,
+      "202": 4
+    },
+    "hinge_poses_mean": 5.4,
+    "centroid_top_by_seed": {
+      "11": 2.68,
+      "23": 2.65,
+      "47": 2.67,
+      "101": 2.66,
+      "202": 2.64
+    }
+  },
+  "torin1": {
+    "name": "Torin1",
+    "slug": "torin1",
+    "top_scores_by_seed": {
+      "11": -10.517,
+      "23": -10.518,
+      "47": -10.502,
+      "101": -10.546,
+      "202": -10.518
+    },
+    "top_score_mean": -10.52,
+    "top_score_min": -10.546,
+    "top_score_max": -10.502,
+    "top_score_range": 0.044,
+    "top_score_std": 0.016,
+    "hinge_top_pose_count": "0/5",
+    "hinge_poses_per_seed": {
+      "11": 4,
+      "23": 4,
+      "47": 5,
+      "101": 5,
+      "202": 6
+    },
+    "hinge_poses_mean": 4.8,
+    "centroid_top_by_seed": {
+      "11": 4.92,
+      "23": 4.89,
+      "47": 4.9,
+      "101": 4.93,
+      "202": 4.92
+    }
+  },
+  "torin2": {
+    "name": "Torin2",
+    "slug": "torin2",
+    "top_scores_by_seed": {
+      "11": -10.113,
+      "23": -10.119,
+      "47": -10.12,
+      "101": -10.12,
+      "202": -10.105
+    },
+    "top_score_mean": -10.115,
+    "top_score_min": -10.12,
+    "top_score_max": -10.105,
+    "top_score_range": 0.015,
+    "top_score_std": 0.007,
+    "hinge_top_pose_count": "5/5",
+    "hinge_poses_per_seed": {
+      "11": 5,
+      "23": 6,
+      "47": 5,
+      "101": 5,
+      "202": 6
+    },
+    "hinge_poses_mean": 5.4,
+    "centroid_top_by_seed": {
+      "11": 2.64,
+      "23": 2.63,
+      "47": 2.65,
+      "101": 2.65,
+      "202": 2.65
+    }
+  }
+}

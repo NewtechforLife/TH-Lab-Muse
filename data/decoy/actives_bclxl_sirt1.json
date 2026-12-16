@@ -1,0 +1,129 @@
+{
+  "bclxl": [
+    {
+      "name": "A-1155463",
+      "smiles": "CN(C)CC#CC1=CC(=C(C=C1)OCCCC2=C(N=C(S2)N3CCC4=C(C3)C(=CC=C4)C(=O)NC5=NC6=CC=CC=C6S5)C(=O)O)F",
+      "source": "PDB 4QVX ligand (3CQ); Tao et al. J Med Chem 2014",
+      "role": "reference_inhibitor",
+      "props": {
+        "mw": 669.8040000000004,
+        "logp": 6.329800000000006,
+        "hbd": 2,
+        "hba": 9,
+        "rotb": 10,
+        "charge": 0
+      },
+      "canon": "CN(C)CC#Cc1ccc(OCCCc2sc(N3CCc4cccc(C(=O)Nc5nc6ccccc6s5)c4C3)nc2C(=O)O)c(F)c1"
+    },
+    {
+      "name": "WEHI-539",
+      "smiles": "C1CC2=C(C=C(C=C2)C3=NC(=C(S3)CCCOC4=CC=C(C=C4)CN)C(=O)O)/C(=N/NC5=NC6=CC=CC=C6S5)/C1",
+      "source": "Lessene et al. Nat Chem Biol 2013",
+      "role": "bclxl_inhibitor",
+      "props": {
+        "mw": 583.739,
+        "logp": 6.7408000000000055,
+        "hbd": 3,
+        "hba": 9,
+        "rotb": 10,
+        "charge": 0
+      },
+      "canon": "NCc1ccc(OCCCc2sc(-c3ccc4c(c3)/C(=N/Nc3nc5ccccc5s3)CCC4)nc2C(=O)O)cc1"
+    },
+    {
+      "name": "A-1331852",
+      "smiles": "CC1=C(C=NN1CC23CC4CC(C2)CC(C4)C3)C5=C(N=C(C=C5)N6CCC7=C(C6)C(=CC=C7)C(=O)NC8=NC9=CC=CC=C9S8)C(=O)O",
+      "source": "Leverson et al. Sci Transl Med 2015",
+      "role": "bclxl_inhibitor",
+      "props": {
+        "mw": 658.8280000000003,
+        "logp": 7.592820000000008,
+        "hbd": 2,
+        "hba": 7,
+        "rotb": 7,
+        "charge": 0
+      },
+      "canon": "Cc1c(-c2ccc(N3CCc4cccc(C(=O)Nc5nc6ccccc6s5)c4C3)nc2C(=O)O)cnn1CC12CC3CC(CC(C3)C1)C2"
+    }
+  ],
+  "sirt1": [
+    {
+      "name": "4TQ",
+      "smiles": "C[C@H]1CN(C2=C(N1C(=O)NC3=CC=CC(=C3)C4=CN=CO4)N=C(C=C2)C5=CC(=CC=C5)C(F)(F)F)C",
+      "source": "PDB 4ZZJ ligand (4TQ); Dai et al. 2015",
+      "role": "reference_activator",
+      "props": {
+        "mw": 493.48900000000015,
+        "logp": 6.2992000000000035,
+        "hbd": 1,
+        "hba": 5,
+        "rotb": 3,
+        "charge": 0
+      },
+      "canon": "C[C@H]1CN(C)c2ccc(-c3cccc(C(F)(F)F)c3)nc2N1C(=O)Nc1cccc(-c2cnco2)c1"
+    },
+    {
+      "name": "SRT1720",
+      "smiles": "C1CN(CCN1)CC2=CSC3=NC(=CN23)C4=CC=CC=C4NC(=O)C5=NC6=CC=CC=C6N=C5",
+      "source": "Milne et al. Nature 2007; Pacholec et al. J Biol Chem 2010 (rebuttal)",
+      "role": "sirt1_activator_claimed",
+      "props": {
+        "mw": 469.5740000000002,
+        "logp": 3.6635000000000018,
+        "hbd": 2,
+        "hba": 7,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "O=C(Nc1ccccc1-c1cn2c(CN3CCNCC3)csc2n1)c1cnc2ccccc2n1"
+    },
+    {
+      "name": "SRT2104",
+      "smiles": "CC1=C(SC(=N1)C2=CN=CC=C2)C(=O)NC3=CC=CC=C3C4=CN5C(=CSC5=N4)CN6CCOCC6",
+      "source": "Milne et al. / Sirtris STAC series",
+      "role": "sirt1_activator_claimed",
+      "props": {
+        "mw": 516.6520000000003,
+        "logp": 4.974220000000004,
+        "hbd": 1,
+        "hba": 8,
+        "rotb": 6,
+        "charge": 0
+      },
+      "canon": "Cc1nc(-c2cccnc2)sc1C(=O)Nc1ccccc1-c1cn2c(CN3CCOCC3)csc2n1"
+    },
+    {
+      "name": "SRT2183",
+      "smiles": "C1CN(C[C@@H]1O)CC2=CSC3=NC(=CN23)C4=CC=CC=C4NC(=O)C5=CC6=CC=CC=C6C=C5",
+      "source": "Milne et al. Nature 2007; Pacholec et al. J Biol Chem 2010 (rebuttal)",
+      "role": "sirt1_activator_claimed",
+      "props": {
+        "mw": 468.58200000000016,
+        "logp": 5.034900000000004,
+        "hbd": 2,
+        "hba": 5,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "O=C(Nc1ccccc1-c1cn2c(CN3CC[C@@H](O)C3)csc2n1)c1ccc2ccccc2c1"
+    }
+  ],
+  "bclxl_reference_only": [
+    {
+      "name": "venetoclax",
+      "smiles": "CC1(CCC(=C(C1)C2=CC=C(C=C2)Cl)CN3CCN(CC3)C4=CC(=C(C=C4)C(=O)NS(=O)(=O)C5=CC(=C(C=C5)NCC6CCOCC6)[N+](=O)[O-])OC7=CN=C8C(=C7)C=CN8)C",
+      "source": "Souers et al. Nat Med 2013",
+      "role": "bcl2_inhibitor",
+      "props": {
+        "mw": 868.4569999999998,
+        "logp": 8.659900000000006,
+        "hbd": 3,
+        "hba": 11,
+        "rotb": 13,
+        "charge": 0
+      },
+      "canon": "CC1(C)CCC(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NCC5CCOCC5)c([N+](=O)[O-])c4)c(Oc4cnc5[nH]ccc5c4)c3)CC2)=C(c2ccc(Cl)cc2)C1",
+      "note": "BCL-2-selective; excluded from active set, rank reported for reference"
+    }
+  ]
+}

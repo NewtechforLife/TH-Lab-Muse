@@ -1,0 +1,5090 @@
+{
+  "protocol": {
+    "seeds": [
+      11,
+      23,
+      47,
+      101,
+      202
+    ],
+    "n_conformers_per_compound": 10,
+    "exhaustiveness": 8,
+    "n_poses": 9,
+    "targets": {
+      "nampt": {
+        "label": "NAMPT (8DSC v3 rear channel)",
+        "box_size_A": 20.0,
+        "center": [
+          14.404,
+          1.381,
+          -6.071
+        ]
+      },
+      "sirt1": {
+        "label": "SIRT1 (4ZZJ allosteric site)",
+        "box_size_A": 20.0,
+        "center": [
+          -0.558,
+          44.823,
+          -0.327
+        ]
+      }
+    }
+  },
+  "jobs": {
+    "nampt:aprepitant": {
+      "target": "nampt",
+      "compound": "aprepitant",
+      "name_ko": "아프레피탄트",
+      "slug": "chembl1471",
+      "chembl_id": "CHEMBL1471",
+      "smiles": "C[C@@H](O[C@H]1OCCN(Cc2n[nH]c(=O)[nH]2)[C@H]1c1ccc(F)cc1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+      "expansion_combined_rank": 2,
+      "expansion_top_affinity": -10.83,
+      "seed_robustness": {
+        "symmetry_permutations": 144,
+        "original_top_affinity": -10.83,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -10.848400000000002,
+          "sd_sample": 0.0299466191747917,
+          "median": -10.848,
+          "min": -10.881,
+          "max": -10.801,
+          "range": 0.08000000000000007
+        },
+        "n_stronger_than_original": 4,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.026146304106080334,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.05899917537874062,
+          "sd_sample": 0.017611933122916933,
+          "median": 0.061801856857479576,
+          "min": 0.030530445593016098,
+          "max": 0.0836197959233955,
+          "range": 0.0530893503303794
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.05847517280271847,
+          "sd_sample": 0.016625448714339092,
+          "median": 0.0552561602289126,
+          "min": 0.039614016083581685,
+          "max": 0.08503020131185836,
+          "range": 0.04541618522827667
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -10.848400000000002
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "PHE193A": 5,
+          "ILE351A": 5,
+          "VAL242A": 5,
+          "ASP219A": 5,
+          "HIS191A": 5,
+          "PRO307A": 5,
+          "ARG349A": 5,
+          "SER275A": 5,
+          "THR304A": 5,
+          "ILE378A": 5,
+          "GLU376A": 5,
+          "ALA379A": 5,
+          "ILE309A": 5,
+          "LYS189A": 5,
+          "TYR240A": 5,
+          "PRO346A": 5,
+          "SER241A": 5,
+          "TYR188A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -10.865,
+            "all_affinities": [
+              -10.865,
+              -10.852,
+              -10.073,
+              -10.069,
+              -10.03,
+              -9.942,
+              -9.893,
+              -9.883,
+              -9.757
+            ],
+            "centroid": [
+              14.729135135135135,
+              2.334891891891892,
+              -4.967540540540541
+            ],
+            "centroid_dist_to_box_center_A": 1.4944046895627023,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.08503020131185836,
+            "nam_min_dist_top_pose_A": 4.313333977331224,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -10.881,
+            "all_affinities": [
+              -10.881,
+              -10.848,
+              -10.151,
+              -10.081,
+              -10.056,
+              -9.945,
+              -9.923,
+              -9.92,
+              -9.781
+            ],
+            "centroid": [
+              14.784,
+              2.3282702702702704,
+              -4.94618918918919
+            ],
+            "centroid_dist_to_box_center_A": 1.5188549387794685,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.0552561602289126,
+            "nam_min_dist_top_pose_A": 4.299373093835891,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -10.847,
+            "all_affinities": [
+              -10.847,
+              -10.8,
+              -10.09,
+              -10.083,
+              -10.072,
+              -10.069,
+              -9.905,
+              -9.889,
+              -9.818
+            ],
+            "centroid": [
+              14.756297297297301,
+              2.3350540540540545,
+              -4.94318918918919
+            ],
+            "centroid_dist_to_box_center_A": 1.518647341788638,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.039614016083581685,
+            "nam_min_dist_top_pose_A": 4.305134724953449,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -10.801,
+            "all_affinities": [
+              -10.801,
+              -10.715,
+              -10.061,
+              -10.06,
+              -10.046,
+              -10.017,
+              -9.941,
+              -9.909,
+              -9.853
+            ],
+            "centroid": [
+              14.730486486486488,
+              2.342162162162161,
+              -4.920297297297297
+            ],
+            "centroid_dist_to_box_center_A": 1.5344519666114795,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.059725950718169295,
+            "nam_min_dist_top_pose_A": 4.294370850310905,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -10.848,
+            "all_affinities": [
+              -10.848,
+              -10.817,
+              -10.138,
+              -10.082,
+              -10.072,
+              -10.068,
+              -9.937,
+              -9.902,
+              -9.891
+            ],
+            "centroid": [
+              14.737297297297296,
+              2.338135135135136,
+              -4.9361891891891885
+            ],
+            "centroid_dist_to_box_center_A": 1.5215092282431046,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.0527495356710704,
+            "nam_min_dist_top_pose_A": 4.3256340575689025,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 5,
+          "mean": 4.3075693408000735,
+          "sd_sample": 0.012317375898354533,
+          "median": 4.305134724953449,
+          "min": 4.294370850310905,
+          "max": 4.3256340575689025,
+          "range": 0.03126320725799747
+        },
+        "n_top_poses_nam_distal": 5
+      },
+      "conformer_input_diversity": {
+        "min": 1.0689528842324636,
+        "median": 2.6880016133259343,
+        "max": 3.422793159308307
+      },
+      "conformer_spacing_A": 1.0,
+      "conformer_consistency": {
+        "symmetry_permutations": 144,
+        "original_top_affinity": -10.83,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -10.730599999999999,
+          "sd_sample": 0.08664256075009157,
+          "median": -10.7085,
+          "min": -10.893,
+          "max": -10.601,
+          "range": 0.2919999999999998
+        },
+        "n_stronger_than_original": 2,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 0.20789485937995383,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 0.4967668156102771,
+          "sd_sample": 0.5047826848704712,
+          "median": 0.17747104826695811,
+          "min": 0.032761628841135614,
+          "max": 1.2035703754449296,
+          "range": 1.170808746603794
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 0.9544576803225933,
+          "sd_sample": 0.46004736502161536,
+          "median": 1.1719594513320077,
+          "min": 0.056222771187482326,
+          "max": 1.1935696856885212,
+          "range": 1.1373469145010389
+        },
+        "n_within_2A_of_original_pose": 10,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 10,
+            "members": [
+              "aprepitant_conf01",
+              "aprepitant_conf02",
+              "aprepitant_conf03",
+              "aprepitant_conf04",
+              "aprepitant_conf05",
+              "aprepitant_conf06",
+              "aprepitant_conf07",
+              "aprepitant_conf08",
+              "aprepitant_conf09",
+              "aprepitant_conf10"
+            ],
+            "mean_top_affinity": -10.730599999999999
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.949206349206349,
+          "sd_sample": 0.06915575947260906,
+          "median": 1.0,
+          "min": 0.8571428571428571,
+          "max": 1.0,
+          "range": 0.1428571428571429
+        },
+        "contacts_in_at_least_half": {
+          "ILE351A": 10,
+          "HIS191A": 10,
+          "GLU376A": 10,
+          "PRO307A": 10,
+          "PRO346A": 10,
+          "ASP219A": 10,
+          "ILE378A": 10,
+          "ILE309A": 10,
+          "LYS189A": 10,
+          "PHE193A": 10,
+          "VAL242A": 10,
+          "ARG349A": 10,
+          "THR304A": 10,
+          "ALA379A": 10,
+          "TYR240A": 10,
+          "SER275A": 10,
+          "SER241A": 10,
+          "TYR188A": 10,
+          "VAL350A": 8,
+          "GLY217A": 8,
+          "PRO273A": 8
+        },
+        "rows": [
+          {
+            "label": "aprepitant_conf01",
+            "top_affinity": -10.698,
+            "all_affinities": [
+              -10.698,
+              -10.615,
+              -9.98,
+              -9.964,
+              -9.714,
+              -9.636,
+              -9.598,
+              -9.495,
+              -9.247
+            ],
+            "centroid": [
+              14.484324324324326,
+              2.678810810810811,
+              -5.233756756756758
+            ],
+            "centroid_dist_to_box_center_A": 1.5465255077405078,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.172767251856491,
+            "nam_min_dist_top_pose_A": 4.366561461836991,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf02",
+            "top_affinity": -10.745,
+            "all_affinities": [
+              -10.745,
+              -10.612,
+              -9.951,
+              -9.91,
+              -9.667,
+              -9.491,
+              -9.322,
+              -9.222,
+              -9.214
+            ],
+            "centroid": [
+              14.492837837837838,
+              2.6840540540540543,
+              -5.262675675675675
+            ],
+            "centroid_dist_to_box_center_A": 1.5359785944188102,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1711516508075244,
+            "nam_min_dist_top_pose_A": 4.388810886789268,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf03",
+            "top_affinity": -10.727,
+            "all_affinities": [
+              -10.727,
+              -10.618,
+              -9.928,
+              -9.921,
+              -9.735,
+              -9.663,
+              -9.494,
+              -9.269,
+              -9.223
+            ],
+            "centroid": [
+              14.49862162162162,
+              2.6763243243243253,
+              -5.274918918918918
+            ],
+            "centroid_dist_to_box_center_A": 1.5233395695378618,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.177902602315039,
+            "nam_min_dist_top_pose_A": 4.400026704464417,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf04",
+            "top_affinity": -10.702,
+            "all_affinities": [
+              -10.702,
+              -10.543,
+              -10.14,
+              -10.111,
+              -9.584,
+              -9.573,
+              -9.555,
+              -9.535,
+              -9.527
+            ],
+            "centroid": [
+              14.501918918918916,
+              2.734783783783784,
+              -5.232891891891892
+            ],
+            "centroid_dist_to_box_center_A": 1.595225328533477,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1935696856885212,
+            "nam_min_dist_top_pose_A": 4.340078570717355,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf05",
+            "top_affinity": -10.709,
+            "all_affinities": [
+              -10.709,
+              -10.589,
+              -10.154,
+              -10.095,
+              -9.609,
+              -9.576,
+              -9.481,
+              -9.371,
+              -8.863
+            ],
+            "centroid": [
+              14.521108108108107,
+              2.697378378378379,
+              -5.261891891891891
+            ],
+            "centroid_dist_to_box_center_A": 1.5495877757174754,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1836223260866663,
+            "nam_min_dist_top_pose_A": 4.369882492699318,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf06",
+            "top_affinity": -10.601,
+            "all_affinities": [
+              -10.601,
+              -10.48,
+              -10.097,
+              -10.036,
+              -10.027,
+              -9.731,
+              -9.639,
+              -9.421,
+              -9.382
+            ],
+            "centroid": [
+              14.649081081081084,
+              2.6719729729729735,
+              -5.214486486486486
+            ],
+            "centroid_dist_to_box_center_A": 1.56853159103724,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1764620576002325,
+            "nam_min_dist_top_pose_A": 4.346211683754025,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf07",
+            "top_affinity": -10.708,
+            "all_affinities": [
+              -10.708,
+              -10.424,
+              -10.113,
+              -10.1,
+              -9.616,
+              -9.581,
+              -9.471,
+              -9.466,
+              -9.451
+            ],
+            "centroid": [
+              14.544756756756755,
+              2.649405405405405,
+              -5.264702702702702
+            ],
+            "centroid_dist_to_box_center_A": 1.5095628733720425,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1564066782085813,
+            "nam_min_dist_top_pose_A": 4.402509284487655,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "5/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf08",
+            "top_affinity": -10.663,
+            "all_affinities": [
+              -10.663,
+              -10.482,
+              -10.076,
+              -10.039,
+              -9.592,
+              -9.539,
+              -9.528,
+              -9.402,
+              -9.371
+            ],
+            "centroid": [
+              14.554243243243242,
+              2.6560270270270268,
+              -5.275837837837836
+            ],
+            "centroid_dist_to_box_center_A": 1.51014893832497,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO273A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1482462891472982,
+            "nam_min_dist_top_pose_A": 4.421614750292025,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "5/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf09",
+            "top_affinity": -10.893,
+            "all_affinities": [
+              -10.893,
+              -10.778,
+              -10.098,
+              -10.087,
+              -9.927,
+              -9.884,
+              -9.822,
+              -9.536,
+              -9.495
+            ],
+            "centroid": [
+              14.68991891891892,
+              2.3666756756756757,
+              -4.954945945945945
+            ],
+            "centroid_dist_to_box_center_A": 1.516206719871982,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.10822549032809593,
+            "nam_min_dist_top_pose_A": 4.301483116321626,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "aprepitant_conf10",
+            "top_affinity": -10.86,
+            "all_affinities": [
+              -10.86,
+              -10.83,
+              -10.11,
+              -9.987,
+              -9.95,
+              -9.92,
+              -9.825,
+              -9.824,
+              -9.752
+            ],
+            "centroid": [
+              14.76818918918919,
+              2.3354864864864857,
+              -4.914054054054056
+            ],
+            "centroid_dist_to_box_center_A": 1.5434384147896383,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "PRO346A",
+              "SER241A",
+              "SER275A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.056222771187482326,
+            "nam_min_dist_top_pose_A": 4.283987628366824,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 10,
+          "mean": 4.36211665797295,
+          "sd_sample": 0.04462264291814611,
+          "median": 4.3682219772681545,
+          "min": 4.283987628366824,
+          "max": 4.421614750292025,
+          "range": 0.13762712192520077
+        },
+        "n_top_poses_nam_distal": 10
+      }
+    },
+    "nampt:zuranolone": {
+      "target": "nampt",
+      "compound": "zuranolone",
+      "name_ko": "주라놀론",
+      "slug": "chembl4105630",
+      "chembl_id": "CHEMBL4105630",
+      "smiles": "C[C@@]1(O)CC[C@H]2[C@H](CC[C@@H]3[C@@H]2CC[C@]2(C)[C@@H](C(=O)Cn4cc(C#N)cn4)CC[C@@H]32)C1",
+      "expansion_combined_rank": 9,
+      "expansion_top_affinity": -10.311,
+      "seed_robustness": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.311,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -10.3324,
+          "sd_sample": 0.04311960111132806,
+          "median": -10.324,
+          "min": -10.393,
+          "max": -10.283,
+          "range": 0.11000000000000121
+        },
+        "n_stronger_than_original": 3,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.05034010550468016,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.13980171638117575,
+          "sd_sample": 0.0306440755595711,
+          "median": 0.1418738732389789,
+          "min": 0.0971447373767619,
+          "max": 0.1840520759640235,
+          "range": 0.08690733858726161
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.22865401410887287,
+          "sd_sample": 0.05385731726708591,
+          "median": 0.22629818087352496,
+          "min": 0.14696802373305565,
+          "max": 0.2854168296836518,
+          "range": 0.13844880595059614
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -10.3324
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 0.9412087912087912,
+          "sd_sample": 0.045827821114485426,
+          "median": 0.9285714285714286,
+          "min": 0.8571428571428571,
+          "max": 1.0,
+          "range": 0.1428571428571429
+        },
+        "contacts_in_at_least_half": {
+          "PHE193A": 5,
+          "GLN92B": 5,
+          "ILE351A": 5,
+          "ASP219A": 5,
+          "HIS191A": 5,
+          "VAL242A": 5,
+          "ALA379A": 5,
+          "ILE309A": 5,
+          "TYR240A": 5,
+          "SER275A": 5,
+          "SER241A": 5,
+          "TYR188A": 5,
+          "PRO273A": 4
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -10.306,
+            "all_affinities": [
+              -10.306,
+              -10.182,
+              -10.022,
+              -9.941,
+              -9.485,
+              -9.281,
+              -9.227,
+              -9.145,
+              -9.144
+            ],
+            "centroid": [
+              17.195333333333334,
+              2.0614000000000003,
+              -3.5394666666666654
+            ],
+            "centroid_dist_to_box_center_A": 3.8292488761577728,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA244A",
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.2854168296836518,
+            "nam_min_dist_top_pose_A": 2.998551316886206,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -10.393,
+            "all_affinities": [
+              -10.393,
+              -10.163,
+              -10.159,
+              -10.011,
+              -9.927,
+              -9.708,
+              -9.553,
+              -9.544,
+              -9.535
+            ],
+            "centroid": [
+              17.172000000000004,
+              2.0706999999999995,
+              -3.474366666666666
+            ],
+            "centroid_dist_to_box_center_A": 3.8574622172845454,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.2165039645518454,
+            "nam_min_dist_top_pose_A": 3.0857520963291916,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -10.283,
+            "all_affinities": [
+              -10.283,
+              -10.105,
+              -10.034,
+              -9.976,
+              -9.925,
+              -9.703,
+              -9.194,
+              -9.174,
+              -7.646
+            ],
+            "centroid": [
+              17.194833333333335,
+              2.0959999999999996,
+              -3.480199999999999
+            ],
+            "centroid_dist_to_box_center_A": 3.874560663410041,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.22629818087352496,
+            "nam_min_dist_top_pose_A": 3.0476369534444228,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -10.356,
+            "all_affinities": [
+              -10.356,
+              -10.149,
+              -10.095,
+              -9.972,
+              -9.951,
+              -9.718,
+              -9.684,
+              -9.49,
+              -9.199
+            ],
+            "centroid": [
+              17.240900000000003,
+              2.033733333333333,
+              -3.4743999999999997
+            ],
+            "centroid_dist_to_box_center_A": 3.90081965418096,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.2680830717022866,
+            "nam_min_dist_top_pose_A": 3.065642020849793,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "5/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -10.324,
+            "all_affinities": [
+              -10.324,
+              -10.183,
+              -10.062,
+              -10.002,
+              -9.752,
+              -9.734,
+              -9.27,
+              -9.241,
+              -9.231
+            ],
+            "centroid": [
+              17.153933333333327,
+              2.128233333333333,
+              -3.473933333333333
+            ],
+            "centroid_dist_to_box_center_A": 3.8555474660978173,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.14696802373305565,
+            "nam_min_dist_top_pose_A": 3.117562669779069,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 5,
+          "mean": 3.0630290114577368,
+          "sd_sample": 0.04441670530670567,
+          "median": 3.065642020849793,
+          "min": 2.998551316886206,
+          "max": 3.117562669779069,
+          "range": 0.11901135289286291
+        },
+        "n_top_poses_nam_distal": 0
+      },
+      "conformer_input_diversity": {
+        "min": 1.0148776194737648,
+        "median": 1.7805101595807244,
+        "max": 2.878954690751171
+      },
+      "conformer_spacing_A": 1.0,
+      "conformer_consistency": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.311,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -9.928799999999999,
+          "sd_sample": 0.2639468801777274,
+          "median": -9.843,
+          "min": -10.38,
+          "max": -9.56,
+          "range": 0.8200000000000003
+        },
+        "n_stronger_than_original": 2,
+        "n_within_0p5_of_original": 7,
+        "centroid_rms_spread_A": 0.8279438727487648,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 3.004632987268291,
+          "sd_sample": 2.5847957401211508,
+          "median": 0.962027996820605,
+          "min": 0.07954642250493307,
+          "max": 5.785897942411359,
+          "range": 5.706351519906426
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 4.533336572273904,
+          "sd_sample": 2.291728072506735,
+          "median": 5.935367530635369,
+          "min": 1.1075518798984845,
+          "max": 5.9933991663051,
+          "range": 4.885847286406615
+        },
+        "n_within_2A_of_original_pose": 3,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 7,
+            "members": [
+              "zuranolone_conf01",
+              "zuranolone_conf02",
+              "zuranolone_conf03",
+              "zuranolone_conf04",
+              "zuranolone_conf05",
+              "zuranolone_conf06",
+              "zuranolone_conf07"
+            ],
+            "mean_top_affinity": -9.780857142857144
+          },
+          {
+            "cluster": 1,
+            "size": 3,
+            "members": [
+              "zuranolone_conf08",
+              "zuranolone_conf09",
+              "zuranolone_conf10"
+            ],
+            "mean_top_affinity": -10.274000000000001
+          }
+        ],
+        "dominant_cluster_fraction": 0.7,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.6676780185758514,
+          "sd_sample": 0.2136615776968242,
+          "median": 0.7058823529411765,
+          "min": 0.4,
+          "max": 1.0,
+          "range": 0.6
+        },
+        "contacts_in_at_least_half": {
+          "VAL242A": 10,
+          "GLN92B": 10,
+          "HIS191A": 10,
+          "ALA379A": 10,
+          "ILE309A": 10,
+          "TYR240A": 10,
+          "SER241A": 10,
+          "TYR188A": 10,
+          "PRO273A": 8,
+          "PHE91B": 7,
+          "GLY217A": 7,
+          "PRO307A": 7,
+          "ARG349A": 7,
+          "LYS189A": 5
+        },
+        "rows": [
+          {
+            "label": "zuranolone_conf01",
+            "top_affinity": -9.837,
+            "all_affinities": [
+              -9.837,
+              -9.638,
+              -9.375,
+              -9.114,
+              -9.024,
+              -8.842,
+              -8.739,
+              -8.629,
+              -8.623
+            ],
+            "centroid": [
+              16.04263333333333,
+              2.0182333333333333,
+              -5.320866666666665
+            ],
+            "centroid_dist_to_box_center_A": 1.9115139392638485,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "LYS189A",
+              "PHE91B",
+              "PRO273A",
+              "PRO307A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.923202295492982,
+            "nam_min_dist_top_pose_A": 8.770553916372672,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf02",
+            "top_affinity": -9.849,
+            "all_affinities": [
+              -9.849,
+              -9.483,
+              -9.452,
+              -9.166,
+              -9.1,
+              -9.043,
+              -8.667,
+              -8.563,
+              -8.504
+            ],
+            "centroid": [
+              15.909633333333336,
+              2.0140000000000002,
+              -5.300866666666667
+            ],
+            "centroid_dist_to_box_center_A": 1.8057480681300926,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "LYS189A",
+              "PHE91B",
+              "PRO307A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.947532765777756,
+            "nam_min_dist_top_pose_A": 8.71256208012316,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf03",
+            "top_affinity": -9.849,
+            "all_affinities": [
+              -9.849,
+              -9.55,
+              -9.312,
+              -8.738,
+              -8.67,
+              -8.58,
+              -8.509,
+              -8.407,
+              -8.319
+            ],
+            "centroid": [
+              16.031766666666663,
+              1.9534,
+              -5.383866666666667
+            ],
+            "centroid_dist_to_box_center_A": 1.8572609668242304,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "LYS189A",
+              "PHE91B",
+              "PRO273A",
+              "PRO307A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.961153054010048,
+            "nam_min_dist_top_pose_A": 8.917435337584456,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf04",
+            "top_affinity": -9.801,
+            "all_affinities": [
+              -9.801,
+              -9.261,
+              -9.14,
+              -8.939,
+              -8.893,
+              -8.629,
+              -8.592,
+              -8.432,
+              -8.417
+            ],
+            "centroid": [
+              16.022000000000002,
+              2.0363,
+              -5.431633333333331
+            ],
+            "centroid_dist_to_box_center_A": 1.8590674609718858,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "PHE91B",
+              "PRO273A",
+              "PRO307A",
+              "SER241A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.9933991663051,
+            "nam_min_dist_top_pose_A": 8.921245204566457,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf05",
+            "top_affinity": -9.56,
+            "all_affinities": [
+              -9.56,
+              -9.482,
+              -9.377,
+              -9.2,
+              -9.112,
+              -8.743,
+              -8.632,
+              -8.529,
+              -8.131
+            ],
+            "centroid": [
+              15.934566666666662,
+              1.9355999999999998,
+              -5.190433333333333
+            ],
+            "centroid_dist_to_box_center_A": 1.8508411967415088,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASP184A",
+              "GLN92B",
+              "GLY185A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "LYS189A",
+              "PHE91B",
+              "PRO307A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.894205094836793,
+            "nam_min_dist_top_pose_A": 8.507138179199865,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf06",
+            "top_affinity": -9.811,
+            "all_affinities": [
+              -9.811,
+              -9.702,
+              -9.374,
+              -9.283,
+              -9.103,
+              -8.788,
+              -8.78,
+              -8.47,
+              -8.428
+            ],
+            "centroid": [
+              16.022133333333336,
+              1.9273,
+              -5.370700000000001
+            ],
+            "centroid_dist_to_box_center_A": 1.8458654513383288,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLU376A",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "LYS189A",
+              "PHE91B",
+              "PRO273A",
+              "PRO307A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.98768613906908,
+            "nam_min_dist_top_pose_A": 8.861177066281885,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "6/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf07",
+            "top_affinity": -9.759,
+            "all_affinities": [
+              -9.759,
+              -9.189,
+              -9.138,
+              -8.985,
+              -8.744,
+              -8.703,
+              -8.265,
+              -8.2,
+              -8.101
+            ],
+            "centroid": [
+              16.082400000000003,
+              1.9517000000000002,
+              -5.417666666666667
+            ],
+            "centroid_dist_to_box_center_A": 1.8893304354835485,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "GLN92B",
+              "GLY217A",
+              "HIS191A",
+              "ILE309A",
+              "PHE91B",
+              "PRO273A",
+              "PRO307A",
+              "SER241A",
+              "THR304A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 5.9840586728407,
+            "nam_min_dist_top_pose_A": 8.903844338261985,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 0
+          },
+          {
+            "label": "zuranolone_conf08",
+            "top_affinity": -10.356,
+            "all_affinities": [
+              -10.356,
+              -9.944,
+              -9.863,
+              -9.816,
+              -9.229,
+              -9.215,
+              -9.121,
+              -9.034,
+              -9.015
+            ],
+            "centroid": [
+              16.9558,
+              1.9490999999999998,
+              -3.846299999999999
+            ],
+            "centroid_dist_to_box_center_A": 3.4327410243127874,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1572785749334513,
+            "nam_min_dist_top_pose_A": 3.3667389266172685,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 1
+          },
+          {
+            "label": "zuranolone_conf09",
+            "top_affinity": -10.086,
+            "all_affinities": [
+              -10.086,
+              -10.059,
+              -10.014,
+              -9.952,
+              -9.659,
+              -9.537,
+              -9.517,
+              -9.418,
+              -9.157
+            ],
+            "centroid": [
+              17.08203333333334,
+              2.0786333333333333,
+              -3.9373666666666676
+            ],
+            "centroid_dist_to_box_center_A": 3.494416403826733,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.377298079574643,
+            "nam_min_dist_top_pose_A": 3.2951517415742786,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 1
+          },
+          {
+            "label": "zuranolone_conf10",
+            "top_affinity": -10.38,
+            "all_affinities": [
+              -10.38,
+              -9.83,
+              -9.741,
+              -9.576,
+              -9.535,
+              -9.523,
+              -9.317,
+              -9.279,
+              -8.956
+            ],
+            "centroid": [
+              16.99673333333333,
+              1.989733333333333,
+              -3.797933333333333
+            ],
+            "centroid_dist_to_box_center_A": 3.5013789397892925,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ASP219A",
+              "GLN92B",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "PHE193A",
+              "PRO273A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 1.1075518798984845,
+            "nam_min_dist_top_pose_A": 3.30242062735806,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "7/9",
+            "cluster": 1
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 10,
+          "mean": 7.155826741794007,
+          "sd_sample": 2.6489264159541537,
+          "median": 8.741557998247917,
+          "min": 3.2951517415742786,
+          "max": 8.921245204566457,
+          "range": 5.626093462992179
+        },
+        "n_top_poses_nam_distal": 7
+      }
+    },
+    "nampt:abiraterone": {
+      "target": "nampt",
+      "compound": "abiraterone",
+      "name_ko": "아비라테론",
+      "slug": "chembl254328",
+      "chembl_id": "CHEMBL254328",
+      "smiles": "C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(c3cccnc3)=CC[C@@H]12",
+      "expansion_combined_rank": 12,
+      "expansion_top_affinity": -10.291,
+      "seed_robustness": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.291,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -10.2854,
+          "sd_sample": 0.004037325847637298,
+          "median": -10.284,
+          "min": -10.291,
+          "max": -10.281,
+          "range": 0.009999999999999787
+        },
+        "n_stronger_than_original": 0,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.018421257337475686,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.03586706400907454,
+          "sd_sample": 0.025739155631686307,
+          "median": 0.029680605700026303,
+          "min": 0.005964639392027355,
+          "max": 0.06954992672672138,
+          "range": 0.06358528733469403
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.026700264260782237,
+          "sd_sample": 0.015831585242000453,
+          "median": 0.029608340820685117,
+          "min": 0.0007071067811865059,
+          "max": 0.044076419650769874,
+          "range": 0.04336931286958337
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -10.2854
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "VAL242A": 5,
+          "PRO307A": 5,
+          "ARG349A": 5,
+          "PRO273A": 5,
+          "ASN377A": 5,
+          "ILE378A": 5,
+          "GLU376A": 5,
+          "ALA379A": 5,
+          "ILE309A": 5,
+          "LYS189A": 5,
+          "TYR240A": 5,
+          "VAL350A": 5,
+          "TYR188A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -10.281,
+            "all_affinities": [
+              -10.281,
+              -10.179,
+              -10.115,
+              -9.942,
+              -9.423,
+              -9.275,
+              -9.24,
+              -9.155,
+              -9.132
+            ],
+            "centroid": [
+              15.93923076923077,
+              1.6316538461538461,
+              -4.909538461538461
+            ],
+            "centroid_dist_to_box_center_A": 1.9413278369997329,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.029608340820685117,
+            "nam_min_dist_top_pose_A": 9.060597441670168,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -10.284,
+            "all_affinities": [
+              -10.284,
+              -10.184,
+              -10.078,
+              -9.959,
+              -9.957,
+              -9.231,
+              -9.171,
+              -9.118,
+              -9.037
+            ],
+            "centroid": [
+              15.939192307692307,
+              1.6295769230769228,
+              -4.9125000000000005
+            ],
+            "centroid_dist_to_box_center_A": 1.9392596933582726,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.029892757033718464,
+            "nam_min_dist_top_pose_A": 9.062297446012241,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -10.283,
+            "all_affinities": [
+              -10.283,
+              -10.183,
+              -10.117,
+              -9.984,
+              -9.29,
+              -9.233,
+              -9.179,
+              -9.146,
+              -9.14
+            ],
+            "centroid": [
+              15.941153846153847,
+              1.6011153846153845,
+              -4.94623076923077
+            ],
+            "centroid_dist_to_box_center_A": 1.9173936872158388,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.044076419650769874,
+            "nam_min_dist_top_pose_A": 9.091959744741505,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -10.288,
+            "all_affinities": [
+              -10.288,
+              -10.161,
+              -10.084,
+              -9.966,
+              -9.928,
+              -9.294,
+              -8.863,
+              -8.352,
+              -8.06
+            ],
+            "centroid": [
+              15.942615384615387,
+              1.6336153846153847,
+              -4.912923076923077
+            ],
+            "centroid_dist_to_box_center_A": 1.9422394275894117,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.0292166970175512,
+            "nam_min_dist_top_pose_A": 9.058975825114008,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -10.291,
+            "all_affinities": [
+              -10.291,
+              -10.19,
+              -10.123,
+              -9.983,
+              -9.222,
+              -9.1,
+              -9.051,
+              -8.771,
+              -8.726
+            ],
+            "centroid": [
+              15.947000000000003,
+              1.6288846153846153,
+              -4.9260769230769235
+            ],
+            "centroid_dist_to_box_center_A": 1.9373034441241754,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.0007071067811865059,
+            "nam_min_dist_top_pose_A": 9.064525690845606,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 5,
+          "mean": 9.067671229676707,
+          "sd_sample": 0.013732738863149477,
+          "median": 9.062297446012241,
+          "min": 9.058975825114008,
+          "max": 9.091959744741505,
+          "range": 0.03298391962749747
+        },
+        "n_top_poses_nam_distal": 5
+      },
+      "conformer_input_diversity": {
+        "min": 0.3233012298740082,
+        "median": 0.7358417786398413,
+        "max": 1.085055115101497
+      },
+      "conformer_spacing_A": 0.3,
+      "conformer_consistency": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.291,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -10.2183,
+          "sd_sample": 0.27059360672417976,
+          "median": -10.2685,
+          "min": -10.577,
+          "max": -9.69,
+          "range": 0.8870000000000005
+        },
+        "n_stronger_than_original": 3,
+        "n_within_0p5_of_original": 9,
+        "centroid_rms_spread_A": 1.46348833626026,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 3.9472956208879477,
+          "sd_sample": 2.6271218497457904,
+          "median": 5.619748050744459,
+          "min": 0.04534101556325897,
+          "max": 6.494008522654378,
+          "range": 6.448667507091119
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 3.237276526869098,
+          "sd_sample": 2.998996645626018,
+          "median": 3.1440984274034776,
+          "min": 0.025220565478928512,
+          "max": 6.503673021395738,
+          "range": 6.478452455916809
+        },
+        "n_within_2A_of_original_pose": 4,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 4,
+            "members": [
+              "abiraterone_conf01",
+              "abiraterone_conf02",
+              "abiraterone_conf03",
+              "abiraterone_conf04"
+            ],
+            "mean_top_affinity": -10.41975
+          },
+          {
+            "cluster": 1,
+            "size": 4,
+            "members": [
+              "abiraterone_conf06",
+              "abiraterone_conf07",
+              "abiraterone_conf08",
+              "abiraterone_conf10"
+            ],
+            "mean_top_affinity": -10.21625
+          },
+          {
+            "cluster": 2,
+            "size": 2,
+            "members": [
+              "abiraterone_conf05",
+              "abiraterone_conf09"
+            ],
+            "mean_top_affinity": -9.8195
+          }
+        ],
+        "dominant_cluster_fraction": 0.4,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.6057060219784005,
+          "sd_sample": 0.2504310459986074,
+          "median": 0.45,
+          "min": 0.35,
+          "max": 1.0,
+          "range": 0.65
+        },
+        "contacts_in_at_least_half": {
+          "VAL242A": 10,
+          "ARG349A": 10,
+          "ALA379A": 10,
+          "ILE309A": 10,
+          "LYS189A": 10,
+          "TYR188A": 10,
+          "ILE378A": 9,
+          "GLU376A": 9,
+          "PRO273A": 6,
+          "ASN377A": 6,
+          "VAL350A": 6,
+          "SER241A": 6,
+          "PRO307A": 5,
+          "TYR240A": 5
+        },
+        "rows": [
+          {
+            "label": "abiraterone_conf01",
+            "top_affinity": -10.289,
+            "all_affinities": [
+              -10.289,
+              -10.125,
+              -10.082,
+              -9.932,
+              -9.916,
+              -9.279,
+              -9.139,
+              -9.137,
+              -9.121
+            ],
+            "centroid": [
+              15.945615384615383,
+              1.634769230769231,
+              -4.911076923076923
+            ],
+            "centroid_dist_to_box_center_A": 1.9458669946701757,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.025220565478928512,
+            "nam_min_dist_top_pose_A": 9.054787021239097,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf02",
+            "top_affinity": -10.256,
+            "all_affinities": [
+              -10.256,
+              -10.169,
+              -10.099,
+              -10.076,
+              -10.041,
+              -9.891,
+              -9.353,
+              -9.205,
+              -8.929
+            ],
+            "centroid": [
+              15.93646153846154,
+              1.6440769230769225,
+              -4.898307692307692
+            ],
+            "centroid_dist_to_box_center_A": 1.947525374119742,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.047540266333676764,
+            "nam_min_dist_top_pose_A": 9.021610222127755,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf03",
+            "top_affinity": -10.577,
+            "all_affinities": [
+              -10.577,
+              -10.384,
+              -10.218,
+              -10.096,
+              -9.322,
+              -9.284,
+              -9.078,
+              -8.958,
+              -8.902
+            ],
+            "centroid": [
+              15.88946153846154,
+              1.6700769230769235,
+              -4.895192307692307
+            ],
+            "centroid_dist_to_box_center_A": 1.9164251039354725,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.12892200981750435,
+            "nam_min_dist_top_pose_A": 9.006616512320262,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf04",
+            "top_affinity": -10.557,
+            "all_affinities": [
+              -10.557,
+              -10.24,
+              -10.227,
+              -10.2,
+              -9.375,
+              -9.194,
+              -9.165,
+              -9.1,
+              -9.004
+            ],
+            "centroid": [
+              15.905000000000003,
+              1.6539230769230768,
+              -4.910615384615385
+            ],
+            "centroid_dist_to_box_center_A": 1.916763016530335,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLU376A",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PRO273A",
+              "PRO307A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.12000224356877026,
+            "nam_min_dist_top_pose_A": 9.020796749733362,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf05",
+            "top_affinity": -9.69,
+            "all_affinities": [
+              -9.69,
+              -9.418,
+              -9.381,
+              -8.724,
+              -8.609,
+              -8.366,
+              -8.224,
+              -8.094,
+              -7.905
+            ],
+            "centroid": [
+              16.181615384615387,
+              2.043846153846154,
+              -5.3435
+            ],
+            "centroid_dist_to_box_center_A": 2.031880343251037,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLN92B",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PHE91B",
+              "PRO273A",
+              "SER241A",
+              "TYR188A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 3.105564701529275,
+            "nam_min_dist_top_pose_A": 10.035150671514604,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "9/9",
+            "cluster": 2
+          },
+          {
+            "label": "abiraterone_conf06",
+            "top_affinity": -10.281,
+            "all_affinities": [
+              -10.281,
+              -9.839,
+              -9.657,
+              -9.263,
+              -9.24,
+              -9.24,
+              -8.91,
+              -8.872,
+              -8.701
+            ],
+            "centroid": [
+              14.001230769230771,
+              3.429,
+              -3.6428846153846135
+            ],
+            "centroid_dist_to_box_center_A": 3.2019168281297317,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA244A",
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 6.429613043147727,
+            "nam_min_dist_top_pose_A": 3.079844476592934,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 1
+          },
+          {
+            "label": "abiraterone_conf07",
+            "top_affinity": -10.038,
+            "all_affinities": [
+              -10.038,
+              -10.036,
+              -9.716,
+              -9.163,
+              -9.104,
+              -9.004,
+              -8.806,
+              -8.648,
+              -8.058
+            ],
+            "centroid": [
+              14.028384615384612,
+              3.3987692307692305,
+              -3.697807692307693
+            ],
+            "centroid_dist_to_box_center_A": 3.1375980168097946,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA244A",
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "PRO307A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 6.435466108873664,
+            "nam_min_dist_top_pose_A": 3.1809203070809557,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 1
+          },
+          {
+            "label": "abiraterone_conf08",
+            "top_affinity": -10.186,
+            "all_affinities": [
+              -10.186,
+              -9.766,
+              -9.537,
+              -9.257,
+              -9.255,
+              -9.193,
+              -8.895,
+              -8.892,
+              -8.855
+            ],
+            "centroid": [
+              14.068307692307693,
+              3.3929230769230765,
+              -3.611153846153847
+            ],
+            "centroid_dist_to_box_center_A": 3.1955229452299534,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA244A",
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "ILE378A",
+              "LYS189A",
+              "PHE193A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 6.394131155268027,
+            "nam_min_dist_top_pose_A": 3.0897551682940843,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 1
+          },
+          {
+            "label": "abiraterone_conf09",
+            "top_affinity": -9.949,
+            "all_affinities": [
+              -9.949,
+              -9.591,
+              -9.584,
+              -9.038,
+              -8.983,
+              -8.844,
+              -8.45,
+              -7.846,
+              -7.757
+            ],
+            "centroid": [
+              16.21923076923077,
+              1.835192307692307,
+              -5.549846153846153
+            ],
+            "centroid_dist_to_box_center_A": 1.9424095163713395,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA379A",
+              "ARG349A",
+              "ASN377A",
+              "GLN92B",
+              "GLU376A",
+              "HIS90B",
+              "ILE309A",
+              "ILE378A",
+              "LYS189A",
+              "PHE91B",
+              "PRO273A",
+              "SER241A",
+              "TYR188A",
+              "TYR240A",
+              "VAL242A",
+              "VAL350A"
+            ],
+            "rmsd_to_original_top_pose_A": 3.1826321532776802,
+            "nam_min_dist_top_pose_A": 10.554630121420647,
+            "nam_geometry_top_pose": "NAM-distal",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 2
+          },
+          {
+            "label": "abiraterone_conf10",
+            "top_affinity": -10.36,
+            "all_affinities": [
+              -10.36,
+              -10.147,
+              -9.779,
+              -9.575,
+              -9.201,
+              -8.745,
+              -8.333,
+              -8.162,
+              -8.082
+            ],
+            "centroid": [
+              13.997307692307693,
+              3.1918846153846157,
+              -3.596423076923077
+            ],
+            "centroid_dist_to_box_center_A": 3.0932559983935426,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ALA244A",
+              "ALA379A",
+              "ARG349A",
+              "ASP219A",
+              "GLU376A",
+              "HIS191A",
+              "ILE309A",
+              "ILE351A",
+              "LYS189A",
+              "PHE193A",
+              "SER241A",
+              "SER275A",
+              "TYR188A",
+              "VAL242A"
+            ],
+            "rmsd_to_original_top_pose_A": 6.503673021395738,
+            "nam_min_dist_top_pose_A": 3.1864861524883494,
+            "nam_geometry_top_pose": "NAM-proximal-unresolved",
+            "poses_nam_distal_ge4A": "8/9",
+            "cluster": 1
+          }
+        ],
+        "nam_min_dist_top_pose_A": {
+          "n": 10,
+          "mean": 6.923059740281204,
+          "sd_sample": 3.2997207849044736,
+          "median": 9.013706631026812,
+          "min": 3.079844476592934,
+          "max": 10.554630121420647,
+          "range": 7.474785644827714
+        },
+        "n_top_poses_nam_distal": 6
+      }
+    },
+    "sirt1:abiraterone": {
+      "target": "sirt1",
+      "compound": "abiraterone",
+      "name_ko": "아비라테론",
+      "slug": "chembl254328",
+      "chembl_id": "CHEMBL254328",
+      "smiles": "C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(c3cccnc3)=CC[C@@H]12",
+      "expansion_combined_rank": 3,
+      "expansion_top_affinity": -7.052,
+      "seed_robustness": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -7.052,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -7.0447999999999995,
+          "sd_sample": 0.00936482781475462,
+          "median": -7.048,
+          "min": -7.056,
+          "max": -7.032,
+          "range": 0.02400000000000002
+        },
+        "n_stronger_than_original": 1,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.018930545743062185,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.04974773264894071,
+          "sd_sample": 0.020524782293240718,
+          "median": 0.04325159086449949,
+          "min": 0.02185177338341254,
+          "max": 0.07898685382342459,
+          "range": 0.057135080440012045
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.04411966489881754,
+          "sd_sample": 0.005588597593183244,
+          "median": 0.04625015592489337,
+          "min": 0.03676222978087106,
+          "max": 0.05051237472144813,
+          "range": 0.013750144940577066
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -7.0447999999999995
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "PRO212A": 5,
+          "ILE223A": 5,
+          "LEU215A": 5,
+          "ASN226A": 5,
+          "ILE227A": 5,
+          "LEU206A": 5,
+          "GLU230A": 5,
+          "PRO211A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -7.032,
+            "all_affinities": [
+              -7.032,
+              -6.745,
+              -6.368,
+              -5.934,
+              -5.909,
+              -5.898,
+              -5.829,
+              -5.767,
+              -5.73
+            ],
+            "centroid": [
+              -2.5858076923076934,
+              47.98884615384615,
+              -0.8306153846153848
+            ],
+            "centroid_dist_to_box_center_A": 3.793179980231098,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.040021628767839636,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -7.039,
+            "all_affinities": [
+              -7.039,
+              -6.753,
+              -6.71,
+              -6.418,
+              -5.958,
+              -5.915,
+              -5.838,
+              -5.773,
+              -5.72
+            ],
+            "centroid": [
+              -2.5813461538461535,
+              47.98307692307692,
+              -0.830153846153846
+            ],
+            "centroid_dist_to_box_center_A": 3.7859185953935586,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.04705193529903551,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -7.056,
+            "all_affinities": [
+              -7.056,
+              -6.775,
+              -6.41,
+              -5.942,
+              -5.798,
+              -5.787,
+              -5.725,
+              -5.483,
+              -5.419
+            ],
+            "centroid": [
+              -2.5913461538461537,
+              48.00246153846154,
+              -0.8598461538461538
+            ],
+            "centroid_dist_to_box_center_A": 3.811482294276834,
+            "poses_centroid_within_5A_of_center": "5/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.05051237472144813,
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -7.049,
+            "all_affinities": [
+              -7.049,
+              -6.657,
+              -6.397,
+              -5.966,
+              -5.922,
+              -5.796,
+              -5.448,
+              -5.436,
+              -5.397
+            ],
+            "centroid": [
+              -2.602153846153846,
+              47.97715384615385,
+              -0.8537692307692311
+            ],
+            "centroid_dist_to_box_center_A": 3.7953573289530818,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.03676222978087106,
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -7.048,
+            "all_affinities": [
+              -7.048,
+              -6.764,
+              -6.723,
+              -6.25,
+              -5.949,
+              -5.911,
+              -5.8,
+              -5.785,
+              -5.747
+            ],
+            "centroid": [
+              -2.5885384615384615,
+              47.98515384615385,
+              -0.8679230769230769
+            ],
+            "centroid_dist_to_box_center_A": 3.796696085503881,
+            "poses_centroid_within_5A_of_center": "5/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.04625015592489337,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 0.3233012298740082,
+        "median": 0.7358417786398413,
+        "max": 1.085055115101497
+      },
+      "conformer_spacing_A": 0.3,
+      "conformer_consistency": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -7.052,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -6.8683000000000005,
+          "sd_sample": 0.13231532203204743,
+          "median": -6.8705,
+          "min": -7.044,
+          "max": -6.658,
+          "range": 0.38599999999999923
+        },
+        "n_stronger_than_original": 0,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 0.8252974305968163,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 2.0446783804187945,
+          "sd_sample": 3.210296739786041,
+          "median": 0.5859568768590917,
+          "min": 0.05431850513407041,
+          "max": 8.471242722837705,
+          "range": 8.416924217703635
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 1.169195363362076,
+          "sd_sample": 2.570597849910826,
+          "median": 0.5236995565459793,
+          "min": 0.06256319881650739,
+          "max": 8.454134787191412,
+          "range": 8.391571588374905
+        },
+        "n_within_2A_of_original_pose": 9,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 9,
+            "members": [
+              "abiraterone_conf01",
+              "abiraterone_conf02",
+              "abiraterone_conf03",
+              "abiraterone_conf04",
+              "abiraterone_conf05",
+              "abiraterone_conf07",
+              "abiraterone_conf08",
+              "abiraterone_conf09",
+              "abiraterone_conf10"
+            ],
+            "mean_top_affinity": -6.891666666666667
+          },
+          {
+            "cluster": 1,
+            "size": 1,
+            "members": [
+              "abiraterone_conf06"
+            ],
+            "mean_top_affinity": -6.658
+          }
+        ],
+        "dominant_cluster_fraction": 0.9,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.925,
+          "sd_sample": 0.15169496905422947,
+          "median": 1.0,
+          "min": 0.625,
+          "max": 1.0,
+          "range": 0.375
+        },
+        "contacts_in_at_least_half": {
+          "ILE223A": 10,
+          "ASN226A": 10,
+          "ILE227A": 10,
+          "LEU206A": 10,
+          "GLU230A": 10,
+          "PRO212A": 9,
+          "LEU215A": 9,
+          "PRO211A": 9
+        },
+        "rows": [
+          {
+            "label": "abiraterone_conf01",
+            "top_affinity": -7.044,
+            "all_affinities": [
+              -7.044,
+              -6.733,
+              -6.685,
+              -6.289,
+              -5.801,
+              -5.642,
+              -5.616,
+              -5.533,
+              -5.498
+            ],
+            "centroid": [
+              -2.6046153846153848,
+              48.01553846153846,
+              -0.8341153846153847
+            ],
+            "centroid_dist_to_box_center_A": 3.82597730968969,
+            "poses_centroid_within_5A_of_center": "5/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.10307334953621779,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf02",
+            "top_affinity": -7.035,
+            "all_affinities": [
+              -7.035,
+              -6.702,
+              -6.643,
+              -6.357,
+              -5.794,
+              -5.719,
+              -5.704,
+              -5.64,
+              -5.59
+            ],
+            "centroid": [
+              -2.599615384615384,
+              48.01926923076923,
+              -0.8801153846153846
+            ],
+            "centroid_dist_to_box_center_A": 3.832788410929905,
+            "poses_centroid_within_5A_of_center": "5/9",
+            "poses_centroid_within_6A_of_center": "5/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.06256319881650739,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf03",
+            "top_affinity": -6.968,
+            "all_affinities": [
+              -6.968,
+              -6.586,
+              -6.349,
+              -5.943,
+              -5.837,
+              -5.769,
+              -5.424,
+              -5.422,
+              -5.33
+            ],
+            "centroid": [
+              -2.588000000000001,
+              47.977923076923084,
+              -0.8711153846153847
+            ],
+            "centroid_dist_to_box_center_A": 3.7908443878741536,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.099968648931706,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf04",
+            "top_affinity": -6.947,
+            "all_affinities": [
+              -6.947,
+              -6.446,
+              -6.382,
+              -5.988,
+              -5.667,
+              -5.642,
+              -5.523,
+              -5.476,
+              -5.312
+            ],
+            "centroid": [
+              -2.535269230769231,
+              47.965769230769226,
+              -0.862846153846154
+            ],
+            "centroid_dist_to_box_center_A": 3.7514961214705065,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.12893274931588852,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf05",
+            "top_affinity": -6.784,
+            "all_affinities": [
+              -6.784,
+              -6.771,
+              -5.924,
+              -5.856,
+              -5.693,
+              -5.693,
+              -5.621,
+              -5.402,
+              -5.201
+            ],
+            "centroid": [
+              -2.7792692307692306,
+              48.40623076923076,
+              -0.9584230769230769
+            ],
+            "centroid_dist_to_box_center_A": 4.262895124583197,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.5998802444590979,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf06",
+            "top_affinity": -6.658,
+            "all_affinities": [
+              -6.658,
+              -6.653,
+              -5.866,
+              -5.726,
+              -5.579,
+              -5.181,
+              -5.053,
+              -5.046,
+              -4.913
+            ],
+            "centroid": [
+              -3.914192307692308,
+              49.92611538461539,
+              0.688846153846154
+            ],
+            "centroid_dist_to_box_center_A": 6.191749094011752,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A"
+            ],
+            "rmsd_to_original_top_pose_A": 8.454134787191412,
+            "cluster": 1
+          },
+          {
+            "label": "abiraterone_conf07",
+            "top_affinity": -6.774,
+            "all_affinities": [
+              -6.774,
+              -6.754,
+              -6.359,
+              -5.94,
+              -5.877,
+              -5.734,
+              -5.567,
+              -5.406,
+              -5.356
+            ],
+            "centroid": [
+              -2.7561153846153847,
+              48.39338461538462,
+              -0.9436153846153845
+            ],
+            "centroid_dist_to_box_center_A": 4.2378735326107115,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.5868626166056502,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf08",
+            "top_affinity": -6.826,
+            "all_affinities": [
+              -6.826,
+              -6.805,
+              -6.52,
+              -5.981,
+              -5.971,
+              -5.88,
+              -5.765,
+              -5.586,
+              -5.316
+            ],
+            "centroid": [
+              -2.5528076923076926,
+              48.160769230769226,
+              -0.8877307692307691
+            ],
+            "centroid_dist_to_box_center_A": 3.9286613703298303,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.4760007272134068,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf09",
+            "top_affinity": -6.915,
+            "all_affinities": [
+              -6.915,
+              -6.559,
+              -6.124,
+              -5.935,
+              -5.87,
+              -5.638,
+              -5.627,
+              -5.597,
+              -5.42
+            ],
+            "centroid": [
+              -2.640115384615385,
+              48.317269230769234,
+              -0.8733846153846153
+            ],
+            "centroid_dist_to_box_center_A": 4.104102591295895,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.6091389256723214,
+            "cluster": 0
+          },
+          {
+            "label": "abiraterone_conf10",
+            "top_affinity": -6.732,
+            "all_affinities": [
+              -6.732,
+              -6.528,
+              -5.889,
+              -5.853,
+              -5.386,
+              -5.295,
+              -5.251,
+              -5.248,
+              -5.156
+            ],
+            "centroid": [
+              -2.719923076923076,
+              48.39269230769231,
+              -0.8992692307692305
+            ],
+            "centroid_dist_to_box_center_A": 4.2123754147292445,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.5713983858785519,
+            "cluster": 0
+          }
+        ]
+      }
+    },
+    "sirt1:finasteride": {
+      "target": "sirt1",
+      "compound": "finasteride",
+      "name_ko": "피나스테리드",
+      "slug": "chembl710",
+      "chembl_id": "CHEMBL710",
+      "smiles": "CC(C)(C)NC(=O)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4NC(=O)C=C[C@]4(C)[C@H]3CC[C@]12C",
+      "expansion_combined_rank": 7,
+      "expansion_top_affinity": -6.649,
+      "seed_robustness": {
+        "symmetry_permutations": 6,
+        "original_top_affinity": -6.649,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -6.6432,
+          "sd_sample": 0.01655898547616981,
+          "median": -6.645,
+          "min": -6.663,
+          "max": -6.625,
+          "range": 0.038000000000000256
+        },
+        "n_stronger_than_original": 2,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.07744078812418603,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.12583036627528274,
+          "sd_sample": 0.06019823593718544,
+          "median": 0.13863575804638828,
+          "min": 0.014890961713090909,
+          "max": 0.1882312407651824,
+          "range": 0.1733402790520915
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.13913238637449246,
+          "sd_sample": 0.06767023617670309,
+          "median": 0.14527712980522606,
+          "min": 0.06777440793079999,
+          "max": 0.213358158277821,
+          "range": 0.14558375034702103
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -6.6432
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "THR209A": 5,
+          "PRO212A": 5,
+          "ILE223A": 5,
+          "LEU215A": 5,
+          "ASN226A": 5,
+          "ILE227A": 5,
+          "LEU206A": 5,
+          "GLU230A": 5,
+          "PRO211A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -6.645,
+            "all_affinities": [
+              -6.645,
+              -6.163,
+              -5.876,
+              -5.539,
+              -5.517,
+              -5.071,
+              -5.055,
+              -5.029
+            ],
+            "centroid": [
+              -2.800703703703704,
+              48.328481481481475,
+              -0.7626296296296295
+            ],
+            "centroid_dist_to_box_center_A": 4.1842434792716245,
+            "poses_centroid_within_5A_of_center": "6/8",
+            "poses_centroid_within_6A_of_center": "7/8",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.14527712980522606,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -6.663,
+            "all_affinities": [
+              -6.663,
+              -6.145,
+              -5.88,
+              -5.693,
+              -5.53,
+              -5.521,
+              -5.494,
+              -5.246,
+              -5.129
+            ],
+            "centroid": [
+              -2.9012962962962963,
+              48.38037037037037,
+              -0.8171851851851855
+            ],
+            "centroid_dist_to_box_center_A": 4.287913595211546,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.06777440793079999,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -6.625,
+            "all_affinities": [
+              -6.625,
+              -5.882,
+              -5.817,
+              -5.361,
+              -5.063,
+              -5.04,
+              -5.035,
+              -4.969,
+              -4.906
+            ],
+            "centroid": [
+              -2.803185185185185,
+              48.273481481481475,
+              -0.723259259259259
+            ],
+            "centroid_dist_to_box_center_A": 4.135662023228001,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.19642112732407183,
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -6.655,
+            "all_affinities": [
+              -6.655,
+              -6.166,
+              -5.866,
+              -5.639,
+              -5.402,
+              -5.114,
+              -4.953,
+              -4.909,
+              -4.846
+            ],
+            "centroid": [
+              -2.900740740740741,
+              48.36925925925925,
+              -0.8096296296296296
+            ],
+            "centroid_dist_to_box_center_A": 4.277536706049977,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.07283110853454346,
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -6.628,
+            "all_affinities": [
+              -6.628,
+              -6.119,
+              -5.893,
+              -5.575,
+              -5.575,
+              -5.569,
+              -4.986,
+              -4.939,
+              -4.932
+            ],
+            "centroid": [
+              -2.8141111111111115,
+              48.267222222222216,
+              -0.7250370370370374
+            ],
+            "centroid_dist_to_box_center_A": 4.136561077100346,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.213358158277821,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 0.6780423255070445,
+        "median": 0.9475092725154184,
+        "max": 1.2555501881319122
+      },
+      "conformer_spacing_A": 0.5,
+      "conformer_consistency": {
+        "symmetry_permutations": 6,
+        "original_top_affinity": -6.649,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -6.5982,
+          "sd_sample": 0.03206174598420283,
+          "median": -6.583,
+          "min": -6.653,
+          "max": -6.564,
+          "range": 0.08899999999999952
+        },
+        "n_stronger_than_original": 1,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 0.042902579852786435,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 0.10314557144325125,
+          "sd_sample": 0.03829196468211419,
+          "median": 0.1111318869465298,
+          "min": 0.012288205727444068,
+          "max": 0.18427877432484382,
+          "range": 0.17199056859739975
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 0.1858587376537503,
+          "sd_sample": 0.025842591108485996,
+          "median": 0.194012474583638,
+          "min": 0.13859760566581344,
+          "max": 0.2161662597443271,
+          "range": 0.07756865407851365
+        },
+        "n_within_2A_of_original_pose": 10,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 10,
+            "members": [
+              "finasteride_conf01",
+              "finasteride_conf02",
+              "finasteride_conf03",
+              "finasteride_conf04",
+              "finasteride_conf05",
+              "finasteride_conf06",
+              "finasteride_conf07",
+              "finasteride_conf08",
+              "finasteride_conf09",
+              "finasteride_conf10"
+            ],
+            "mean_top_affinity": -6.5982
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "THR209A": 10,
+          "PRO212A": 10,
+          "ILE223A": 10,
+          "LEU215A": 10,
+          "ASN226A": 10,
+          "ILE227A": 10,
+          "LEU206A": 10,
+          "GLU230A": 10,
+          "PRO211A": 10
+        },
+        "rows": [
+          {
+            "label": "finasteride_conf01",
+            "top_affinity": -6.577,
+            "all_affinities": [
+              -6.577,
+              -6.14,
+              -5.877,
+              -5.747,
+              -5.694,
+              -5.324,
+              -4.987,
+              -4.929,
+              -4.756
+            ],
+            "centroid": [
+              -2.826,
+              48.33048148148147,
+              -0.6727777777777777
+            ],
+            "centroid_dist_to_box_center_A": 4.191158862956686,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.20850188737044323,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf02",
+            "top_affinity": -6.58,
+            "all_affinities": [
+              -6.58,
+              -6.137,
+              -5.898,
+              -5.872,
+              -5.637,
+              -5.578,
+              -5.45,
+              -5.352,
+              -5.259
+            ],
+            "centroid": [
+              -2.8407037037037037,
+              48.35962962962963,
+              -0.7386296296296299
+            ],
+            "centroid_dist_to_box_center_A": 4.22941181348729,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.15814480003394915,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf03",
+            "top_affinity": -6.572,
+            "all_affinities": [
+              -6.572,
+              -6.008,
+              -5.889,
+              -5.856,
+              -5.707,
+              -5.661,
+              -5.495,
+              -5.304,
+              -5.067
+            ],
+            "centroid": [
+              -2.8461111111111106,
+              48.3138888888889,
+              -0.6685185185185186
+            ],
+            "centroid_dist_to_box_center_A": 4.1878864108102505,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.2161662597443271,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf04",
+            "top_affinity": -6.564,
+            "all_affinities": [
+              -6.564,
+              -6.127,
+              -5.907,
+              -5.857,
+              -5.656,
+              -5.538,
+              -5.432,
+              -5.271,
+              -5.085
+            ],
+            "centroid": [
+              -2.844555555555556,
+              48.35114814814815,
+              -0.7000370370370371
+            ],
+            "centroid_dist_to_box_center_A": 4.220820097436581,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.19483601842080941,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf05",
+            "top_affinity": -6.586,
+            "all_affinities": [
+              -6.586,
+              -5.867,
+              -5.831,
+              -5.602,
+              -5.476,
+              -5.414,
+              -5.063,
+              -4.997,
+              -4.95
+            ],
+            "centroid": [
+              -2.84237037037037,
+              48.35788888888889,
+              -0.6995925925925925
+            ],
+            "centroid_dist_to_box_center_A": 4.225235222549277,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.17474086634319497,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf06",
+            "top_affinity": -6.573,
+            "all_affinities": [
+              -6.573,
+              -6.128,
+              -5.874,
+              -5.817,
+              -5.139,
+              -5.124,
+              -5.093,
+              -5.001,
+              -4.93
+            ],
+            "centroid": [
+              -2.8474814814814806,
+              48.31025925925924,
+              -0.6694074074074075
+            ],
+            "centroid_dist_to_box_center_A": 4.1856833884066535,
+            "poses_centroid_within_5A_of_center": "9/9",
+            "poses_centroid_within_6A_of_center": "9/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.21342506708271006,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf07",
+            "top_affinity": -6.622,
+            "all_affinities": [
+              -6.622,
+              -5.875,
+              -5.75,
+              -5.584,
+              -5.066,
+              -5.055,
+              -5.051,
+              -4.971,
+              -4.917
+            ],
+            "centroid": [
+              -2.8106666666666666,
+              48.3008888888889,
+              -0.7205555555555556
+            ],
+            "centroid_dist_to_box_center_A": 4.1623435958455675,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.19318893074646656,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf08",
+            "top_affinity": -6.644,
+            "all_affinities": [
+              -6.644,
+              -6.11,
+              -5.872,
+              -5.676,
+              -5.636,
+              -5.554,
+              -5.476,
+              -5.456,
+              -5.024
+            ],
+            "centroid": [
+              -2.8085925925925923,
+              48.29688888888887,
+              -0.7613703703703704
+            ],
+            "centroid_dist_to_box_center_A": 4.161940490784786,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.16464675993032968,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf09",
+            "top_affinity": -6.611,
+            "all_affinities": [
+              -6.611,
+              -6.152,
+              -5.87,
+              -5.762,
+              -5.723,
+              -5.614,
+              -5.543,
+              -5.138,
+              -4.956
+            ],
+            "centroid": [
+              -2.8141851851851847,
+              48.30281481481482,
+              -0.7018518518518518
+            ],
+            "centroid_dist_to_box_center_A": 4.1641321600173296,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.19633918119945945,
+            "cluster": 0
+          },
+          {
+            "label": "finasteride_conf10",
+            "top_affinity": -6.653,
+            "all_affinities": [
+              -6.653,
+              -5.879,
+              -5.85,
+              -5.82,
+              -5.589,
+              -5.583,
+              -5.241,
+              -5.18,
+              -4.96
+            ],
+            "centroid": [
+              -2.829814814814815,
+              48.32618518518519,
+              -0.759814814814815
+            ],
+            "centroid_dist_to_box_center_A": 4.197711002253041,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.13859760566581344,
+            "cluster": 0
+          }
+        ]
+      }
+    },
+    "sirt1:doc_acetate": {
+      "target": "sirt1",
+      "compound": "doc_acetate",
+      "name_ko": "데속시코르티코스테론 아세테이트",
+      "slug": "chembl1200542",
+      "chembl_id": "CHEMBL1200542",
+      "smiles": "CC(=O)OCC(=O)[C@H]1CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@H]3CC[C@]12C",
+      "expansion_combined_rank": 13,
+      "expansion_top_affinity": -6.424,
+      "seed_robustness": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -6.424,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -6.4876000000000005,
+          "sd_sample": 0.13301240543648546,
+          "median": -6.542,
+          "min": -6.57,
+          "max": -6.253,
+          "range": 0.31700000000000017
+        },
+        "n_stronger_than_original": 4,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.340207844000314,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 1.0079901782477985,
+          "sd_sample": 1.084935874819152,
+          "median": 0.2462414685437329,
+          "min": 0.07507773749032866,
+          "max": 2.281865172762551,
+          "range": 2.2067874352722225
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 1.0045184429920735,
+          "sd_sample": 0.6680310426640581,
+          "median": 0.7083447580777998,
+          "min": 0.6749757471637481,
+          "max": 2.1986922207261035,
+          "range": 1.5237164735623554
+        },
+        "n_within_2A_of_original_pose": 4,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 4,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -6.54625
+          },
+          {
+            "cluster": 1,
+            "size": 1,
+            "members": [
+              "seed_47"
+            ],
+            "mean_top_affinity": -6.253
+          }
+        ],
+        "dominant_cluster_fraction": 0.8,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 0.8181818181818181,
+          "sd_sample": 0.23472626340651012,
+          "median": 1.0,
+          "min": 0.5454545454545454,
+          "max": 1.0,
+          "range": 0.4545454545454546
+        },
+        "contacts_in_at_least_half": {
+          "ILE223A": 5,
+          "LEU215A": 5,
+          "ASN226A": 5,
+          "ILE227A": 5,
+          "LEU206A": 5,
+          "GLU230A": 5,
+          "THR209A": 4,
+          "PRO212A": 4,
+          "ILE210A": 4,
+          "PRO211A": 4
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -6.542,
+            "all_affinities": [
+              -6.542,
+              -6.448,
+              -5.969,
+              -5.758,
+              -5.677,
+              -5.627,
+              -5.574,
+              -4.989,
+              -4.927
+            ],
+            "centroid": [
+              -2.991296296296296,
+              48.267037037037035,
+              -0.7501851851851852
+            ],
+            "centroid_dist_to_box_center_A": 4.238090098029103,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7083447580777998,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -6.561,
+            "all_affinities": [
+              -6.561,
+              -6.458,
+              -5.754,
+              -5.49,
+              -5.198,
+              -5.183,
+              -5.105,
+              -4.952,
+              -4.937
+            ],
+            "centroid": [
+              -3.0354814814814812,
+              48.358037037037036,
+              -0.7497407407407404
+            ],
+            "centroid_dist_to_box_center_A": 4.337408336574883,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7439724208349145,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -6.253,
+            "all_affinities": [
+              -6.253,
+              -6.219,
+              -5.482,
+              -5.449,
+              -5.221,
+              -5.151,
+              -4.75,
+              -4.705,
+              -4.693
+            ],
+            "centroid": [
+              -2.662111111111111,
+              47.97318518518518,
+              -0.028703703703703728
+            ],
+            "centroid_dist_to_box_center_A": 3.7999909143635473,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "THR219A"
+            ],
+            "rmsd_to_original_top_pose_A": 2.1986922207261035,
+            "cluster": 1
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -6.512,
+            "all_affinities": [
+              -6.512,
+              -6.481,
+              -6.157,
+              -5.913,
+              -5.677,
+              -5.405,
+              -5.368,
+              -5.359,
+              -5.227
+            ],
+            "centroid": [
+              -2.8701481481481474,
+              48.15707407407407,
+              -0.7499999999999999
+            ],
+            "centroid_dist_to_box_center_A": 4.079339160991368,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.6749757471637481,
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -6.57,
+            "all_affinities": [
+              -6.57,
+              -6.456,
+              -6.152,
+              -5.753,
+              -5.623,
+              -5.331,
+              -5.038,
+              -4.934,
+              -4.92
+            ],
+            "centroid": [
+              -2.980111111111111,
+              48.26181481481481,
+              -0.6907407407407407
+            ],
+            "centroid_dist_to_box_center_A": 4.2218925722514955,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.696607068157801,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 0.7550723791065198,
+        "median": 1.226711584426245,
+        "max": 2.0388625556455717
+      },
+      "conformer_spacing_A": 0.75,
+      "conformer_consistency": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -6.424,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -6.3381,
+          "sd_sample": 0.13039976993844737,
+          "median": -6.3015,
+          "min": -6.523,
+          "max": -6.18,
+          "range": 0.34299999999999997
+        },
+        "n_stronger_than_original": 3,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 0.43302849390021897,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 1.3832689607322974,
+          "sd_sample": 0.8799428492229909,
+          "median": 0.8473618537030748,
+          "min": 0.15590678601627928,
+          "max": 2.3916340377178047,
+          "range": 2.235727251701525
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 1.103307467512034,
+          "sd_sample": 0.8200510966607654,
+          "median": 0.830078070317988,
+          "min": 0.107404910571234,
+          "max": 2.2463126245933376,
+          "range": 2.138907714022104
+        },
+        "n_within_2A_of_original_pose": 7,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 7,
+            "members": [
+              "doc_acetate_conf01",
+              "doc_acetate_conf03",
+              "doc_acetate_conf06",
+              "doc_acetate_conf07",
+              "doc_acetate_conf08",
+              "doc_acetate_conf09",
+              "doc_acetate_conf10"
+            ],
+            "mean_top_affinity": -6.3472857142857135
+          },
+          {
+            "cluster": 1,
+            "size": 3,
+            "members": [
+              "doc_acetate_conf02",
+              "doc_acetate_conf04",
+              "doc_acetate_conf05"
+            ],
+            "mean_top_affinity": -6.316666666666667
+          }
+        ],
+        "dominant_cluster_fraction": 0.7,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.7878787878787878,
+          "sd_sample": 0.2293295359588695,
+          "median": 1.0,
+          "min": 0.5454545454545454,
+          "max": 1.0,
+          "range": 0.4545454545454546
+        },
+        "contacts_in_at_least_half": {
+          "ILE223A": 10,
+          "LEU215A": 10,
+          "ASN226A": 10,
+          "ILE227A": 10,
+          "LEU206A": 10,
+          "GLU230A": 10,
+          "THR209A": 7,
+          "PRO212A": 7,
+          "ILE210A": 7,
+          "PRO211A": 7
+        },
+        "rows": [
+          {
+            "label": "doc_acetate_conf01",
+            "top_affinity": -6.491,
+            "all_affinities": [
+              -6.491,
+              -6.446,
+              -5.592,
+              -5.488,
+              -5.163,
+              -5.076,
+              -5.071,
+              -4.851,
+              -4.841
+            ],
+            "centroid": [
+              -2.9196296296296294,
+              48.29314814814814,
+              -0.7531111111111111
+            ],
+            "centroid_dist_to_box_center_A": 4.2190986426786585,
+            "poses_centroid_within_5A_of_center": "8/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7075641837134454,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf02",
+            "top_affinity": -6.352,
+            "all_affinities": [
+              -6.352,
+              -6.199,
+              -5.881,
+              -5.507,
+              -5.359,
+              -5.045,
+              -4.793,
+              -4.634,
+              -4.45
+            ],
+            "centroid": [
+              -2.6826296296296297,
+              47.8735925925926,
+              0.1119259259259259
+            ],
+            "centroid_dist_to_box_center_A": 3.7433704328493747,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "THR219A"
+            ],
+            "rmsd_to_original_top_pose_A": 2.225118723424288,
+            "cluster": 1
+          },
+          {
+            "label": "doc_acetate_conf03",
+            "top_affinity": -6.523,
+            "all_affinities": [
+              -6.523,
+              -6.501,
+              -5.78,
+              -5.775,
+              -5.697,
+              -5.481,
+              -5.126,
+              -5.093,
+              -4.919
+            ],
+            "centroid": [
+              -2.889962962962963,
+              48.17307407407407,
+              -0.6319629629629631
+            ],
+            "centroid_dist_to_box_center_A": 4.093171138761901,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.107404910571234,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf04",
+            "top_affinity": -6.332,
+            "all_affinities": [
+              -6.332,
+              -6.225,
+              -5.791,
+              -5.511,
+              -5.465,
+              -5.462,
+              -5.353,
+              -5.109,
+              -5.052
+            ],
+            "centroid": [
+              -2.632925925925926,
+              47.885037037037044,
+              0.03325925925925929
+            ],
+            "centroid_dist_to_box_center_A": 3.7163389441960466,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "THR219A"
+            ],
+            "rmsd_to_original_top_pose_A": 2.2260912513325373,
+            "cluster": 1
+          },
+          {
+            "label": "doc_acetate_conf05",
+            "top_affinity": -6.266,
+            "all_affinities": [
+              -6.266,
+              -6.211,
+              -5.464,
+              -5.239,
+              -5.072,
+              -5.051,
+              -5.03,
+              -4.913,
+              -4.907
+            ],
+            "centroid": [
+              -2.702518518518519,
+              47.98237037037037,
+              0.08218518518518526
+            ],
+            "centroid_dist_to_box_center_A": 3.8403142227190337,
+            "poses_centroid_within_5A_of_center": "5/9",
+            "poses_centroid_within_6A_of_center": "6/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "THR219A"
+            ],
+            "rmsd_to_original_top_pose_A": 2.2463126245933376,
+            "cluster": 1
+          },
+          {
+            "label": "doc_acetate_conf06",
+            "top_affinity": -6.209,
+            "all_affinities": [
+              -6.209,
+              -6.057,
+              -5.653,
+              -5.222,
+              -5.197,
+              -5.135,
+              -5.094,
+              -4.995,
+              -4.841
+            ],
+            "centroid": [
+              -2.823111111111111,
+              48.312259259259264,
+              -0.5664444444444446
+            ],
+            "centroid_dist_to_box_center_A": 4.1668923871370644,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8066206828032164,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf07",
+            "top_affinity": -6.521,
+            "all_affinities": [
+              -6.521,
+              -6.384,
+              -6.117,
+              -6.007,
+              -5.741,
+              -5.408,
+              -5.125,
+              -5.026,
+              -4.978
+            ],
+            "centroid": [
+              -2.969888888888889,
+              48.29125925925926,
+              -0.7160370370370371
+            ],
+            "centroid_dist_to_box_center_A": 4.242331919825444,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.31355346877012524,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf08",
+            "top_affinity": -6.271,
+            "all_affinities": [
+              -6.271,
+              -6.022,
+              -5.418,
+              -5.213,
+              -5.143,
+              -4.963,
+              -4.956,
+              -4.947,
+              -4.879
+            ],
+            "centroid": [
+              -2.949370370370371,
+              48.38411111111112,
+              -0.6796296296296293
+            ],
+            "centroid_dist_to_box_center_A": 4.30401118140475,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.5653442740031502,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf09",
+            "top_affinity": -6.18,
+            "all_affinities": [
+              -6.18,
+              -5.995,
+              -5.455,
+              -5.406,
+              -5.169,
+              -4.871,
+              -4.858,
+              -4.783,
+              -4.528
+            ],
+            "centroid": [
+              -3.017185185185185,
+              48.48366666666667,
+              -0.8217037037037036
+            ],
+            "centroid_dist_to_box_center_A": 4.437657487226446,
+            "poses_centroid_within_5A_of_center": "6/9",
+            "poses_centroid_within_6A_of_center": "7/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.9815290980762467,
+            "cluster": 0
+          },
+          {
+            "label": "doc_acetate_conf10",
+            "top_affinity": -6.236,
+            "all_affinities": [
+              -6.236,
+              -5.99,
+              -5.493,
+              -5.264,
+              -5.142,
+              -5.111,
+              -5.069,
+              -4.935,
+              -4.749
+            ],
+            "centroid": [
+              -2.926962962962963,
+              48.3807037037037,
+              -0.6770370370370368
+            ],
+            "centroid_dist_to_box_center_A": 4.288562357076666,
+            "poses_centroid_within_5A_of_center": "7/9",
+            "poses_centroid_within_6A_of_center": "8/9",
+            "contacts_4p5A": [
+              "ASN226A",
+              "GLU230A",
+              "ILE210A",
+              "ILE223A",
+              "ILE227A",
+              "LEU206A",
+              "LEU215A",
+              "PRO211A",
+              "PRO212A",
+              "THR209A"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8535354578327595,
+            "cluster": 0
+          }
+        ]
+      }
+    }
+  },
+  "mm_gbsa": [
+    {
+      "target": "nampt",
+      "key": "aprepitant",
+      "slug": "chembl1471",
+      "name": "aprepitant",
+      "role": "new_candidate_expansion",
+      "vina_top": -10.83,
+      "dG_kcal": -14.84,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -14.84
+      },
+      "min_time_s": 172.4,
+      "E_complex_kcal": -27502.11,
+      "E_receptor_kcal": -27742.97,
+      "E_ligand_kcal": 255.7
+    },
+    {
+      "target": "nampt",
+      "key": "zuranolone",
+      "slug": "chembl4105630",
+      "name": "zuranolone",
+      "role": "new_candidate_expansion",
+      "vina_top": -10.311,
+      "dG_kcal": -22.96,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -22.96
+      },
+      "min_time_s": 177.1,
+      "E_complex_kcal": -27615.35,
+      "E_receptor_kcal": -27682.15,
+      "E_ligand_kcal": 89.76
+    },
+    {
+      "target": "nampt",
+      "key": "abiraterone",
+      "slug": "chembl254328",
+      "name": "abiraterone",
+      "role": "new_candidate_expansion",
+      "vina_top": -10.291,
+      "dG_kcal": -26.18,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -26.18
+      },
+      "min_time_s": 173.7,
+      "E_complex_kcal": -27846.63,
+      "E_receptor_kcal": -27906.47,
+      "E_ligand_kcal": 86.02
+    },
+    {
+      "target": "sirt1",
+      "key": "abiraterone",
+      "slug": "chembl254328",
+      "name": "abiraterone",
+      "role": "new_candidate_expansion",
+      "vina_top": -7.052,
+      "dG_kcal": -18.72,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -18.72
+      },
+      "min_time_s": 27.0,
+      "E_complex_kcal": -10121.65,
+      "E_receptor_kcal": -10191.14,
+      "E_ligand_kcal": 88.22
+    },
+    {
+      "target": "sirt1",
+      "key": "finasteride",
+      "slug": "chembl710",
+      "name": "finasteride",
+      "role": "new_candidate_expansion",
+      "vina_top": -6.649,
+      "dG_kcal": -21.14,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -21.14
+      },
+      "min_time_s": 25.2,
+      "E_complex_kcal": -9244.37,
+      "E_receptor_kcal": -9347.5,
+      "E_ligand_kcal": 124.27
+    },
+    {
+      "target": "sirt1",
+      "key": "doc_acetate",
+      "slug": "chembl1200542",
+      "name": "doc_acetate",
+      "role": "new_candidate_expansion",
+      "vina_top": -6.424,
+      "dG_kcal": -21.11,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -21.11
+      },
+      "min_time_s": 20.7,
+      "E_complex_kcal": -9994.96,
+      "E_receptor_kcal": -10078.95,
+      "E_ligand_kcal": 105.1
+    },
+    {
+      "target": "nampt",
+      "key": "np-a1-r",
+      "slug": "np-a1-r",
+      "name": "NP-A1-R",
+      "role": "reference_activator",
+      "vina_top": -10.05,
+      "dG_kcal": -33.28,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -33.28
+      },
+      "min_time_s": 205.6,
+      "E_complex_kcal": -27022.77,
+      "E_receptor_kcal": -27017.26,
+      "E_ligand_kcal": 27.77,
+      "archived_dG_kcal": -29.98
+    },
+    {
+      "target": "nampt",
+      "key": "cb30865",
+      "slug": "cb30865",
+      "name": "CB30865",
+      "role": "previous_consensus_candidate",
+      "vina_top": -9.911,
+      "dG_kcal": -40.37,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -40.37
+      },
+      "min_time_s": 133.7,
+      "E_complex_kcal": -28316.35,
+      "E_receptor_kcal": -28191.99,
+      "E_ligand_kcal": -83.99,
+      "archived_dG_kcal": -39.64
+    },
+    {
+      "target": "nampt",
+      "key": "srt1720",
+      "slug": "srt1720",
+      "name": "SRT1720",
+      "role": "previous_candidate",
+      "vina_top": -10.197,
+      "dG_kcal": -40.31,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -40.31
+      },
+      "min_time_s": 134.9,
+      "E_complex_kcal": -28178.96,
+      "E_receptor_kcal": -28302.79,
+      "E_ligand_kcal": 164.14,
+      "archived_dG_kcal": -39.52
+    },
+    {
+      "target": "nampt",
+      "key": "kpt-9274",
+      "slug": "kpt-9274",
+      "name": "KPT-9274",
+      "role": "known_inhibitor_reference",
+      "vina_top": -11.039,
+      "dG_kcal": -25.88,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -25.88
+      },
+      "min_time_s": 131.9,
+      "E_complex_kcal": -28315.27,
+      "E_receptor_kcal": -28206.89,
+      "E_ligand_kcal": -82.5,
+      "archived_dG_kcal": -25.44
+    },
+    {
+      "target": "sirt1",
+      "key": "4tq",
+      "slug": "4tq",
+      "name": "4TQ",
+      "role": "crystal_ligand_reference",
+      "vina_top": -7.16,
+      "dG_kcal": -23.77,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -23.77
+      },
+      "min_time_s": 19.6,
+      "E_complex_kcal": -10061.05,
+      "E_receptor_kcal": -10043.17,
+      "E_ligand_kcal": 5.89,
+      "archived_dG_kcal": -23.98
+    },
+    {
+      "target": "sirt1",
+      "key": "srt1720",
+      "slug": "srt1720",
+      "name": "SRT1720",
+      "role": "stac_reference",
+      "vina_top": -6.363,
+      "dG_kcal": -29.19,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -29.19
+      },
+      "min_time_s": 19.2,
+      "E_complex_kcal": -9921.99,
+      "E_receptor_kcal": -10045.34,
+      "E_ligand_kcal": 152.54,
+      "archived_dG_kcal": -28.22
+    },
+    {
+      "target": "sirt1",
+      "key": "srt2183",
+      "slug": "srt2183",
+      "name": "SRT2183",
+      "role": "stac_reference",
+      "vina_top": -6.239,
+      "dG_kcal": -25.97,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -25.97
+      },
+      "min_time_s": 20.3,
+      "E_complex_kcal": -10035.14,
+      "E_receptor_kcal": -10039.66,
+      "E_ligand_kcal": 30.48,
+      "archived_dG_kcal": -25.26
+    },
+    {
+      "target": "sirt1",
+      "key": "ursolic_acid",
+      "slug": "ursolic_acid",
+      "name": "ursolic acid",
+      "role": "previous_candidate",
+      "vina_top": -6.307,
+      "dG_kcal": -19.75,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -19.75
+      },
+      "min_time_s": 19.6,
+      "E_complex_kcal": -9950.0,
+      "E_receptor_kcal": -10038.93,
+      "E_ligand_kcal": 108.68,
+      "archived_dG_kcal": -18.1
+    }
+  ]
+}

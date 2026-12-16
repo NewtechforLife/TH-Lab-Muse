@@ -1,0 +1,194 @@
+{
+  "nampt:aprepitant": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -10.865,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -10.881,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -10.847,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -10.801,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.848,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "nampt:zuranolone": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -10.306,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -10.393,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -10.283,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -10.356,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.324,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "nampt:abiraterone": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -10.281,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -10.284,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -10.283,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -10.288,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.291,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:abiraterone": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -7.032,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -7.039,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -7.056,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -7.049,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -7.048,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:finasteride": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -6.645,
+      "n_poses": 8,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -6.663,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -6.625,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -6.655,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -6.628,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:doc_acetate": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -6.542,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -6.561,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -6.253,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -6.512,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -6.57,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  }
+}

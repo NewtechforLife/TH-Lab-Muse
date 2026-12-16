@@ -1,0 +1,432 @@
+{
+  "seeds": [
+    11,
+    23,
+    47,
+    101,
+    202
+  ],
+  "protocol": "Vina exhaustiveness 8, 9 poses, 26 A box, library inputs (gate_input supplement = crystal conformer)",
+  "compounds": {
+    "losartan": {
+      "top_by_seed": {
+        "11": -9.857,
+        "23": -10.317,
+        "47": -10.306,
+        "101": -9.936,
+        "202": -10.248
+      },
+      "n_ok": 5,
+      "mean_top": -10.133,
+      "sd_top": 0.196,
+      "range_top": [
+        -10.317,
+        -9.857
+      ],
+      "screen_top": -10.311,
+      "screen_rank": 6
+    },
+    "nordihydroguaiaretic_acid": {
+      "top_by_seed": {
+        "11": -10.164,
+        "23": -9.405,
+        "47": -10.236,
+        "101": -10.153,
+        "202": -10.183
+      },
+      "n_ok": 5,
+      "mean_top": -10.028,
+      "sd_top": 0.313,
+      "range_top": [
+        -10.236,
+        -9.405
+      ],
+      "screen_top": -10.194,
+      "screen_rank": 7
+    },
+    "apigenin": {
+      "top_by_seed": {
+        "11": -10.051,
+        "23": -10.077,
+        "47": -10.035,
+        "101": -10.068,
+        "202": -10.071
+      },
+      "n_ok": 5,
+      "mean_top": -10.06,
+      "sd_top": 0.015,
+      "range_top": [
+        -10.077,
+        -10.035
+      ],
+      "screen_top": -10.063,
+      "screen_rank": 8
+    },
+    "pioglitazone": {
+      "top_by_seed": {
+        "11": -9.539,
+        "23": -9.53,
+        "47": -9.664,
+        "101": -9.378,
+        "202": -9.54
+      },
+      "n_ok": 5,
+      "mean_top": -9.53,
+      "sd_top": 0.091,
+      "range_top": [
+        -9.664,
+        -9.378
+      ],
+      "screen_top": -9.706,
+      "screen_rank": 10
+    },
+    "a-1155463": {
+      "top_by_seed": {
+        "11": -13.531,
+        "23": -13.362,
+        "47": -13.349,
+        "101": -13.409,
+        "202": -13.269
+      },
+      "n_ok": 5,
+      "mean_top": -13.384,
+      "sd_top": 0.086,
+      "range_top": [
+        -13.531,
+        -13.269
+      ],
+      "screen_top": -13.404,
+      "screen_rank": 1
+    },
+    "wehi-539": {
+      "top_by_seed": {
+        "11": -12.285,
+        "23": -12.069,
+        "47": -12.292,
+        "101": -12.285,
+        "202": -12.31
+      },
+      "n_ok": 5,
+      "mean_top": -12.248,
+      "sd_top": 0.09,
+      "range_top": [
+        -12.31,
+        -12.069
+      ],
+      "screen_top": -12.303,
+      "screen_rank": 2
+    },
+    "a-1331852": {
+      "top_by_seed": {
+        "11": -11.249,
+        "23": -11.35,
+        "47": -10.147,
+        "101": -11.394,
+        "202": -10.203
+      },
+      "n_ok": 5,
+      "mean_top": -10.869,
+      "sd_top": 0.569,
+      "range_top": [
+        -11.394,
+        -10.147
+      ],
+      "screen_top": -11.382,
+      "screen_rank": 4
+    },
+    "venetoclax": {
+      "top_by_seed": {
+        "11": -11.996,
+        "23": -11.991,
+        "47": -12.033,
+        "101": -11.954,
+        "202": -12.006
+      },
+      "n_ok": 5,
+      "mean_top": -11.996,
+      "sd_top": 0.026,
+      "range_top": [
+        -12.033,
+        -11.954
+      ],
+      "screen_top": -12.005,
+      "screen_rank": 3
+    },
+    "gate_input_a-1155463": {
+      "top_by_seed": {
+        "11": -12.852,
+        "23": -12.668,
+        "47": -12.801,
+        "101": -13.004,
+        "202": -12.735
+      },
+      "n_ok": 5,
+      "mean_top": -12.812,
+      "sd_top": 0.114,
+      "range_top": [
+        -13.004,
+        -12.668
+      ],
+      "screen_top": -13.404,
+      "screen_rank": null
+    }
+  },
+  "per_seed_ranking_among_8": {
+    "11": [
+      "a-1155463",
+      "wehi-539",
+      "venetoclax",
+      "a-1331852",
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "losartan",
+      "pioglitazone"
+    ],
+    "23": [
+      "a-1155463",
+      "wehi-539",
+      "venetoclax",
+      "a-1331852",
+      "losartan",
+      "apigenin",
+      "pioglitazone",
+      "nordihydroguaiaretic_acid"
+    ],
+    "47": [
+      "a-1155463",
+      "wehi-539",
+      "venetoclax",
+      "losartan",
+      "nordihydroguaiaretic_acid",
+      "a-1331852",
+      "apigenin",
+      "pioglitazone"
+    ],
+    "101": [
+      "a-1155463",
+      "wehi-539",
+      "venetoclax",
+      "a-1331852",
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "losartan",
+      "pioglitazone"
+    ],
+    "202": [
+      "a-1155463",
+      "wehi-539",
+      "venetoclax",
+      "losartan",
+      "a-1331852",
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "pioglitazone"
+    ]
+  },
+  "candidate_order_per_seed": {
+    "11": [
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "losartan",
+      "pioglitazone"
+    ],
+    "23": [
+      "losartan",
+      "apigenin",
+      "pioglitazone",
+      "nordihydroguaiaretic_acid"
+    ],
+    "47": [
+      "losartan",
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "pioglitazone"
+    ],
+    "101": [
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "losartan",
+      "pioglitazone"
+    ],
+    "202": [
+      "losartan",
+      "nordihydroguaiaretic_acid",
+      "apigenin",
+      "pioglitazone"
+    ]
+  },
+  "a1155463_gate_reproduction": {
+    "library_input": {
+      "per_seed": {
+        "11": {
+          "top_pose_rmsd": 1.133,
+          "best_rmsd": 1.133,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.133,
+            6.453,
+            1.85,
+            13.081,
+            13.101,
+            13.332,
+            11.154,
+            11.247,
+            12.058
+          ]
+        },
+        "23": {
+          "top_pose_rmsd": 1.182,
+          "best_rmsd": 1.182,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.182,
+            6.783,
+            13.205,
+            13.211,
+            11.292,
+            11.384,
+            11.665,
+            11.341,
+            14.676
+          ]
+        },
+        "47": {
+          "top_pose_rmsd": 0.869,
+          "best_rmsd": 0.869,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.869,
+            6.769,
+            1.768,
+            12.56,
+            11.995,
+            13.02,
+            13.368,
+            13.185,
+            11.35
+          ]
+        },
+        "101": {
+          "top_pose_rmsd": 1.293,
+          "best_rmsd": 1.293,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.293,
+            6.762,
+            3.037,
+            4.208,
+            12.873,
+            11.254,
+            11.244,
+            13.277,
+            11.245
+          ]
+        },
+        "202": {
+          "top_pose_rmsd": 0.928,
+          "best_rmsd": 0.928,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.928,
+            6.542,
+            11.717,
+            13.053,
+            13.22,
+            11.35,
+            11.918,
+            6.799,
+            13.314
+          ]
+        }
+      },
+      "strict_pass": "5/5",
+      "relaxed_top3_pass": "5/5"
+    },
+    "gate_input": {
+      "per_seed": {
+        "11": {
+          "top_pose_rmsd": 0.938,
+          "best_rmsd": 0.938,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.938,
+            6.616,
+            13.012,
+            13.2,
+            11.023,
+            11.789,
+            13.05,
+            12.596,
+            11.359
+          ]
+        },
+        "23": {
+          "top_pose_rmsd": 0.608,
+          "best_rmsd": 0.608,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.608,
+            1.547,
+            13.332,
+            13.376,
+            11.05,
+            6.651,
+            11.9,
+            11.251,
+            11.593
+          ]
+        },
+        "47": {
+          "top_pose_rmsd": 0.991,
+          "best_rmsd": 0.991,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.991,
+            6.738,
+            12.905,
+            12.952,
+            11.142,
+            11.818,
+            14.474,
+            11.265,
+            2.651
+          ]
+        },
+        "101": {
+          "top_pose_rmsd": 0.905,
+          "best_rmsd": 0.905,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            0.905,
+            13.073,
+            13.032,
+            11.139,
+            11.038,
+            2.159,
+            6.809,
+            14.479,
+            11.836
+          ]
+        },
+        "202": {
+          "top_pose_rmsd": 1.012,
+          "best_rmsd": 1.012,
+          "best_pose_rank": 1,
+          "all_pose_rmsds": [
+            1.012,
+            6.83,
+            13.15,
+            11.775,
+            14.604,
+            6.617,
+            11.171,
+            11.137,
+            11.966
+          ]
+        }
+      },
+      "strict_pass": "5/5",
+      "relaxed_top3_pass": "5/5"
+    }
+  }
+}

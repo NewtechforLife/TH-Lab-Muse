@@ -1,0 +1,3090 @@
+{
+  "target": "nampt",
+  "receptor": "phase3/data/8DSC/receptor_v3.pdbqt",
+  "method": "Vina 1.2.7 score() on saved poses, no redocking",
+  "compounds": {
+    "kpt-9274": {
+      "name": "KPT-9274",
+      "slug": "kpt-9274",
+      "role": "nampt_modulator",
+      "vina_top": -11.039,
+      "vina_energies": [
+        -11.039,
+        -10.992,
+        -10.029,
+        -9.435,
+        -9.36,
+        -9.313,
+        -8.916,
+        -8.403,
+        -8.231
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -11.041,
+          "lig_inter": -15.881,
+          "lig_intra": -1.265,
+          "torsions": 4.841
+        },
+        {
+          "total": -10.339,
+          "lig_inter": -14.872,
+          "lig_intra": -2.203,
+          "torsions": 4.533
+        },
+        {
+          "total": -9.767,
+          "lig_inter": -14.05,
+          "lig_intra": -1.627,
+          "torsions": 4.282
+        },
+        {
+          "total": -9.091,
+          "lig_inter": -13.077,
+          "lig_intra": -1.757,
+          "torsions": 3.986
+        },
+        {
+          "total": -9.23,
+          "lig_inter": -13.277,
+          "lig_intra": -1.456,
+          "torsions": 4.047
+        },
+        {
+          "total": -9.195,
+          "lig_inter": -13.226,
+          "lig_intra": -1.435,
+          "torsions": 4.031
+        },
+        {
+          "total": -7.962,
+          "lig_inter": -11.453,
+          "lig_intra": -2.64,
+          "torsions": 3.491
+        },
+        {
+          "total": -8.268,
+          "lig_inter": -11.894,
+          "lig_intra": -1.456,
+          "torsions": 3.625
+        },
+        {
+          "total": -8.201,
+          "lig_inter": -11.797,
+          "lig_intra": -1.309,
+          "torsions": 3.596
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.417,
+          "lig_inter": -7.792,
+          "lig_intra": -1.292,
+          "torsions": 2.375
+        },
+        {
+          "total": -5.228,
+          "lig_inter": -7.521,
+          "lig_intra": -2.384,
+          "torsions": 2.292
+        },
+        {
+          "total": -5.275,
+          "lig_inter": -7.588,
+          "lig_intra": -1.822,
+          "torsions": 2.313
+        },
+        {
+          "total": -5.787,
+          "lig_inter": -8.324,
+          "lig_intra": -1.835,
+          "torsions": 2.537
+        },
+        {
+          "total": -6.185,
+          "lig_inter": -8.897,
+          "lig_intra": -1.61,
+          "torsions": 2.712
+        },
+        {
+          "total": -5.024,
+          "lig_inter": -7.227,
+          "lig_intra": -1.584,
+          "torsions": 2.203
+        },
+        {
+          "total": -4.185,
+          "lig_inter": -6.02,
+          "lig_intra": -3.229,
+          "torsions": 1.835
+        },
+        {
+          "total": -3.868,
+          "lig_inter": -5.564,
+          "lig_intra": -1.707,
+          "torsions": 1.696
+        },
+        {
+          "total": -4.414,
+          "lig_inter": -6.349,
+          "lig_intra": -1.485,
+          "torsions": 1.935
+        }
+      ],
+      "vinardo_top": -5.417,
+      "vina_score_top": -11.041,
+      "seconds": 38.0,
+      "done": true
+    },
+    "srt1720": {
+      "name": "SRT1720",
+      "slug": "srt1720",
+      "role": "drugage",
+      "vina_top": -10.197,
+      "vina_energies": [
+        -10.197,
+        -9.952,
+        -9.65,
+        -9.517,
+        -9.347,
+        -9.159,
+        -9.032,
+        -8.949,
+        -8.8
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -10.194,
+          "lig_inter": -13.173,
+          "lig_intra": -1.345,
+          "torsions": 2.98
+        },
+        {
+          "total": -10.167,
+          "lig_inter": -13.139,
+          "lig_intra": -1.063,
+          "torsions": 2.972
+        },
+        {
+          "total": -9.877,
+          "lig_inter": -12.764,
+          "lig_intra": -1.05,
+          "torsions": 2.887
+        },
+        {
+          "total": -9.815,
+          "lig_inter": -12.684,
+          "lig_intra": -0.959,
+          "torsions": 2.869
+        },
+        {
+          "total": -9.429,
+          "lig_inter": -12.185,
+          "lig_intra": -1.231,
+          "torsions": 2.756
+        },
+        {
+          "total": -9.369,
+          "lig_inter": -12.107,
+          "lig_intra": -1.064,
+          "torsions": 2.739
+        },
+        {
+          "total": -8.867,
+          "lig_inter": -11.459,
+          "lig_intra": -1.56,
+          "torsions": 2.592
+        },
+        {
+          "total": -9.015,
+          "lig_inter": -11.65,
+          "lig_intra": -1.258,
+          "torsions": 2.635
+        },
+        {
+          "total": -8.62,
+          "lig_inter": -11.14,
+          "lig_intra": -1.573,
+          "torsions": 2.52
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.579,
+          "lig_inter": -7.21,
+          "lig_intra": -1.141,
+          "torsions": 1.631
+        },
+        {
+          "total": -5.258,
+          "lig_inter": -6.795,
+          "lig_intra": -0.946,
+          "torsions": 1.537
+        },
+        {
+          "total": -5.116,
+          "lig_inter": -6.612,
+          "lig_intra": -0.915,
+          "torsions": 1.496
+        },
+        {
+          "total": -5.499,
+          "lig_inter": -7.107,
+          "lig_intra": -0.803,
+          "torsions": 1.607
+        },
+        {
+          "total": -5.077,
+          "lig_inter": -6.561,
+          "lig_intra": -0.977,
+          "torsions": 1.484
+        },
+        {
+          "total": -4.946,
+          "lig_inter": -6.391,
+          "lig_intra": -0.727,
+          "torsions": 1.446
+        },
+        {
+          "total": -4.089,
+          "lig_inter": -5.285,
+          "lig_intra": -1.34,
+          "torsions": 1.195
+        },
+        {
+          "total": -4.701,
+          "lig_inter": -6.075,
+          "lig_intra": -1.112,
+          "torsions": 1.374
+        },
+        {
+          "total": -4.05,
+          "lig_inter": -5.234,
+          "lig_intra": -1.248,
+          "torsions": 1.184
+        }
+      ],
+      "vinardo_top": -5.579,
+      "vina_score_top": -10.194,
+      "seconds": 8.4,
+      "done": true
+    },
+    "np-a1-r": {
+      "name": "NP-A1-R",
+      "slug": "np-a1-r",
+      "role": "reference_activator",
+      "vina_top": -10.05,
+      "vina_energies": [
+        -10.05,
+        -9.606,
+        -9.323,
+        -9.021,
+        -8.997,
+        -8.962,
+        -8.921,
+        -8.87,
+        -8.818
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -10.047,
+          "lig_inter": -13.571,
+          "lig_intra": -1.262,
+          "torsions": 3.524
+        },
+        {
+          "total": -9.773,
+          "lig_inter": -13.2,
+          "lig_intra": -1.035,
+          "torsions": 3.428
+        },
+        {
+          "total": -9.08,
+          "lig_inter": -12.265,
+          "lig_intra": -1.589,
+          "torsions": 3.185
+        },
+        {
+          "total": -9.119,
+          "lig_inter": -12.318,
+          "lig_intra": -1.129,
+          "torsions": 3.199
+        },
+        {
+          "total": -8.967,
+          "lig_inter": -12.112,
+          "lig_intra": -1.305,
+          "torsions": 3.145
+        },
+        {
+          "total": -9.252,
+          "lig_inter": -12.498,
+          "lig_intra": -0.869,
+          "torsions": 3.245
+        },
+        {
+          "total": -8.962,
+          "lig_inter": -12.106,
+          "lig_intra": -1.205,
+          "torsions": 3.144
+        },
+        {
+          "total": -8.698,
+          "lig_inter": -11.749,
+          "lig_intra": -1.493,
+          "torsions": 3.051
+        },
+        {
+          "total": -8.852,
+          "lig_inter": -11.957,
+          "lig_intra": -1.216,
+          "torsions": 3.105
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.972,
+          "lig_inter": -8.067,
+          "lig_intra": -1.101,
+          "torsions": 2.095
+        },
+        {
+          "total": -4.989,
+          "lig_inter": -6.739,
+          "lig_intra": -0.816,
+          "torsions": 1.75
+        },
+        {
+          "total": -5.351,
+          "lig_inter": -7.228,
+          "lig_intra": -1.459,
+          "torsions": 1.877
+        },
+        {
+          "total": -5.686,
+          "lig_inter": -7.681,
+          "lig_intra": -0.831,
+          "torsions": 1.995
+        },
+        {
+          "total": -4.988,
+          "lig_inter": -6.738,
+          "lig_intra": -1.116,
+          "torsions": 1.75
+        },
+        {
+          "total": -5.253,
+          "lig_inter": -7.096,
+          "lig_intra": -0.495,
+          "torsions": 1.843
+        },
+        {
+          "total": -4.511,
+          "lig_inter": -6.093,
+          "lig_intra": -1.332,
+          "torsions": 1.582
+        },
+        {
+          "total": -4.935,
+          "lig_inter": -6.667,
+          "lig_intra": -1.463,
+          "torsions": 1.731
+        },
+        {
+          "total": -5.402,
+          "lig_inter": -7.297,
+          "lig_intra": -1.088,
+          "torsions": 1.895
+        }
+      ],
+      "vinardo_top": -5.972,
+      "vina_score_top": -10.047,
+      "seconds": 7.5,
+      "done": true
+    },
+    "cb30865": {
+      "name": "CB30865",
+      "slug": "cb30865",
+      "role": "nampt_modulator",
+      "vina_top": -9.911,
+      "vina_energies": [
+        -9.911,
+        -9.724,
+        -9.34,
+        -9.311,
+        -9.174,
+        -8.741,
+        -8.7,
+        -8.561,
+        -8.465
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.911,
+          "lig_inter": -13.967,
+          "lig_intra": -1.392,
+          "torsions": 4.056
+        },
+        {
+          "total": -9.809,
+          "lig_inter": -13.823,
+          "lig_intra": -1.274,
+          "torsions": 4.014
+        },
+        {
+          "total": -9.159,
+          "lig_inter": -12.907,
+          "lig_intra": -1.647,
+          "torsions": 3.748
+        },
+        {
+          "total": -9.342,
+          "lig_inter": -13.165,
+          "lig_intra": -1.34,
+          "torsions": 3.823
+        },
+        {
+          "total": -9.18,
+          "lig_inter": -12.936,
+          "lig_intra": -1.381,
+          "torsions": 3.756
+        },
+        {
+          "total": -8.736,
+          "lig_inter": -12.311,
+          "lig_intra": -1.398,
+          "torsions": 3.575
+        },
+        {
+          "total": -8.726,
+          "lig_inter": -12.297,
+          "lig_intra": -1.364,
+          "torsions": 3.571
+        },
+        {
+          "total": -8.513,
+          "lig_inter": -11.997,
+          "lig_intra": -1.457,
+          "torsions": 3.484
+        },
+        {
+          "total": -8.362,
+          "lig_inter": -11.784,
+          "lig_intra": -1.535,
+          "torsions": 3.422
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.71,
+          "lig_inter": -8.046,
+          "lig_intra": -1.328,
+          "torsions": 2.337
+        },
+        {
+          "total": -5.565,
+          "lig_inter": -7.843,
+          "lig_intra": -1.188,
+          "torsions": 2.277
+        },
+        {
+          "total": -4.943,
+          "lig_inter": -6.966,
+          "lig_intra": -1.861,
+          "torsions": 2.023
+        },
+        {
+          "total": -5.106,
+          "lig_inter": -7.195,
+          "lig_intra": -1.483,
+          "torsions": 2.089
+        },
+        {
+          "total": -5.418,
+          "lig_inter": -7.635,
+          "lig_intra": -1.45,
+          "torsions": 2.217
+        },
+        {
+          "total": -5.27,
+          "lig_inter": -7.427,
+          "lig_intra": -1.194,
+          "torsions": 2.157
+        },
+        {
+          "total": -4.706,
+          "lig_inter": -6.631,
+          "lig_intra": -1.072,
+          "torsions": 1.926
+        },
+        {
+          "total": -5.067,
+          "lig_inter": -7.141,
+          "lig_intra": -1.721,
+          "torsions": 2.074
+        },
+        {
+          "total": -4.866,
+          "lig_inter": -6.857,
+          "lig_intra": -1.499,
+          "torsions": 1.991
+        }
+      ],
+      "vinardo_top": -5.71,
+      "vina_score_top": -9.911,
+      "seconds": 8.1,
+      "done": true
+    },
+    "ursolic_acid": {
+      "name": "ursolic acid",
+      "slug": "ursolic_acid",
+      "role": "drugage",
+      "vina_top": -9.801,
+      "vina_energies": [
+        -9.801,
+        -9.529,
+        -9.521,
+        -9.486,
+        -9.06,
+        -8.911,
+        -8.619,
+        -8.516,
+        -7.785
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.798,
+          "lig_inter": -10.943,
+          "lig_intra": 0.043,
+          "torsions": 1.146
+        },
+        {
+          "total": -9.252,
+          "lig_inter": -10.334,
+          "lig_intra": -0.27,
+          "torsions": 1.082
+        },
+        {
+          "total": -9.311,
+          "lig_inter": -10.399,
+          "lig_intra": -0.197,
+          "torsions": 1.089
+        },
+        {
+          "total": -9.44,
+          "lig_inter": -10.544,
+          "lig_intra": -0.011,
+          "torsions": 1.104
+        },
+        {
+          "total": -8.755,
+          "lig_inter": -9.778,
+          "lig_intra": -0.303,
+          "torsions": 1.024
+        },
+        {
+          "total": -8.677,
+          "lig_inter": -9.692,
+          "lig_intra": -0.222,
+          "torsions": 1.015
+        },
+        {
+          "total": -8.313,
+          "lig_inter": -9.285,
+          "lig_intra": -0.3,
+          "torsions": 0.972
+        },
+        {
+          "total": -8.245,
+          "lig_inter": -9.209,
+          "lig_intra": -0.267,
+          "torsions": 0.964
+        },
+        {
+          "total": -7.518,
+          "lig_inter": -8.397,
+          "lig_intra": -0.258,
+          "torsions": 0.879
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.254,
+          "lig_inter": -5.869,
+          "lig_intra": -0.029,
+          "torsions": 0.614
+        },
+        {
+          "total": -5.031,
+          "lig_inter": -5.62,
+          "lig_intra": -0.292,
+          "torsions": 0.588
+        },
+        {
+          "total": -3.748,
+          "lig_inter": -4.187,
+          "lig_intra": -0.238,
+          "torsions": 0.438
+        },
+        {
+          "total": -5.02,
+          "lig_inter": -5.607,
+          "lig_intra": -0.062,
+          "torsions": 0.587
+        },
+        {
+          "total": -4.245,
+          "lig_inter": -4.741,
+          "lig_intra": -0.326,
+          "torsions": 0.496
+        },
+        {
+          "total": -2.676,
+          "lig_inter": -2.989,
+          "lig_intra": -0.259,
+          "torsions": 0.313
+        },
+        {
+          "total": -3.726,
+          "lig_inter": -4.161,
+          "lig_intra": -0.323,
+          "torsions": 0.436
+        },
+        {
+          "total": -4.695,
+          "lig_inter": -5.244,
+          "lig_intra": -0.289,
+          "torsions": 0.549
+        },
+        {
+          "total": -4.221,
+          "lig_inter": -4.714,
+          "lig_intra": -0.286,
+          "torsions": 0.494
+        }
+      ],
+      "vinardo_top": -5.254,
+      "vina_score_top": -9.798,
+      "seconds": 7.1,
+      "done": true
+    },
+    "ot-82": {
+      "name": "OT-82",
+      "slug": "ot-82",
+      "role": "nampt_modulator",
+      "vina_top": -9.783,
+      "vina_energies": [
+        -9.783,
+        -9.644,
+        -9.36,
+        -9.27,
+        -9.169,
+        -9.148,
+        -9.01,
+        -8.864,
+        -8.52
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.783,
+          "lig_inter": -13.786,
+          "lig_intra": -1.388,
+          "torsions": 4.003
+        },
+        {
+          "total": -9.533,
+          "lig_inter": -13.434,
+          "lig_intra": -1.545,
+          "torsions": 3.901
+        },
+        {
+          "total": -9.404,
+          "lig_inter": -13.253,
+          "lig_intra": -1.33,
+          "torsions": 3.849
+        },
+        {
+          "total": -9.294,
+          "lig_inter": -13.098,
+          "lig_intra": -1.358,
+          "torsions": 3.803
+        },
+        {
+          "total": -9.286,
+          "lig_inter": -13.086,
+          "lig_intra": -1.225,
+          "torsions": 3.8
+        },
+        {
+          "total": -9.394,
+          "lig_inter": -13.238,
+          "lig_intra": -1.04,
+          "torsions": 3.844
+        },
+        {
+          "total": -9.212,
+          "lig_inter": -12.982,
+          "lig_intra": -1.102,
+          "torsions": 3.77
+        },
+        {
+          "total": -9.114,
+          "lig_inter": -12.843,
+          "lig_intra": -1.033,
+          "torsions": 3.729
+        },
+        {
+          "total": -8.578,
+          "lig_inter": -12.088,
+          "lig_intra": -1.306,
+          "torsions": 3.51
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.951,
+          "lig_inter": -8.386,
+          "lig_intra": -1.531,
+          "torsions": 2.435
+        },
+        {
+          "total": -6.504,
+          "lig_inter": -9.166,
+          "lig_intra": -1.612,
+          "torsions": 2.662
+        },
+        {
+          "total": -6.155,
+          "lig_inter": -8.674,
+          "lig_intra": -1.385,
+          "torsions": 2.519
+        },
+        {
+          "total": -4.977,
+          "lig_inter": -7.014,
+          "lig_intra": -1.363,
+          "torsions": 2.037
+        },
+        {
+          "total": -5.403,
+          "lig_inter": -7.614,
+          "lig_intra": -1.195,
+          "torsions": 2.211
+        },
+        {
+          "total": -5.5,
+          "lig_inter": -7.751,
+          "lig_intra": -1.156,
+          "torsions": 2.251
+        },
+        {
+          "total": -6.1,
+          "lig_inter": -8.597,
+          "lig_intra": -1.056,
+          "torsions": 2.496
+        },
+        {
+          "total": -5.691,
+          "lig_inter": -8.02,
+          "lig_intra": -1.019,
+          "torsions": 2.329
+        },
+        {
+          "total": -5.085,
+          "lig_inter": -7.165,
+          "lig_intra": -1.595,
+          "torsions": 2.081
+        }
+      ],
+      "vinardo_top": -5.951,
+      "vina_score_top": -9.783,
+      "seconds": 6.7,
+      "done": true
+    },
+    "stf-118804": {
+      "name": "STF-118804",
+      "slug": "stf-118804",
+      "role": "nampt_modulator",
+      "vina_top": -9.67,
+      "vina_energies": [
+        -9.67,
+        -9.275,
+        -9.274,
+        -9.004,
+        -8.995,
+        -8.885,
+        -8.831,
+        -8.816,
+        -8.176
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.669,
+          "lig_inter": -13.626,
+          "lig_intra": -0.984,
+          "torsions": 3.957
+        },
+        {
+          "total": -9.287,
+          "lig_inter": -13.088,
+          "lig_intra": -0.965,
+          "torsions": 3.801
+        },
+        {
+          "total": -9.264,
+          "lig_inter": -13.055,
+          "lig_intra": -1.0,
+          "torsions": 3.791
+        },
+        {
+          "total": -9.036,
+          "lig_inter": -12.734,
+          "lig_intra": -0.937,
+          "torsions": 3.698
+        },
+        {
+          "total": -8.979,
+          "lig_inter": -12.653,
+          "lig_intra": -1.009,
+          "torsions": 3.674
+        },
+        {
+          "total": -8.826,
+          "lig_inter": -12.438,
+          "lig_intra": -1.059,
+          "torsions": 3.612
+        },
+        {
+          "total": -8.77,
+          "lig_inter": -12.358,
+          "lig_intra": -1.069,
+          "torsions": 3.589
+        },
+        {
+          "total": -8.891,
+          "lig_inter": -12.53,
+          "lig_intra": -0.875,
+          "torsions": 3.638
+        },
+        {
+          "total": -8.079,
+          "lig_inter": -11.385,
+          "lig_intra": -1.113,
+          "torsions": 3.306
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -6.318,
+          "lig_inter": -8.903,
+          "lig_intra": -1.031,
+          "torsions": 2.585
+        },
+        {
+          "total": -4.58,
+          "lig_inter": -6.455,
+          "lig_intra": -1.097,
+          "torsions": 1.874
+        },
+        {
+          "total": -4.984,
+          "lig_inter": -7.023,
+          "lig_intra": -1.223,
+          "torsions": 2.039
+        },
+        {
+          "total": -5.841,
+          "lig_inter": -8.231,
+          "lig_intra": -1.16,
+          "torsions": 2.39
+        },
+        {
+          "total": -5.101,
+          "lig_inter": -7.189,
+          "lig_intra": -1.138,
+          "torsions": 2.087
+        },
+        {
+          "total": -3.846,
+          "lig_inter": -5.419,
+          "lig_intra": -1.168,
+          "torsions": 1.574
+        },
+        {
+          "total": -5.384,
+          "lig_inter": -7.587,
+          "lig_intra": -1.41,
+          "torsions": 2.203
+        },
+        {
+          "total": -4.493,
+          "lig_inter": -6.332,
+          "lig_intra": -0.995,
+          "torsions": 1.839
+        },
+        {
+          "total": -3.29,
+          "lig_inter": -4.636,
+          "lig_intra": -1.315,
+          "torsions": 1.346
+        }
+      ],
+      "vinardo_top": -6.318,
+      "vina_score_top": -9.669,
+      "seconds": 6.5,
+      "done": true
+    },
+    "gne-618": {
+      "name": "GNE-618",
+      "slug": "gne-618",
+      "role": "nampt_modulator",
+      "vina_top": -9.61,
+      "vina_energies": [
+        -9.61,
+        -9.44,
+        -9.415,
+        -9.401,
+        -9.264,
+        -9.1,
+        -9.098,
+        -8.988,
+        -8.893
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.608,
+          "lig_inter": -12.979,
+          "lig_intra": -1.251,
+          "torsions": 3.37
+        },
+        {
+          "total": -9.673,
+          "lig_inter": -13.065,
+          "lig_intra": -0.941,
+          "torsions": 3.393
+        },
+        {
+          "total": -9.362,
+          "lig_inter": -12.646,
+          "lig_intra": -1.323,
+          "torsions": 3.284
+        },
+        {
+          "total": -9.67,
+          "lig_inter": -13.062,
+          "lig_intra": -0.891,
+          "torsions": 3.392
+        },
+        {
+          "total": -9.399,
+          "lig_inter": -12.696,
+          "lig_intra": -1.066,
+          "torsions": 3.297
+        },
+        {
+          "total": -9.276,
+          "lig_inter": -12.529,
+          "lig_intra": -1.006,
+          "torsions": 3.254
+        },
+        {
+          "total": -9.239,
+          "lig_inter": -12.48,
+          "lig_intra": -1.063,
+          "torsions": 3.241
+        },
+        {
+          "total": -9.137,
+          "lig_inter": -12.342,
+          "lig_intra": -1.05,
+          "torsions": 3.205
+        },
+        {
+          "total": -9.113,
+          "lig_inter": -12.309,
+          "lig_intra": -0.956,
+          "torsions": 3.196
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.517,
+          "lig_inter": -7.452,
+          "lig_intra": -1.072,
+          "torsions": 1.935
+        },
+        {
+          "total": -6.258,
+          "lig_inter": -8.453,
+          "lig_intra": -1.024,
+          "torsions": 2.195
+        },
+        {
+          "total": -5.959,
+          "lig_inter": -8.049,
+          "lig_intra": -1.292,
+          "torsions": 2.09
+        },
+        {
+          "total": -5.79,
+          "lig_inter": -7.82,
+          "lig_intra": -0.819,
+          "torsions": 2.031
+        },
+        {
+          "total": -5.493,
+          "lig_inter": -7.42,
+          "lig_intra": -1.167,
+          "torsions": 1.927
+        },
+        {
+          "total": -5.871,
+          "lig_inter": -7.93,
+          "lig_intra": -1.103,
+          "torsions": 2.059
+        },
+        {
+          "total": -6.098,
+          "lig_inter": -8.237,
+          "lig_intra": -1.197,
+          "torsions": 2.139
+        },
+        {
+          "total": -4.907,
+          "lig_inter": -6.628,
+          "lig_intra": -0.929,
+          "torsions": 1.721
+        },
+        {
+          "total": -5.173,
+          "lig_inter": -6.988,
+          "lig_intra": -1.031,
+          "torsions": 1.815
+        }
+      ],
+      "vinardo_top": -5.517,
+      "vina_score_top": -9.608,
+      "seconds": 6.5,
+      "done": true
+    },
+    "losartan": {
+      "name": "losartan",
+      "slug": "losartan",
+      "role": "drugage",
+      "vina_top": -9.419,
+      "vina_energies": [
+        -9.419,
+        -9.184,
+        -8.964,
+        -8.925,
+        -8.902,
+        -8.584,
+        -8.566,
+        -8.487,
+        -8.451
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.42,
+          "lig_inter": -14.101,
+          "lig_intra": -1.288,
+          "torsions": 4.681
+        },
+        {
+          "total": -8.418,
+          "lig_inter": -12.601,
+          "lig_intra": -2.434,
+          "torsions": 4.183
+        },
+        {
+          "total": -8.159,
+          "lig_inter": -12.213,
+          "lig_intra": -2.493,
+          "torsions": 4.054
+        },
+        {
+          "total": -8.896,
+          "lig_inter": -13.317,
+          "lig_intra": -1.333,
+          "torsions": 4.421
+        },
+        {
+          "total": -8.612,
+          "lig_inter": -12.891,
+          "lig_intra": -1.726,
+          "torsions": 4.279
+        },
+        {
+          "total": -8.345,
+          "lig_inter": -12.491,
+          "lig_intra": -1.645,
+          "torsions": 4.147
+        },
+        {
+          "total": -8.439,
+          "lig_inter": -12.632,
+          "lig_intra": -1.479,
+          "torsions": 4.193
+        },
+        {
+          "total": -8.409,
+          "lig_inter": -12.588,
+          "lig_intra": -1.405,
+          "torsions": 4.179
+        },
+        {
+          "total": -8.493,
+          "lig_inter": -12.713,
+          "lig_intra": -1.229,
+          "torsions": 4.22
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -6.438,
+          "lig_inter": -9.637,
+          "lig_intra": -1.109,
+          "torsions": 3.199
+        },
+        {
+          "total": -4.576,
+          "lig_inter": -6.849,
+          "lig_intra": -2.468,
+          "torsions": 2.274
+        },
+        {
+          "total": -4.309,
+          "lig_inter": -6.45,
+          "lig_intra": -2.716,
+          "torsions": 2.141
+        },
+        {
+          "total": -5.507,
+          "lig_inter": -8.243,
+          "lig_intra": -1.388,
+          "torsions": 2.736
+        },
+        {
+          "total": -5.799,
+          "lig_inter": -8.68,
+          "lig_intra": -1.734,
+          "torsions": 2.881
+        },
+        {
+          "total": -5.654,
+          "lig_inter": -8.463,
+          "lig_intra": -1.555,
+          "torsions": 2.81
+        },
+        {
+          "total": -5.441,
+          "lig_inter": -8.145,
+          "lig_intra": -1.54,
+          "torsions": 2.704
+        },
+        {
+          "total": -5.652,
+          "lig_inter": -8.461,
+          "lig_intra": -1.327,
+          "torsions": 2.809
+        },
+        {
+          "total": -4.928,
+          "lig_inter": -7.377,
+          "lig_intra": -1.165,
+          "torsions": 2.449
+        }
+      ],
+      "vinardo_top": -6.438,
+      "vina_score_top": -9.42,
+      "seconds": 5.4,
+      "done": true
+    },
+    "atorvastatin": {
+      "name": "atorvastatin",
+      "slug": "atorvastatin",
+      "role": "drugage",
+      "vina_top": -9.368,
+      "vina_energies": [
+        -9.368,
+        -9.367,
+        -9.217,
+        -9.177,
+        -9.012,
+        -8.946,
+        -8.678,
+        -8.653,
+        -8.588
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -9.365,
+          "lig_inter": -16.757,
+          "lig_intra": -2.935,
+          "torsions": 7.391
+        },
+        {
+          "total": -9.31,
+          "lig_inter": -16.657,
+          "lig_intra": -3.041,
+          "torsions": 7.347
+        },
+        {
+          "total": -8.968,
+          "lig_inter": -16.046,
+          "lig_intra": -3.383,
+          "torsions": 7.078
+        },
+        {
+          "total": -9.447,
+          "lig_inter": -16.902,
+          "lig_intra": -2.454,
+          "torsions": 7.455
+        },
+        {
+          "total": -8.735,
+          "lig_inter": -15.629,
+          "lig_intra": -3.43,
+          "torsions": 6.894
+        },
+        {
+          "total": -8.716,
+          "lig_inter": -15.594,
+          "lig_intra": -3.352,
+          "torsions": 6.879
+        },
+        {
+          "total": -9.074,
+          "lig_inter": -16.236,
+          "lig_intra": -2.236,
+          "torsions": 7.161
+        },
+        {
+          "total": -8.443,
+          "lig_inter": -15.106,
+          "lig_intra": -3.306,
+          "torsions": 6.663
+        },
+        {
+          "total": -8.395,
+          "lig_inter": -15.02,
+          "lig_intra": -3.278,
+          "torsions": 6.625
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.598,
+          "lig_inter": -10.016,
+          "lig_intra": -2.92,
+          "torsions": 4.418
+        },
+        {
+          "total": -5.781,
+          "lig_inter": -10.344,
+          "lig_intra": -2.765,
+          "torsions": 4.563
+        },
+        {
+          "total": -5.087,
+          "lig_inter": -9.102,
+          "lig_intra": -3.019,
+          "torsions": 4.015
+        },
+        {
+          "total": -6.167,
+          "lig_inter": -11.035,
+          "lig_intra": -2.286,
+          "torsions": 4.867
+        },
+        {
+          "total": -4.622,
+          "lig_inter": -8.27,
+          "lig_intra": -3.54,
+          "torsions": 3.648
+        },
+        {
+          "total": -4.99,
+          "lig_inter": -8.928,
+          "lig_intra": -3.764,
+          "torsions": 3.938
+        },
+        {
+          "total": -5.511,
+          "lig_inter": -9.861,
+          "lig_intra": -1.973,
+          "torsions": 4.35
+        },
+        {
+          "total": -4.611,
+          "lig_inter": -8.251,
+          "lig_intra": -3.578,
+          "torsions": 3.639
+        },
+        {
+          "total": -4.489,
+          "lig_inter": -8.032,
+          "lig_intra": -3.244,
+          "torsions": 3.543
+        }
+      ],
+      "vinardo_top": -5.598,
+      "vina_score_top": -9.365,
+      "seconds": 14.8,
+      "done": true
+    },
+    "epigallocatechin_gallate": {
+      "name": "epigallocatechin gallate",
+      "slug": "epigallocatechin_gallate",
+      "role": "drugage",
+      "vina_top": -9.291,
+      "vina_energies": [
+        -9.291,
+        -9.255,
+        -9.121,
+        -8.968,
+        -8.959,
+        -8.895,
+        -8.685,
+        -8.675,
+        -8.526
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -9.291,
+          "lig_inter": -13.636,
+          "lig_intra": -1.282,
+          "torsions": 4.345
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -6.09,
+          "lig_inter": -8.938,
+          "lig_intra": -0.626,
+          "torsions": 2.848
+        }
+      ],
+      "vinardo_top": -6.09,
+      "vina_score_top": -9.291,
+      "seconds": 1.2,
+      "done": true
+    },
+    "dasatinib": {
+      "name": "dasatinib",
+      "slug": "dasatinib",
+      "role": "drugage",
+      "vina_top": -9.259,
+      "vina_energies": [
+        -9.259,
+        -8.701,
+        -8.604,
+        -8.586,
+        -8.394,
+        -8.339,
+        -8.165,
+        -8.131,
+        -7.836
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -9.26,
+          "lig_inter": -13.32,
+          "lig_intra": -0.911,
+          "torsions": 4.06
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.904,
+          "lig_inter": -7.054,
+          "lig_intra": -0.923,
+          "torsions": 2.15
+        }
+      ],
+      "vinardo_top": -4.904,
+      "vina_score_top": -9.26,
+      "seconds": 0.7,
+      "done": true
+    },
+    "nordihydroguaiaretic_acid": {
+      "name": "nordihydroguaiaretic acid",
+      "slug": "nordihydroguaiaretic_acid",
+      "role": "drugage",
+      "vina_top": -9.257,
+      "vina_energies": [
+        -9.257,
+        -9.213,
+        -9.074,
+        -9.055,
+        -8.841,
+        -8.494,
+        -8.358,
+        -8.311,
+        -8.188
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -9.259,
+          "lig_inter": -13.048,
+          "lig_intra": -0.889,
+          "torsions": 3.789
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.888,
+          "lig_inter": -8.297,
+          "lig_intra": -0.836,
+          "torsions": 2.409
+        }
+      ],
+      "vinardo_top": -5.888,
+      "vina_score_top": -9.259,
+      "seconds": 0.3,
+      "done": true
+    },
+    "dehydroepiandrosterone": {
+      "name": "dehydroepiandrosterone",
+      "slug": "dehydroepiandrosterone",
+      "role": "drugage",
+      "vina_top": -9.241,
+      "vina_energies": [
+        -9.241,
+        -8.734,
+        -8.651,
+        -8.619,
+        -8.55,
+        -8.37,
+        -8.21,
+        -8.092,
+        -8.065
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -9.243,
+          "lig_inter": -9.513,
+          "lig_intra": 0.0,
+          "torsions": 0.27
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -6.053,
+          "lig_inter": -6.23,
+          "lig_intra": 0.0,
+          "torsions": 0.177
+        }
+      ],
+      "vinardo_top": -6.053,
+      "vina_score_top": -9.243,
+      "seconds": 0.2,
+      "done": true
+    },
+    "minocycline": {
+      "name": "minocycline",
+      "slug": "minocycline",
+      "role": "drugage",
+      "vina_top": -8.944,
+      "vina_energies": [
+        -8.944,
+        -8.848,
+        -8.563,
+        -8.526,
+        -8.42,
+        -8.277,
+        -8.202,
+        -8.054,
+        -7.916
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.945,
+          "lig_inter": -11.559,
+          "lig_intra": -0.116,
+          "torsions": 2.615
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.035,
+          "lig_inter": -5.214,
+          "lig_intra": 0.062,
+          "torsions": 1.179
+        }
+      ],
+      "vinardo_top": -4.035,
+      "vina_score_top": -8.945,
+      "seconds": 1.1,
+      "done": true
+    },
+    "17alpha-estradiol": {
+      "name": "17alpha-estradiol",
+      "slug": "17alpha-estradiol",
+      "role": "drugage",
+      "vina_top": -8.93,
+      "vina_energies": [
+        -8.93,
+        -8.706,
+        -8.321,
+        -8.12,
+        -8.006,
+        -7.871,
+        -7.836,
+        -7.711,
+        -7.691
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.93,
+          "lig_inter": -9.452,
+          "lig_intra": 0.0,
+          "torsions": 0.522
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.733,
+          "lig_inter": -5.01,
+          "lig_intra": 0.0,
+          "torsions": 0.277
+        }
+      ],
+      "vinardo_top": -4.733,
+      "vina_score_top": -8.93,
+      "seconds": 0.3,
+      "done": true
+    },
+    "apigenin": {
+      "name": "apigenin",
+      "slug": "apigenin",
+      "role": "nad_pathway",
+      "vina_top": -8.928,
+      "vina_energies": [
+        -8.928,
+        -8.152,
+        -8.089,
+        -8.034,
+        -8.017,
+        -7.679,
+        -7.658,
+        -7.491,
+        -7.472
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.927,
+          "lig_inter": -10.231,
+          "lig_intra": -0.314,
+          "torsions": 1.305
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.508,
+          "lig_inter": -5.166,
+          "lig_intra": -0.353,
+          "torsions": 0.659
+        }
+      ],
+      "vinardo_top": -4.508,
+      "vina_score_top": -8.927,
+      "seconds": 0.2,
+      "done": true
+    },
+    "simvastatin": {
+      "name": "simvastatin",
+      "slug": "simvastatin",
+      "role": "drugage",
+      "vina_top": -8.762,
+      "vina_energies": [
+        -8.762,
+        -8.714,
+        -8.666,
+        -8.626,
+        -8.282,
+        -8.273,
+        -8.007,
+        -7.993,
+        -7.872
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.762,
+          "lig_inter": -12.604,
+          "lig_intra": -1.76,
+          "torsions": 3.842
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -5.297,
+          "lig_inter": -7.619,
+          "lig_intra": -1.656,
+          "torsions": 2.322
+        }
+      ],
+      "vinardo_top": -5.297,
+      "vina_score_top": -8.762,
+      "seconds": 0.5,
+      "done": true
+    },
+    "sbi-797812": {
+      "name": "SBI-797812",
+      "slug": "sbi-797812",
+      "role": "nampt_modulator",
+      "vina_top": -8.754,
+      "vina_energies": [
+        -8.754,
+        -8.722,
+        -8.695,
+        -8.553,
+        -8.058,
+        -7.981,
+        -7.933,
+        -7.798,
+        -7.625
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.759,
+          "lig_inter": -11.319,
+          "lig_intra": -0.61,
+          "torsions": 2.56
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.357,
+          "lig_inter": -5.63,
+          "lig_intra": -0.521,
+          "torsions": 1.273
+        }
+      ],
+      "vinardo_top": -4.357,
+      "vina_score_top": -8.759,
+      "seconds": 0.6,
+      "done": true
+    },
+    "a-1293201": {
+      "name": "A-1293201",
+      "slug": "a-1293201",
+      "role": "nampt_modulator",
+      "vina_top": -8.726,
+      "vina_energies": [
+        -8.726,
+        -8.673,
+        -8.46,
+        -8.349,
+        -7.967,
+        -7.92,
+        -7.812,
+        -7.513,
+        -7.441
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.723,
+          "lig_inter": -10.763,
+          "lig_intra": -0.535,
+          "torsions": 2.04
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.586,
+          "lig_inter": -5.658,
+          "lig_intra": -0.568,
+          "torsions": 1.072
+        }
+      ],
+      "vinardo_top": -4.586,
+      "vina_score_top": -8.723,
+      "seconds": 0.5,
+      "done": true
+    },
+    "genistein": {
+      "name": "genistein",
+      "slug": "genistein",
+      "role": "drugage",
+      "vina_top": -8.471,
+      "vina_energies": [
+        -8.471,
+        -7.992,
+        -7.932,
+        -7.923,
+        -7.673,
+        -7.669,
+        -7.669,
+        -7.553,
+        -7.475
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.472,
+          "lig_inter": -9.71,
+          "lig_intra": 0.037,
+          "torsions": 1.238
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.164,
+          "lig_inter": -4.772,
+          "lig_intra": -0.03,
+          "torsions": 0.609
+        }
+      ],
+      "vinardo_top": -4.164,
+      "vina_score_top": -8.472,
+      "seconds": 0.2,
+      "done": true
+    },
+    "nat": {
+      "name": "NAT",
+      "slug": "nat",
+      "role": "reference_activator",
+      "vina_top": -8.2,
+      "vina_energies": [
+        -8.2,
+        -8.032,
+        -7.996,
+        -7.892,
+        -7.706,
+        -7.649,
+        -7.496,
+        -7.486,
+        -7.446
+      ],
+      "n_poses": 9,
+      "full": true,
+      "vina_scores": [
+        {
+          "total": -8.202,
+          "lig_inter": -10.839,
+          "lig_intra": -0.083,
+          "torsions": 2.637
+        },
+        {
+          "total": -7.995,
+          "lig_inter": -10.566,
+          "lig_intra": -0.132,
+          "torsions": 2.571
+        },
+        {
+          "total": -8.191,
+          "lig_inter": -10.825,
+          "lig_intra": 0.179,
+          "torsions": 2.634
+        },
+        {
+          "total": -7.691,
+          "lig_inter": -10.164,
+          "lig_intra": -0.347,
+          "torsions": 2.473
+        },
+        {
+          "total": -7.649,
+          "lig_inter": -10.108,
+          "lig_intra": -0.16,
+          "torsions": 2.459
+        },
+        {
+          "total": -7.527,
+          "lig_inter": -9.947,
+          "lig_intra": -0.243,
+          "torsions": 2.42
+        },
+        {
+          "total": -7.225,
+          "lig_inter": -9.548,
+          "lig_intra": -0.441,
+          "torsions": 2.323
+        },
+        {
+          "total": -7.453,
+          "lig_inter": -9.85,
+          "lig_intra": -0.123,
+          "torsions": 2.396
+        },
+        {
+          "total": -7.321,
+          "lig_inter": -9.676,
+          "lig_intra": -0.246,
+          "torsions": 2.354
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.674,
+          "lig_inter": -6.176,
+          "lig_intra": -0.366,
+          "torsions": 1.503
+        },
+        {
+          "total": -4.387,
+          "lig_inter": -5.798,
+          "lig_intra": -0.427,
+          "torsions": 1.411
+        },
+        {
+          "total": -4.577,
+          "lig_inter": -6.049,
+          "lig_intra": 0.215,
+          "torsions": 1.472
+        },
+        {
+          "total": -3.877,
+          "lig_inter": -5.124,
+          "lig_intra": -0.76,
+          "torsions": 1.247
+        },
+        {
+          "total": -3.923,
+          "lig_inter": -5.184,
+          "lig_intra": -0.41,
+          "torsions": 1.261
+        },
+        {
+          "total": -3.716,
+          "lig_inter": -4.91,
+          "lig_intra": -0.527,
+          "torsions": 1.195
+        },
+        {
+          "total": -4.159,
+          "lig_inter": -5.496,
+          "lig_intra": -0.881,
+          "torsions": 1.337
+        },
+        {
+          "total": -4.659,
+          "lig_inter": -6.156,
+          "lig_intra": -0.418,
+          "torsions": 1.498
+        },
+        {
+          "total": -5.011,
+          "lig_inter": -6.622,
+          "lig_intra": -0.503,
+          "torsions": 1.611
+        }
+      ],
+      "vinardo_top": -4.674,
+      "vina_score_top": -8.202,
+      "seconds": 2.1,
+      "done": true
+    },
+    "navitoclax": {
+      "name": "navitoclax",
+      "slug": "navitoclax",
+      "role": "drugage",
+      "vina_top": -8.179,
+      "vina_energies": [
+        -8.179,
+        -8.151,
+        -7.734,
+        -7.696,
+        -7.668,
+        -7.643,
+        -7.528,
+        -7.485,
+        -7.254
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.179,
+          "lig_inter": -16.308,
+          "lig_intra": -4.321,
+          "torsions": 8.129
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.19,
+          "lig_inter": -8.355,
+          "lig_intra": -4.089,
+          "torsions": 4.165
+        }
+      ],
+      "vinardo_top": -4.19,
+      "vina_score_top": -8.179,
+      "seconds": 5.5,
+      "done": true
+    },
+    "urolithin_a": {
+      "name": "urolithin A",
+      "slug": "urolithin_a",
+      "role": "drugage",
+      "vina_top": -8.048,
+      "vina_energies": [
+        -8.048,
+        -7.928,
+        -7.671,
+        -7.665,
+        -7.578,
+        -7.482,
+        -7.304,
+        -7.254,
+        -7.242
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -8.048,
+          "lig_inter": -8.518,
+          "lig_intra": 0.0,
+          "torsions": 0.47
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.4,
+          "lig_inter": -4.657,
+          "lig_intra": 0.0,
+          "torsions": 0.257
+        }
+      ],
+      "vinardo_top": -4.4,
+      "vina_score_top": -8.048,
+      "seconds": 0.2,
+      "done": true
+    },
+    "nicotinamide_mononucleotide": {
+      "name": "nicotinamide mononucleotide",
+      "slug": "nicotinamide_mononucleotide",
+      "role": "nad_pathway",
+      "vina_top": -7.993,
+      "vina_energies": [
+        -7.993,
+        -7.626,
+        -7.49,
+        -7.43,
+        -7.254,
+        -7.113,
+        -6.966,
+        -6.894,
+        -6.759
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.993,
+          "lig_inter": -11.03,
+          "lig_intra": -0.624,
+          "torsions": 3.037
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.386,
+          "lig_inter": -6.053,
+          "lig_intra": -0.559,
+          "torsions": 1.667
+        }
+      ],
+      "vinardo_top": -4.386,
+      "vina_score_top": -7.993,
+      "seconds": 0.3,
+      "done": true
+    },
+    "lsn3154567": {
+      "name": "LSN3154567",
+      "slug": "lsn3154567",
+      "role": "nampt_modulator",
+      "vina_top": -7.896,
+      "vina_energies": [
+        -7.896,
+        -7.875,
+        -7.861,
+        -7.695,
+        -7.615,
+        -7.584,
+        -7.468,
+        -7.375,
+        -7.359
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.894,
+          "lig_inter": -11.817,
+          "lig_intra": -1.396,
+          "torsions": 3.923
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.339,
+          "lig_inter": -6.495,
+          "lig_intra": -1.536,
+          "torsions": 2.156
+        }
+      ],
+      "vinardo_top": -4.339,
+      "vina_score_top": -7.894,
+      "seconds": 0.6,
+      "done": true
+    },
+    "pioglitazone": {
+      "name": "pioglitazone",
+      "slug": "pioglitazone",
+      "role": "drugage",
+      "vina_top": -7.869,
+      "vina_energies": [
+        -7.869,
+        -7.685,
+        -7.674,
+        -7.634,
+        -7.562,
+        -7.539,
+        -7.483,
+        -7.304,
+        -7.286
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.867,
+          "lig_inter": -11.087,
+          "lig_intra": -1.117,
+          "torsions": 3.219
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.386,
+          "lig_inter": -6.181,
+          "lig_intra": -0.796,
+          "torsions": 1.795
+        }
+      ],
+      "vinardo_top": -4.386,
+      "vina_score_top": -7.867,
+      "seconds": 0.4,
+      "done": true
+    },
+    "p7c3": {
+      "name": "P7C3",
+      "slug": "p7c3",
+      "role": "test_contested",
+      "vina_top": -7.751,
+      "vina_energies": [
+        -7.751,
+        -7.7,
+        -7.585,
+        -7.571,
+        -7.559,
+        -7.519,
+        -7.489,
+        -7.443,
+        -7.325
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.752,
+          "lig_inter": -10.245,
+          "lig_intra": -2.411,
+          "torsions": 2.493
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.97,
+          "lig_inter": -6.569,
+          "lig_intra": -2.819,
+          "torsions": 1.598
+        }
+      ],
+      "vinardo_top": -4.97,
+      "vina_score_top": -7.752,
+      "seconds": 0.5,
+      "done": true
+    },
+    "acarbose": {
+      "name": "acarbose",
+      "slug": "acarbose",
+      "role": "drugage",
+      "vina_top": -7.397,
+      "vina_energies": [
+        -7.397,
+        -7.217,
+        -7.181,
+        -7.155,
+        -7.143,
+        -7.115,
+        -7.069,
+        -6.949,
+        -6.886
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.394,
+          "lig_inter": -15.824,
+          "lig_intra": -3.083,
+          "torsions": 8.429
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.668,
+          "lig_inter": -7.849,
+          "lig_intra": -2.251,
+          "torsions": 4.181
+        }
+      ],
+      "vinardo_top": -3.668,
+      "vina_score_top": -7.394,
+      "seconds": 3.3,
+      "done": true
+    },
+    "nicotinic_acid_mononucleotide": {
+      "name": "nicotinic acid mononucleotide",
+      "slug": "nicotinic_acid_mononucleotide",
+      "role": "nad_pathway",
+      "vina_top": -7.336,
+      "vina_energies": [
+        -7.336,
+        -7.313,
+        -6.926,
+        -6.896,
+        -6.794,
+        -6.794,
+        -6.658,
+        -6.571,
+        -6.467
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.335,
+          "lig_inter": -10.336,
+          "lig_intra": -0.878,
+          "torsions": 3.002
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.754,
+          "lig_inter": -5.29,
+          "lig_intra": -0.648,
+          "torsions": 1.536
+        }
+      ],
+      "vinardo_top": -3.754,
+      "vina_score_top": -7.335,
+      "seconds": 0.4,
+      "done": true
+    },
+    "ibuprofen": {
+      "name": "ibuprofen",
+      "slug": "ibuprofen",
+      "role": "drugage",
+      "vina_top": -7.07,
+      "vina_energies": [
+        -7.07,
+        -6.774,
+        -6.652,
+        -6.344,
+        -6.158,
+        -6.135,
+        -6.101,
+        -6.088,
+        -6.057
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.074,
+          "lig_inter": -8.935,
+          "lig_intra": -0.284,
+          "torsions": 1.861
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.857,
+          "lig_inter": -4.871,
+          "lig_intra": -0.49,
+          "torsions": 1.015
+        }
+      ],
+      "vinardo_top": -3.857,
+      "vina_score_top": -7.074,
+      "seconds": 0.1,
+      "done": true
+    },
+    "78c": {
+      "name": "78c",
+      "slug": "78c",
+      "role": "nad_pathway",
+      "vina_top": -7.03,
+      "vina_energies": [
+        -7.03,
+        -6.831,
+        -6.792,
+        -6.788,
+        -6.785,
+        -6.731,
+        -6.635,
+        -6.529,
+        -6.522
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -7.03,
+          "lig_inter": -8.674,
+          "lig_intra": -1.246,
+          "torsions": 1.644
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.84,
+          "lig_inter": -4.738,
+          "lig_intra": -1.606,
+          "torsions": 0.898
+        }
+      ],
+      "vinardo_top": -3.84,
+      "vina_score_top": -7.03,
+      "seconds": 0.2,
+      "done": true
+    },
+    "tryptophan": {
+      "name": "tryptophan",
+      "slug": "tryptophan",
+      "role": "nad_pathway",
+      "vina_top": -6.979,
+      "vina_energies": [
+        -6.979,
+        -6.824,
+        -6.709,
+        -6.336,
+        -6.325,
+        -6.292,
+        -6.217,
+        -6.209,
+        -6.015
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -6.98,
+          "lig_inter": -8.612,
+          "lig_intra": -0.229,
+          "torsions": 1.632
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -4.447,
+          "lig_inter": -5.487,
+          "lig_intra": -0.294,
+          "torsions": 1.04
+        }
+      ],
+      "vinardo_top": -4.447,
+      "vina_score_top": -6.98,
+      "seconds": 0.2,
+      "done": true
+    },
+    "melatonin": {
+      "name": "melatonin",
+      "slug": "melatonin",
+      "role": "drugage",
+      "vina_top": -6.962,
+      "vina_energies": [
+        -6.962,
+        -6.61,
+        -6.467,
+        -6.419,
+        -6.356,
+        -6.312,
+        -6.275,
+        -6.262,
+        -6.223
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -6.962,
+          "lig_inter": -8.591,
+          "lig_intra": -0.25,
+          "torsions": 1.628
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.757,
+          "lig_inter": -4.635,
+          "lig_intra": -0.299,
+          "torsions": 0.878
+        }
+      ],
+      "vinardo_top": -3.757,
+      "vina_score_top": -6.962,
+      "seconds": 0.2,
+      "done": true
+    },
+    "nicotinamide_riboside": {
+      "name": "nicotinamide riboside",
+      "slug": "nicotinamide_riboside",
+      "role": "nad_pathway",
+      "vina_top": -6.809,
+      "vina_energies": [
+        -6.809,
+        -6.746,
+        -6.73,
+        -6.643,
+        -6.563,
+        -6.363,
+        -6.341,
+        -6.238,
+        -6.173
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -6.809,
+          "lig_inter": -8.601,
+          "lig_intra": -0.376,
+          "torsions": 1.791
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.415,
+          "lig_inter": -4.313,
+          "lig_intra": -0.464,
+          "torsions": 0.898
+        }
+      ],
+      "vinardo_top": -3.415,
+      "vina_score_top": -6.809,
+      "seconds": 0.2,
+      "done": true
+    },
+    "trehalose": {
+      "name": "trehalose",
+      "slug": "trehalose",
+      "role": "drugage",
+      "vina_top": -6.457,
+      "vina_energies": [
+        -6.457,
+        -6.411,
+        -6.368,
+        -6.355,
+        -6.248,
+        -6.107,
+        -6.1,
+        -5.853,
+        -5.772
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -6.46,
+          "lig_inter": -9.481,
+          "lig_intra": -1.24,
+          "torsions": 3.021
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.485,
+          "lig_inter": -5.114,
+          "lig_intra": -1.37,
+          "torsions": 1.63
+        }
+      ],
+      "vinardo_top": -3.485,
+      "vina_score_top": -6.46,
+      "seconds": 0.6,
+      "done": true
+    },
+    "selegiline": {
+      "name": "selegiline",
+      "slug": "selegiline",
+      "role": "drugage",
+      "vina_top": -6.109,
+      "vina_energies": [
+        -6.109,
+        -6.078,
+        -5.972,
+        -5.97,
+        -5.95,
+        -5.948,
+        -5.943,
+        -5.897,
+        -5.886
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -6.111,
+          "lig_inter": -7.54,
+          "lig_intra": -0.395,
+          "torsions": 1.429
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.326,
+          "lig_inter": -4.103,
+          "lig_intra": -0.608,
+          "torsions": 0.778
+        }
+      ],
+      "vinardo_top": -3.326,
+      "vina_score_top": -6.111,
+      "seconds": 0.1,
+      "done": true
+    },
+    "captopril": {
+      "name": "captopril",
+      "slug": "captopril",
+      "role": "drugage",
+      "vina_top": -5.577,
+      "vina_energies": [
+        -5.577,
+        -5.55,
+        -5.321,
+        -5.195,
+        -5.049,
+        -4.99,
+        -4.89,
+        -4.853,
+        -4.817
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.577,
+          "lig_inter": -7.207,
+          "lig_intra": -0.242,
+          "torsions": 1.63
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.654,
+          "lig_inter": -4.723,
+          "lig_intra": -0.285,
+          "torsions": 1.068
+        }
+      ],
+      "vinardo_top": -3.654,
+      "vina_score_top": -5.577,
+      "seconds": 0.1,
+      "done": true
+    },
+    "caffeine": {
+      "name": "caffeine",
+      "slug": "caffeine",
+      "role": "drugage",
+      "vina_top": -5.446,
+      "vina_energies": [
+        -5.446,
+        -5.445,
+        -5.434,
+        -5.372,
+        -5.267,
+        -5.234,
+        -5.16,
+        -5.15,
+        -5.095
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.446,
+          "lig_inter": -5.446,
+          "lig_intra": 0.0,
+          "torsions": 0.0
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.359,
+          "lig_inter": -2.359,
+          "lig_intra": 0.0,
+          "torsions": 0.0
+        }
+      ],
+      "vinardo_top": -2.359,
+      "vina_score_top": -5.446,
+      "seconds": 0.1,
+      "done": true
+    },
+    "alpha-ketoglutaric_acid": {
+      "name": "alpha-ketoglutaric acid",
+      "slug": "alpha-ketoglutaric_acid",
+      "role": "drugage",
+      "vina_top": -5.415,
+      "vina_energies": [
+        -5.415,
+        -5.352,
+        -5.237,
+        -5.137,
+        -4.776,
+        -4.687,
+        -4.572,
+        -4.566,
+        -4.354
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.414,
+          "lig_inter": -6.996,
+          "lig_intra": -0.096,
+          "torsions": 1.582
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.505,
+          "lig_inter": -4.53,
+          "lig_intra": -0.13,
+          "torsions": 1.025
+        }
+      ],
+      "vinardo_top": -3.505,
+      "vina_score_top": -5.414,
+      "seconds": 0.1,
+      "done": true
+    },
+    "glucosamine": {
+      "name": "glucosamine",
+      "slug": "glucosamine",
+      "role": "drugage",
+      "vina_top": -5.308,
+      "vina_energies": [
+        -5.308,
+        -4.884,
+        -4.883,
+        -4.814,
+        -4.689,
+        -4.63,
+        -4.606,
+        -4.589,
+        -4.501
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.308,
+          "lig_inter": -6.394,
+          "lig_intra": -0.244,
+          "torsions": 1.086
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.362,
+          "lig_inter": -4.05,
+          "lig_intra": -0.278,
+          "torsions": 0.688
+        }
+      ],
+      "vinardo_top": -3.362,
+      "vina_score_top": -5.308,
+      "seconds": 0.2,
+      "done": true
+    },
+    "quinolinic_acid": {
+      "name": "quinolinic acid",
+      "slug": "quinolinic_acid",
+      "role": "nad_pathway",
+      "vina_top": -5.273,
+      "vina_energies": [
+        -5.273,
+        -5.207,
+        -5.147,
+        -5.146,
+        -5.146,
+        -5.094,
+        -5.005,
+        -4.98,
+        -4.756
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.274,
+          "lig_inter": -6.199,
+          "lig_intra": -0.248,
+          "torsions": 0.925
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.113,
+          "lig_inter": -3.659,
+          "lig_intra": -0.269,
+          "torsions": 0.546
+        }
+      ],
+      "vinardo_top": -3.113,
+      "vina_score_top": -5.274,
+      "seconds": 0.1,
+      "done": true
+    },
+    "spermine": {
+      "name": "spermine",
+      "slug": "spermine",
+      "role": "drugage",
+      "vina_top": -5.204,
+      "vina_energies": [
+        -5.204,
+        -4.932,
+        -4.93,
+        -4.808,
+        -4.546,
+        -4.377,
+        -4.293,
+        -4.283,
+        -4.212
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.205,
+          "lig_inter": -8.856,
+          "lig_intra": -0.463,
+          "torsions": 3.651
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.29,
+          "lig_inter": -5.599,
+          "lig_intra": -0.601,
+          "torsions": 2.308
+        }
+      ],
+      "vinardo_top": -3.29,
+      "vina_score_top": -5.205,
+      "seconds": 0.2,
+      "done": true
+    },
+    "1-methylnicotinamide": {
+      "name": "1-methylnicotinamide",
+      "slug": "1-methylnicotinamide",
+      "role": "nad_pathway",
+      "vina_top": -5.098,
+      "vina_energies": [
+        -5.098,
+        -4.724,
+        -4.664,
+        -4.637,
+        -4.61,
+        -4.443,
+        -4.28,
+        -4.24
+      ],
+      "n_poses": 8,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.099,
+          "lig_inter": -5.397,
+          "lig_intra": -0.036,
+          "torsions": 0.298
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.414,
+          "lig_inter": -2.556,
+          "lig_intra": -0.057,
+          "torsions": 0.141
+        }
+      ],
+      "vinardo_top": -2.414,
+      "vina_score_top": -5.099,
+      "seconds": 0.1,
+      "done": true
+    },
+    "nicotinic_acid": {
+      "name": "nicotinic acid",
+      "slug": "nicotinic_acid",
+      "role": "nad_pathway",
+      "vina_top": -5.084,
+      "vina_energies": [
+        -5.084,
+        -4.78,
+        -4.697,
+        -4.588,
+        -4.569,
+        -4.476,
+        -4.363,
+        -4.312,
+        -4.209
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.09,
+          "lig_inter": -5.536,
+          "lig_intra": -0.023,
+          "torsions": 0.446
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.109,
+          "lig_inter": -2.294,
+          "lig_intra": -0.047,
+          "torsions": 0.185
+        }
+      ],
+      "vinardo_top": -2.109,
+      "vina_score_top": -5.09,
+      "seconds": 0.0,
+      "done": true
+    },
+    "nicotinamide": {
+      "name": "nicotinamide",
+      "slug": "nicotinamide",
+      "role": "nad_pathway",
+      "vina_top": -5.053,
+      "vina_energies": [
+        -5.053,
+        -4.744,
+        -4.7,
+        -4.677,
+        -4.565,
+        -4.504,
+        -4.492,
+        -4.485,
+        -4.405
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.052,
+          "lig_inter": -5.348,
+          "lig_intra": -0.024,
+          "torsions": 0.295
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.452,
+          "lig_inter": -2.595,
+          "lig_intra": -0.05,
+          "torsions": 0.143
+        }
+      ],
+      "vinardo_top": -2.452,
+      "vina_score_top": -5.052,
+      "seconds": 0.1,
+      "done": true
+    },
+    "allopurinol": {
+      "name": "allopurinol",
+      "slug": "allopurinol",
+      "role": "drugage",
+      "vina_top": -5.012,
+      "vina_energies": [
+        -5.012,
+        -4.908,
+        -4.846,
+        -4.714,
+        -4.681,
+        -4.555,
+        -4.537,
+        -4.524,
+        -4.502
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -5.011,
+          "lig_inter": -5.011,
+          "lig_intra": 0.0,
+          "torsions": 0.0
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.888,
+          "lig_inter": -2.888,
+          "lig_intra": 0.0,
+          "torsions": 0.0
+        }
+      ],
+      "vinardo_top": -2.888,
+      "vina_score_top": -5.011,
+      "seconds": 0.1,
+      "done": true
+    },
+    "valproic_acid": {
+      "name": "valproic acid",
+      "slug": "valproic_acid",
+      "role": "drugage",
+      "vina_top": -4.82,
+      "vina_energies": [
+        -4.82,
+        -4.809,
+        -4.796,
+        -4.686,
+        -4.481,
+        -4.475,
+        -4.392,
+        -4.342,
+        -4.298
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -4.82,
+          "lig_inter": -6.37,
+          "lig_intra": -0.299,
+          "torsions": 1.55
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.126,
+          "lig_inter": -4.131,
+          "lig_intra": -0.424,
+          "torsions": 1.005
+        }
+      ],
+      "vinardo_top": -3.126,
+      "vina_score_top": -4.82,
+      "seconds": 0.1,
+      "done": true
+    },
+    "2-deoxyglucose": {
+      "name": "2-deoxyglucose",
+      "slug": "2-deoxyglucose",
+      "role": "drugage",
+      "vina_top": -4.534,
+      "vina_energies": [
+        -4.534,
+        -4.414,
+        -4.411,
+        -4.348,
+        -4.342,
+        -4.211,
+        -4.183,
+        -4.172,
+        -4.111
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -4.534,
+          "lig_inter": -6.39,
+          "lig_intra": -0.773,
+          "torsions": 1.855
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.719,
+          "lig_inter": -3.831,
+          "lig_intra": -0.768,
+          "torsions": 1.112
+        }
+      ],
+      "vinardo_top": -2.719,
+      "vina_score_top": -4.534,
+      "seconds": 0.1,
+      "done": true
+    },
+    "acetylcysteine": {
+      "name": "acetylcysteine",
+      "slug": "acetylcysteine",
+      "role": "drugage",
+      "vina_top": -4.448,
+      "vina_energies": [
+        -4.448,
+        -4.382,
+        -4.241,
+        -4.129,
+        -3.999,
+        -3.997,
+        -3.971,
+        -3.903,
+        -3.805
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -4.447,
+          "lig_inter": -5.487,
+          "lig_intra": -0.184,
+          "torsions": 1.04
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.604,
+          "lig_inter": -3.213,
+          "lig_intra": -0.309,
+          "torsions": 0.609
+        }
+      ],
+      "vinardo_top": -2.604,
+      "vina_score_top": -4.447,
+      "seconds": 0.1,
+      "done": true
+    },
+    "putrescine": {
+      "name": "putrescine",
+      "slug": "putrescine",
+      "role": "drugage",
+      "vina_top": -3.985,
+      "vina_energies": [
+        -3.985,
+        -3.982,
+        -3.458,
+        -3.339,
+        -3.128,
+        -3.126,
+        -3.109,
+        -2.995,
+        -2.982
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -3.984,
+          "lig_inter": -4.916,
+          "lig_intra": -0.013,
+          "torsions": 0.932
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -3.236,
+          "lig_inter": -3.993,
+          "lig_intra": -0.037,
+          "torsions": 0.757
+        }
+      ],
+      "vinardo_top": -3.236,
+      "vina_score_top": -3.984,
+      "seconds": 0.0,
+      "done": true
+    },
+    "taurine": {
+      "name": "taurine",
+      "slug": "taurine",
+      "role": "drugage",
+      "vina_top": -3.796,
+      "vina_energies": [
+        -3.796,
+        -3.761,
+        -3.61,
+        -3.605,
+        -3.497,
+        -3.415,
+        -3.399,
+        -3.361,
+        -3.272
+      ],
+      "n_poses": 9,
+      "full": false,
+      "vina_scores": [
+        {
+          "total": -3.797,
+          "lig_inter": -4.462,
+          "lig_intra": -0.343,
+          "torsions": 0.666
+        }
+      ],
+      "vinardo_scores": [
+        {
+          "total": -2.466,
+          "lig_inter": -2.898,
+          "lig_intra": -0.38,
+          "torsions": 0.432
+        }
+      ],
+      "vinardo_top": -2.466,
+      "vina_score_top": -3.797,
+      "seconds": 0.0,
+      "done": true
+    }
+  }
+}

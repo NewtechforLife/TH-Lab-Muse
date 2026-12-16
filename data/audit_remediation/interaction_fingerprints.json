@@ -1,0 +1,2965 @@
+{
+ "method": "heavy-atom contacts <=4.5 A from saved top poses; H-bond-like = ligand N/O to receptor N/O <=3.5 A (proximity only)",
+ "ampk": {
+  "fingerprints": {
+   "compound_991": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.63,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.46,
+      "closest_receptor_atom": "O"
+     },
+     "A24VAL": {
+      "chain": "A",
+      "resnum": 24,
+      "resname": "VAL",
+      "min_dist": 4.08,
+      "closest_receptor_atom": "CG2"
+     },
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 3.57,
+      "closest_receptor_atom": "C"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 2.87,
+      "closest_receptor_atom": "NZ"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.6,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.49,
+      "closest_receptor_atom": "O"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.82,
+      "closest_receptor_atom": "OD1"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 2.99,
+      "closest_receptor_atom": "OD2"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.94,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 4.04,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.32,
+      "closest_receptor_atom": "CZ"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.8,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.7,
+      "closest_receptor_atom": "C"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 4.04,
+      "closest_receptor_atom": "O"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.43,
+      "closest_receptor_atom": "CG1"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 3.63,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A29LYS": {
+      "min_dist": 2.87,
+      "receptor_atom": "NZ",
+      "ligand_element": "O"
+     },
+     "A88ASP": {
+      "min_dist": 2.99,
+      "receptor_atom": "OD2",
+      "ligand_element": "N"
+     },
+     "B83ARG": {
+      "min_dist": 3.4,
+      "receptor_atom": "NH2",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     476.79,
+     42.18,
+     987.46
+    ],
+    "n_ligand_heavy_atoms": 31,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B113VAL",
+     "B115ILE",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/compound_991/poses.pdbqt"
+   },
+   "a-769662": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.72,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.25,
+      "closest_receptor_atom": "O"
+     },
+     "A19GLY": {
+      "chain": "A",
+      "resnum": 19,
+      "resname": "GLY",
+      "min_dist": 3.99,
+      "closest_receptor_atom": "O"
+     },
+     "A20ASP": {
+      "chain": "A",
+      "resnum": 20,
+      "resname": "ASP",
+      "min_dist": 3.61,
+      "closest_receptor_atom": "OD1"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 4.4,
+      "closest_receptor_atom": "CE"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.16,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.56,
+      "closest_receptor_atom": "CD1"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 4.47,
+      "closest_receptor_atom": "OD1"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.48,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.66,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 4.27,
+      "closest_receptor_atom": "CD"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.64,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.58,
+      "closest_receptor_atom": "O"
+     },
+     "B109HIS": {
+      "chain": "B",
+      "resnum": 109,
+      "resname": "HIS",
+      "min_dist": 3.08,
+      "closest_receptor_atom": "ND1"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.1,
+      "closest_receptor_atom": "CG1"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 4.17,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A31LYS": {
+      "min_dist": 3.16,
+      "receptor_atom": "NZ",
+      "ligand_element": "O"
+     },
+     "B109HIS": {
+      "min_dist": 3.08,
+      "receptor_atom": "ND1",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     474.3,
+     41.43,
+     982.19
+    ],
+    "n_ligand_heavy_atoms": 26,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A20ASP",
+     "A31LYS",
+     "A46ILE",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B109HIS",
+     "B113VAL",
+     "B81VAL"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/a-769662/poses.pdbqt"
+   },
+   "mk-8722": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.44,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.25,
+      "closest_receptor_atom": "O"
+     },
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 3.35,
+      "closest_receptor_atom": "CA"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.82,
+      "closest_receptor_atom": "CE"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.52,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.24,
+      "closest_receptor_atom": "O"
+     },
+     "A47LEU": {
+      "chain": "A",
+      "resnum": 47,
+      "resname": "LEU",
+      "min_dist": 3.9,
+      "closest_receptor_atom": "C"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.09,
+      "closest_receptor_atom": "N"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 2.93,
+      "closest_receptor_atom": "OD2"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 4.1,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.83,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.44,
+      "closest_receptor_atom": "NH2"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.53,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.39,
+      "closest_receptor_atom": "O"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 4.26,
+      "closest_receptor_atom": "CB"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.4,
+      "closest_receptor_atom": "CG2"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 3.6,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A46ILE": {
+      "min_dist": 3.24,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     },
+     "A48ASN": {
+      "min_dist": 3.09,
+      "receptor_atom": "N",
+      "ligand_element": "O"
+     },
+     "A88ASP": {
+      "min_dist": 2.93,
+      "receptor_atom": "OD2",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     477.04,
+     41.99,
+     986.7
+    ],
+    "n_ligand_heavy_atoms": 32,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A88ASP",
+     "B106THR",
+     "B107ARG",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/mk-8722/poses.pdbqt"
+   },
+   "pf-739": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.63,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.08,
+      "closest_receptor_atom": "O"
+     },
+     "A19GLY": {
+      "chain": "A",
+      "resnum": 19,
+      "resname": "GLY",
+      "min_dist": 2.9,
+      "closest_receptor_atom": "O"
+     },
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 4.06,
+      "closest_receptor_atom": "C"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.23,
+      "closest_receptor_atom": "CB"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.56,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.21,
+      "closest_receptor_atom": "O"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.42,
+      "closest_receptor_atom": "CB"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 2.81,
+      "closest_receptor_atom": "OD2"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.79,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.64,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.33,
+      "closest_receptor_atom": "NH2"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.24,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.74,
+      "closest_receptor_atom": "O"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 3.86,
+      "closest_receptor_atom": "CB"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.57,
+      "closest_receptor_atom": "CG2"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 4.24,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A18LEU": {
+      "min_dist": 3.08,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     },
+     "A19GLY": {
+      "min_dist": 2.9,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     },
+     "A29LYS": {
+      "min_dist": 3.24,
+      "receptor_atom": "NZ",
+      "ligand_element": "O"
+     },
+     "A88ASP": {
+      "min_dist": 2.81,
+      "receptor_atom": "OD2",
+      "ligand_element": "N"
+     },
+     "B83ARG": {
+      "min_dist": 3.33,
+      "receptor_atom": "NH2",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     477.09,
+     42.33,
+     987.49
+    ],
+    "n_ligand_heavy_atoms": 31,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/pf-739/poses.pdbqt"
+   },
+   "ozanimod": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.76,
+      "closest_receptor_atom": "CG1"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.78,
+      "closest_receptor_atom": "CD1"
+     },
+     "A19GLY": {
+      "chain": "A",
+      "resnum": 19,
+      "resname": "GLY",
+      "min_dist": 3.27,
+      "closest_receptor_atom": "O"
+     },
+     "A27PHE": {
+      "chain": "A",
+      "resnum": 27,
+      "resname": "PHE",
+      "min_dist": 3.42,
+      "closest_receptor_atom": "CE1"
+     },
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 3.1,
+      "closest_receptor_atom": "N"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.14,
+      "closest_receptor_atom": "NZ"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.03,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.47,
+      "closest_receptor_atom": "CG2"
+     },
+     "A47LEU": {
+      "chain": "A",
+      "resnum": 47,
+      "resname": "LEU",
+      "min_dist": 3.52,
+      "closest_receptor_atom": "CA"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.1,
+      "closest_receptor_atom": "N"
+     },
+     "A51LYS": {
+      "chain": "A",
+      "resnum": 51,
+      "resname": "LYS",
+      "min_dist": 3.72,
+      "closest_receptor_atom": "CG"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 3.68,
+      "closest_receptor_atom": "OD2"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.88,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.82,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 2.93,
+      "closest_receptor_atom": "NE"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 3.7,
+      "closest_receptor_atom": "OD1"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.54,
+      "closest_receptor_atom": "CG1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A19GLY": {
+      "min_dist": 3.27,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     },
+     "A28GLY": {
+      "min_dist": 3.1,
+      "receptor_atom": "N",
+      "ligand_element": "O"
+     },
+     "A29LYS": {
+      "min_dist": 3.14,
+      "receptor_atom": "NZ",
+      "ligand_element": "O"
+     },
+     "A31LYS": {
+      "min_dist": 3.03,
+      "receptor_atom": "NZ",
+      "ligand_element": "N"
+     },
+     "A48ASN": {
+      "min_dist": 3.1,
+      "receptor_atom": "N",
+      "ligand_element": "N"
+     },
+     "B83ARG": {
+      "min_dist": 2.93,
+      "receptor_atom": "NE",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     477.72,
+     41.45,
+     989.74
+    ],
+    "n_ligand_heavy_atoms": 30,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A27PHE",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A51LYS",
+     "A88ASP",
+     "A90PHE",
+     "B111ASN",
+     "B113VAL",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/expansion/results/screen/chembl3707246/poses.pdbqt"
+   },
+   "srt1720": {
+    "contacts_4p5A": {
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 3.58,
+      "closest_receptor_atom": "CA"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.31,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.15,
+      "closest_receptor_atom": "CG2"
+     },
+     "A47LEU": {
+      "chain": "A",
+      "resnum": 47,
+      "resname": "LEU",
+      "min_dist": 3.78,
+      "closest_receptor_atom": "C"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.11,
+      "closest_receptor_atom": "N"
+     },
+     "A50GLN": {
+      "chain": "A",
+      "resnum": 50,
+      "resname": "GLN",
+      "min_dist": 4.27,
+      "closest_receptor_atom": "CB"
+     },
+     "A51LYS": {
+      "chain": "A",
+      "resnum": 51,
+      "resname": "LYS",
+      "min_dist": 3.25,
+      "closest_receptor_atom": "CG"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 3.4,
+      "closest_receptor_atom": "OD2"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 4.25,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.0,
+      "closest_receptor_atom": "NH1"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 3.52,
+      "closest_receptor_atom": "OD1"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.44,
+      "closest_receptor_atom": "CG2"
+     },
+     "B139GLU": {
+      "chain": "B",
+      "resnum": 139,
+      "resname": "GLU",
+      "min_dist": 4.04,
+      "closest_receptor_atom": "OE2"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A29LYS": {
+      "min_dist": 3.31,
+      "receptor_atom": "NZ",
+      "ligand_element": "N"
+     },
+     "A46ILE": {
+      "min_dist": 3.48,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     },
+     "A48ASN": {
+      "min_dist": 3.11,
+      "receptor_atom": "N",
+      "ligand_element": "O"
+     },
+     "A88ASP": {
+      "min_dist": 3.4,
+      "receptor_atom": "OD2",
+      "ligand_element": "N"
+     },
+     "B83ARG": {
+      "min_dist": 3.0,
+      "receptor_atom": "NH1",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     478.27,
+     44.58,
+     992.12
+    ],
+    "n_ligand_heavy_atoms": 34,
+    "contacts_4p0A": [
+     "A28GLY",
+     "A29LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A51LYS",
+     "A88ASP",
+     "B111ASN",
+     "B113VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/srt1720/poses.pdbqt"
+   },
+   "apigenin": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.78,
+      "closest_receptor_atom": "CG1"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.4,
+      "closest_receptor_atom": "O"
+     },
+     "A19GLY": {
+      "chain": "A",
+      "resnum": 19,
+      "resname": "GLY",
+      "min_dist": 4.15,
+      "closest_receptor_atom": "O"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.85,
+      "closest_receptor_atom": "CE"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.28,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.66,
+      "closest_receptor_atom": "CG2"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 3.2,
+      "closest_receptor_atom": "OD1"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.22,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.48,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.33,
+      "closest_receptor_atom": "NE"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.98,
+      "closest_receptor_atom": "CG2"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 4.4,
+      "closest_receptor_atom": "OD1"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.41,
+      "closest_receptor_atom": "CG1"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 3.51,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A31LYS": {
+      "min_dist": 3.28,
+      "receptor_atom": "NZ",
+      "ligand_element": "O"
+     },
+     "A88ASP": {
+      "min_dist": 3.2,
+      "receptor_atom": "OD1",
+      "ligand_element": "O"
+     },
+     "B83ARG": {
+      "min_dist": 3.33,
+      "receptor_atom": "NE",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     477.23,
+     42.5,
+     984.31
+    ],
+    "n_ligand_heavy_atoms": 20,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/apigenin/poses.pdbqt"
+   },
+   "genistein": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.59,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.4,
+      "closest_receptor_atom": "CD1"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 4.11,
+      "closest_receptor_atom": "CE"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.52,
+      "closest_receptor_atom": "CD"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.74,
+      "closest_receptor_atom": "CG2"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.84,
+      "closest_receptor_atom": "OD1"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 2.74,
+      "closest_receptor_atom": "OD2"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 4.21,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.43,
+      "closest_receptor_atom": "NH1"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.55,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.73,
+      "closest_receptor_atom": "C"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 3.16,
+      "closest_receptor_atom": "O"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.46,
+      "closest_receptor_atom": "CG1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A88ASP": {
+      "min_dist": 2.74,
+      "receptor_atom": "OD2",
+      "ligand_element": "O"
+     },
+     "B83ARG": {
+      "min_dist": 3.43,
+      "receptor_atom": "NH1",
+      "ligand_element": "O"
+     },
+     "B111ASN": {
+      "min_dist": 3.16,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     476.41,
+     42.61,
+     984.09
+    ],
+    "n_ligand_heavy_atoms": 20,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/results/screen_4CFE/genistein/poses.pdbqt"
+   },
+   "netarsudil_ampk_pose": {
+    "contacts_4p5A": {
+     "A11VAL": {
+      "chain": "A",
+      "resnum": 11,
+      "resname": "VAL",
+      "min_dist": 3.62,
+      "closest_receptor_atom": "CG2"
+     },
+     "A18LEU": {
+      "chain": "A",
+      "resnum": 18,
+      "resname": "LEU",
+      "min_dist": 3.38,
+      "closest_receptor_atom": "O"
+     },
+     "A19GLY": {
+      "chain": "A",
+      "resnum": 19,
+      "resname": "GLY",
+      "min_dist": 4.25,
+      "closest_receptor_atom": "O"
+     },
+     "A26THR": {
+      "chain": "A",
+      "resnum": 26,
+      "resname": "THR",
+      "min_dist": 4.43,
+      "closest_receptor_atom": "O"
+     },
+     "A27PHE": {
+      "chain": "A",
+      "resnum": 27,
+      "resname": "PHE",
+      "min_dist": 3.59,
+      "closest_receptor_atom": "CE1"
+     },
+     "A28GLY": {
+      "chain": "A",
+      "resnum": 28,
+      "resname": "GLY",
+      "min_dist": 3.82,
+      "closest_receptor_atom": "N"
+     },
+     "A29LYS": {
+      "chain": "A",
+      "resnum": 29,
+      "resname": "LYS",
+      "min_dist": 3.17,
+      "closest_receptor_atom": "CE"
+     },
+     "A31LYS": {
+      "chain": "A",
+      "resnum": 31,
+      "resname": "LYS",
+      "min_dist": 3.47,
+      "closest_receptor_atom": "NZ"
+     },
+     "A46ILE": {
+      "chain": "A",
+      "resnum": 46,
+      "resname": "ILE",
+      "min_dist": 3.21,
+      "closest_receptor_atom": "CD1"
+     },
+     "A48ASN": {
+      "chain": "A",
+      "resnum": 48,
+      "resname": "ASN",
+      "min_dist": 3.48,
+      "closest_receptor_atom": "CB"
+     },
+     "A51LYS": {
+      "chain": "A",
+      "resnum": 51,
+      "resname": "LYS",
+      "min_dist": 3.71,
+      "closest_receptor_atom": "CG"
+     },
+     "A88ASP": {
+      "chain": "A",
+      "resnum": 88,
+      "resname": "ASP",
+      "min_dist": 3.33,
+      "closest_receptor_atom": "OD2"
+     },
+     "A90PHE": {
+      "chain": "A",
+      "resnum": 90,
+      "resname": "PHE",
+      "min_dist": 3.61,
+      "closest_receptor_atom": "CZ"
+     },
+     "B81VAL": {
+      "chain": "B",
+      "resnum": 81,
+      "resname": "VAL",
+      "min_dist": 3.65,
+      "closest_receptor_atom": "CG1"
+     },
+     "B83ARG": {
+      "chain": "B",
+      "resnum": 83,
+      "resname": "ARG",
+      "min_dist": 3.26,
+      "closest_receptor_atom": "NH2"
+     },
+     "B106THR": {
+      "chain": "B",
+      "resnum": 106,
+      "resname": "THR",
+      "min_dist": 3.62,
+      "closest_receptor_atom": "CG2"
+     },
+     "B107ARG": {
+      "chain": "B",
+      "resnum": 107,
+      "resname": "ARG",
+      "min_dist": 3.58,
+      "closest_receptor_atom": "O"
+     },
+     "B111ASN": {
+      "chain": "B",
+      "resnum": 111,
+      "resname": "ASN",
+      "min_dist": 3.66,
+      "closest_receptor_atom": "OD1"
+     },
+     "B113VAL": {
+      "chain": "B",
+      "resnum": 113,
+      "resname": "VAL",
+      "min_dist": 3.43,
+      "closest_receptor_atom": "CG1"
+     },
+     "B115ILE": {
+      "chain": "B",
+      "resnum": 115,
+      "resname": "ILE",
+      "min_dist": 3.81,
+      "closest_receptor_atom": "CD1"
+     }
+    },
+    "hbond_like_3p5A": {
+     "B83ARG": {
+      "min_dist": 3.26,
+      "receptor_atom": "NH2",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     477.26,
+     41.95,
+     988.23
+    ],
+    "n_ligand_heavy_atoms": 34,
+    "contacts_4p0A": [
+     "A11VAL",
+     "A18LEU",
+     "A27PHE",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A51LYS",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "pose_path": "ampk/expansion/results/screen/chembl4594250/poses.pdbqt"
+   }
+  },
+  "summary": {
+   "core_pair": [
+    "compound_991",
+    "a-769662"
+   ],
+   "core_contacts": [
+    "A11VAL",
+    "A18LEU",
+    "A29LYS",
+    "A31LYS",
+    "A46ILE",
+    "A88ASP",
+    "A90PHE",
+    "B106THR",
+    "B107ARG",
+    "B113VAL",
+    "B115ILE",
+    "B81VAL",
+    "B83ARG"
+   ],
+   "activator_consensus_ge3of4": [
+    "A11VAL",
+    "A18LEU",
+    "A28GLY",
+    "A29LYS",
+    "A31LYS",
+    "A46ILE",
+    "A48ASN",
+    "A88ASP",
+    "A90PHE",
+    "B106THR",
+    "B107ARG",
+    "B111ASN",
+    "B113VAL",
+    "B115ILE",
+    "B81VAL",
+    "B83ARG"
+   ],
+   "activator_contact_counts": {
+    "A11VAL": 4,
+    "A18LEU": 4,
+    "A19GLY": 2,
+    "A20ASP": 1,
+    "A24VAL": 1,
+    "A28GLY": 3,
+    "A29LYS": 4,
+    "A31LYS": 4,
+    "A46ILE": 4,
+    "A47LEU": 1,
+    "A48ASN": 3,
+    "A88ASP": 4,
+    "A90PHE": 4,
+    "B106THR": 4,
+    "B107ARG": 4,
+    "B109HIS": 1,
+    "B111ASN": 3,
+    "B113VAL": 4,
+    "B115ILE": 4,
+    "B81VAL": 4,
+    "B83ARG": 4
+   },
+   "compound_991": {
+    "n_contacts_4p5A": 17,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A24VAL",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A29LYS",
+     "A88ASP",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 1.0,
+    "jaccard_vs_a-769662": 0.65,
+    "core_recall": "13/13",
+    "core_missing": [],
+    "consensus_recall": "16/16",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     476.79,
+     42.18,
+     987.46
+    ]
+   },
+   "a-769662": {
+    "n_contacts_4p5A": 16,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A20ASP",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B109HIS",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A31LYS",
+     "B109HIS"
+    ],
+    "jaccard_vs_compound_991": 0.65,
+    "jaccard_vs_a-769662": 1.0,
+    "core_recall": "13/13",
+    "core_missing": [],
+    "consensus_recall": "13/16",
+    "consensus_missing": [
+     "A28GLY",
+     "A48ASN",
+     "B111ASN"
+    ],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     474.3,
+     41.43,
+     982.19
+    ]
+   },
+   "mk-8722": {
+    "n_contacts_4p5A": 17,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A46ILE",
+     "A48ASN",
+     "A88ASP"
+    ],
+    "jaccard_vs_compound_991": 0.889,
+    "jaccard_vs_a-769662": 0.65,
+    "core_recall": "13/13",
+    "core_missing": [],
+    "consensus_recall": "16/16",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [
+     "A47LEU"
+    ],
+    "centroid": [
+     477.04,
+     41.99,
+     986.7
+    ]
+   },
+   "pf-739": {
+    "n_contacts_4p5A": 17,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A18LEU",
+     "A19GLY",
+     "A29LYS",
+     "A88ASP",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.889,
+    "jaccard_vs_a-769662": 0.737,
+    "core_recall": "13/13",
+    "core_missing": [],
+    "consensus_recall": "16/16",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     477.09,
+     42.33,
+     987.49
+    ]
+   },
+   "ozanimod": {
+    "n_contacts_4p5A": 17,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A27PHE",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A51LYS",
+     "A88ASP",
+     "A90PHE",
+     "B111ASN",
+     "B113VAL",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A19GLY",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A48ASN",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.619,
+    "jaccard_vs_a-769662": 0.5,
+    "core_recall": "10/13",
+    "core_missing": [
+     "B106THR",
+     "B107ARG",
+     "B115ILE"
+    ],
+    "consensus_recall": "13/16",
+    "consensus_missing": [
+     "B106THR",
+     "B107ARG",
+     "B115ILE"
+    ],
+    "candidate_only_vs_core_pair_union": [
+     "A27PHE",
+     "A47LEU",
+     "A51LYS"
+    ],
+    "centroid": [
+     477.72,
+     41.45,
+     989.74
+    ]
+   },
+   "srt1720": {
+    "n_contacts_4p5A": 13,
+    "contacts": [
+     "A28GLY",
+     "A29LYS",
+     "A46ILE",
+     "A47LEU",
+     "A48ASN",
+     "A50GLN",
+     "A51LYS",
+     "A88ASP",
+     "B111ASN",
+     "B113VAL",
+     "B139GLU",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A29LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.429,
+    "jaccard_vs_a-769662": 0.261,
+    "core_recall": "6/13",
+    "core_missing": [
+     "A11VAL",
+     "A18LEU",
+     "A31LYS",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B115ILE"
+    ],
+    "consensus_recall": "9/16",
+    "consensus_missing": [
+     "A11VAL",
+     "A18LEU",
+     "A31LYS",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B115ILE"
+    ],
+    "candidate_only_vs_core_pair_union": [
+     "A47LEU",
+     "A50GLN",
+     "A51LYS",
+     "B139GLU"
+    ],
+    "centroid": [
+     478.27,
+     44.58,
+     992.12
+    ]
+   },
+   "apigenin": {
+    "n_contacts_4p5A": 14,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A31LYS",
+     "A88ASP",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.722,
+    "jaccard_vs_a-769662": 0.765,
+    "core_recall": "12/13",
+    "core_missing": [
+     "B107ARG"
+    ],
+    "consensus_recall": "13/16",
+    "consensus_missing": [
+     "A28GLY",
+     "A48ASN",
+     "B107ARG"
+    ],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     477.23,
+     42.5,
+     984.31
+    ]
+   },
+   "genistein": {
+    "n_contacts_4p5A": 13,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A88ASP",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "A88ASP",
+     "B111ASN",
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.765,
+    "jaccard_vs_a-769662": 0.611,
+    "core_recall": "11/13",
+    "core_missing": [
+     "A90PHE",
+     "B115ILE"
+    ],
+    "consensus_recall": "13/16",
+    "consensus_missing": [
+     "A28GLY",
+     "A90PHE",
+     "B115ILE"
+    ],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     476.41,
+     42.61,
+     984.09
+    ]
+   },
+   "netarsudil_ampk_pose": {
+    "n_contacts_4p5A": 20,
+    "contacts": [
+     "A11VAL",
+     "A18LEU",
+     "A19GLY",
+     "A26THR",
+     "A27PHE",
+     "A28GLY",
+     "A29LYS",
+     "A31LYS",
+     "A46ILE",
+     "A48ASN",
+     "A51LYS",
+     "A88ASP",
+     "A90PHE",
+     "B106THR",
+     "B107ARG",
+     "B111ASN",
+     "B113VAL",
+     "B115ILE",
+     "B81VAL",
+     "B83ARG"
+    ],
+    "hbond_like": [
+     "B83ARG"
+    ],
+    "jaccard_vs_compound_991": 0.762,
+    "jaccard_vs_a-769662": 0.636,
+    "core_recall": "13/13",
+    "core_missing": [],
+    "consensus_recall": "16/16",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [
+     "A26THR",
+     "A27PHE",
+     "A51LYS"
+    ],
+    "centroid": [
+     477.26,
+     41.95,
+     988.23
+    ]
+   }
+  }
+ },
+ "bclxl": {
+  "fingerprints": {
+   "a-1155463": {
+    "contacts_4p5A": {
+     "A92GLU": {
+      "chain": "A",
+      "resnum": 92,
+      "resname": "GLU",
+      "min_dist": 3.94,
+      "closest_receptor_atom": "O"
+     },
+     "A93ALA": {
+      "chain": "A",
+      "resnum": 93,
+      "resname": "ALA",
+      "min_dist": 3.49,
+      "closest_receptor_atom": "O"
+     },
+     "A96GLU": {
+      "chain": "A",
+      "resnum": 96,
+      "resname": "GLU",
+      "min_dist": 3.43,
+      "closest_receptor_atom": "CG"
+     },
+     "A97PHE": {
+      "chain": "A",
+      "resnum": 97,
+      "resname": "PHE",
+      "min_dist": 3.56,
+      "closest_receptor_atom": "CD1"
+     },
+     "A101TYR": {
+      "chain": "A",
+      "resnum": 101,
+      "resname": "TYR",
+      "min_dist": 3.32,
+      "closest_receptor_atom": "CZ"
+     },
+     "A102ARG": {
+      "chain": "A",
+      "resnum": 102,
+      "resname": "ARG",
+      "min_dist": 3.65,
+      "closest_receptor_atom": "CD"
+     },
+     "A105PHE": {
+      "chain": "A",
+      "resnum": 105,
+      "resname": "PHE",
+      "min_dist": 3.53,
+      "closest_receptor_atom": "CE2"
+     },
+     "A106SER": {
+      "chain": "A",
+      "resnum": 106,
+      "resname": "SER",
+      "min_dist": 3.04,
+      "closest_receptor_atom": "O"
+     },
+     "A107ASP": {
+      "chain": "A",
+      "resnum": 107,
+      "resname": "ASP",
+      "min_dist": 3.26,
+      "closest_receptor_atom": "OD1"
+     },
+     "A108LEU": {
+      "chain": "A",
+      "resnum": 108,
+      "resname": "LEU",
+      "min_dist": 3.16,
+      "closest_receptor_atom": "N"
+     },
+     "A109THR": {
+      "chain": "A",
+      "resnum": 109,
+      "resname": "THR",
+      "min_dist": 3.57,
+      "closest_receptor_atom": "CG2"
+     },
+     "A129GLU": {
+      "chain": "A",
+      "resnum": 129,
+      "resname": "GLU",
+      "min_dist": 3.49,
+      "closest_receptor_atom": "O"
+     },
+     "A130LEU": {
+      "chain": "A",
+      "resnum": 130,
+      "resname": "LEU",
+      "min_dist": 3.31,
+      "closest_receptor_atom": "O"
+     },
+     "A132ARG": {
+      "chain": "A",
+      "resnum": 132,
+      "resname": "ARG",
+      "min_dist": 3.54,
+      "closest_receptor_atom": "NH1"
+     },
+     "A136ASN": {
+      "chain": "A",
+      "resnum": 136,
+      "resname": "ASN",
+      "min_dist": 3.06,
+      "closest_receptor_atom": "ND2"
+     },
+     "A138GLY": {
+      "chain": "A",
+      "resnum": 138,
+      "resname": "GLY",
+      "min_dist": 3.45,
+      "closest_receptor_atom": "CA"
+     },
+     "A139ARG": {
+      "chain": "A",
+      "resnum": 139,
+      "resname": "ARG",
+      "min_dist": 3.12,
+      "closest_receptor_atom": "NE"
+     },
+     "A141VAL": {
+      "chain": "A",
+      "resnum": 141,
+      "resname": "VAL",
+      "min_dist": 3.65,
+      "closest_receptor_atom": "CG1"
+     },
+     "A142ALA": {
+      "chain": "A",
+      "resnum": 142,
+      "resname": "ALA",
+      "min_dist": 3.28,
+      "closest_receptor_atom": "CB"
+     },
+     "A145SER": {
+      "chain": "A",
+      "resnum": 145,
+      "resname": "SER",
+      "min_dist": 3.36,
+      "closest_receptor_atom": "OG"
+     },
+     "A146PHE": {
+      "chain": "A",
+      "resnum": 146,
+      "resname": "PHE",
+      "min_dist": 3.38,
+      "closest_receptor_atom": "CA"
+     },
+     "A149ALA": {
+      "chain": "A",
+      "resnum": 149,
+      "resname": "ALA",
+      "min_dist": 3.67,
+      "closest_receptor_atom": "CB"
+     },
+     "A195TYR": {
+      "chain": "A",
+      "resnum": 195,
+      "resname": "TYR",
+      "min_dist": 3.31,
+      "closest_receptor_atom": "CE2"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A106SER": {
+      "min_dist": 3.04,
+      "receptor_atom": "O",
+      "ligand_element": "N"
+     },
+     "A108LEU": {
+      "min_dist": 3.16,
+      "receptor_atom": "N",
+      "ligand_element": "N"
+     },
+     "A136ASN": {
+      "min_dist": 3.06,
+      "receptor_atom": "ND2",
+      "ligand_element": "O"
+     },
+     "A139ARG": {
+      "min_dist": 3.12,
+      "receptor_atom": "NE",
+      "ligand_element": "N"
+     },
+     "A195TYR": {
+      "min_dist": 3.48,
+      "receptor_atom": "O",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     -19.03,
+     3.66,
+     5.82
+    ],
+    "n_ligand_heavy_atoms": 47,
+    "contacts_4p0A": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A109THR",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A149ALA",
+     "A195TYR",
+     "A92GLU",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "pose_path": "bcl2/results/screen_4QVX/a-1155463/poses.pdbqt"
+   },
+   "wehi-539": {
+    "contacts_4p5A": {
+     "A93ALA": {
+      "chain": "A",
+      "resnum": 93,
+      "resname": "ALA",
+      "min_dist": 3.49,
+      "closest_receptor_atom": "O"
+     },
+     "A96GLU": {
+      "chain": "A",
+      "resnum": 96,
+      "resname": "GLU",
+      "min_dist": 3.04,
+      "closest_receptor_atom": "OE2"
+     },
+     "A97PHE": {
+      "chain": "A",
+      "resnum": 97,
+      "resname": "PHE",
+      "min_dist": 3.34,
+      "closest_receptor_atom": "CE1"
+     },
+     "A101TYR": {
+      "chain": "A",
+      "resnum": 101,
+      "resname": "TYR",
+      "min_dist": 3.32,
+      "closest_receptor_atom": "CE1"
+     },
+     "A102ARG": {
+      "chain": "A",
+      "resnum": 102,
+      "resname": "ARG",
+      "min_dist": 3.65,
+      "closest_receptor_atom": "NH1"
+     },
+     "A105PHE": {
+      "chain": "A",
+      "resnum": 105,
+      "resname": "PHE",
+      "min_dist": 3.51,
+      "closest_receptor_atom": "CE2"
+     },
+     "A106SER": {
+      "chain": "A",
+      "resnum": 106,
+      "resname": "SER",
+      "min_dist": 2.74,
+      "closest_receptor_atom": "O"
+     },
+     "A107ASP": {
+      "chain": "A",
+      "resnum": 107,
+      "resname": "ASP",
+      "min_dist": 3.59,
+      "closest_receptor_atom": "OD1"
+     },
+     "A108LEU": {
+      "chain": "A",
+      "resnum": 108,
+      "resname": "LEU",
+      "min_dist": 3.09,
+      "closest_receptor_atom": "N"
+     },
+     "A109THR": {
+      "chain": "A",
+      "resnum": 109,
+      "resname": "THR",
+      "min_dist": 3.81,
+      "closest_receptor_atom": "CG2"
+     },
+     "A129GLU": {
+      "chain": "A",
+      "resnum": 129,
+      "resname": "GLU",
+      "min_dist": 3.4,
+      "closest_receptor_atom": "O"
+     },
+     "A130LEU": {
+      "chain": "A",
+      "resnum": 130,
+      "resname": "LEU",
+      "min_dist": 3.29,
+      "closest_receptor_atom": "CA"
+     },
+     "A132ARG": {
+      "chain": "A",
+      "resnum": 132,
+      "resname": "ARG",
+      "min_dist": 3.6,
+      "closest_receptor_atom": "NH1"
+     },
+     "A136ASN": {
+      "chain": "A",
+      "resnum": 136,
+      "resname": "ASN",
+      "min_dist": 2.69,
+      "closest_receptor_atom": "OD1"
+     },
+     "A138GLY": {
+      "chain": "A",
+      "resnum": 138,
+      "resname": "GLY",
+      "min_dist": 3.17,
+      "closest_receptor_atom": "O"
+     },
+     "A139ARG": {
+      "chain": "A",
+      "resnum": 139,
+      "resname": "ARG",
+      "min_dist": 3.36,
+      "closest_receptor_atom": "N"
+     },
+     "A141VAL": {
+      "chain": "A",
+      "resnum": 141,
+      "resname": "VAL",
+      "min_dist": 3.99,
+      "closest_receptor_atom": "CG1"
+     },
+     "A142ALA": {
+      "chain": "A",
+      "resnum": 142,
+      "resname": "ALA",
+      "min_dist": 3.58,
+      "closest_receptor_atom": "CB"
+     },
+     "A145SER": {
+      "chain": "A",
+      "resnum": 145,
+      "resname": "SER",
+      "min_dist": 3.16,
+      "closest_receptor_atom": "OG"
+     },
+     "A146PHE": {
+      "chain": "A",
+      "resnum": 146,
+      "resname": "PHE",
+      "min_dist": 3.45,
+      "closest_receptor_atom": "CA"
+     },
+     "A149ALA": {
+      "chain": "A",
+      "resnum": 149,
+      "resname": "ALA",
+      "min_dist": 3.71,
+      "closest_receptor_atom": "CB"
+     },
+     "A195TYR": {
+      "chain": "A",
+      "resnum": 195,
+      "resname": "TYR",
+      "min_dist": 3.55,
+      "closest_receptor_atom": "CD2"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A96GLU": {
+      "min_dist": 3.04,
+      "receptor_atom": "OE2",
+      "ligand_element": "N"
+     },
+     "A106SER": {
+      "min_dist": 2.74,
+      "receptor_atom": "O",
+      "ligand_element": "N"
+     },
+     "A108LEU": {
+      "min_dist": 3.09,
+      "receptor_atom": "N",
+      "ligand_element": "N"
+     },
+     "A136ASN": {
+      "min_dist": 2.69,
+      "receptor_atom": "OD1",
+      "ligand_element": "O"
+     },
+     "A139ARG": {
+      "min_dist": 3.36,
+      "receptor_atom": "N",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     -19.38,
+     3.08,
+     5.85
+    ],
+    "n_ligand_heavy_atoms": 41,
+    "contacts_4p0A": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A109THR",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A149ALA",
+     "A195TYR",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "pose_path": "bcl2/results/screen_4QVX/wehi-539/poses.pdbqt"
+   },
+   "venetoclax": {
+    "contacts_4p5A": {
+     "A92GLU": {
+      "chain": "A",
+      "resnum": 92,
+      "resname": "GLU",
+      "min_dist": 3.89,
+      "closest_receptor_atom": "O"
+     },
+     "A93ALA": {
+      "chain": "A",
+      "resnum": 93,
+      "resname": "ALA",
+      "min_dist": 2.9,
+      "closest_receptor_atom": "O"
+     },
+     "A96GLU": {
+      "chain": "A",
+      "resnum": 96,
+      "resname": "GLU",
+      "min_dist": 3.26,
+      "closest_receptor_atom": "CG"
+     },
+     "A97PHE": {
+      "chain": "A",
+      "resnum": 97,
+      "resname": "PHE",
+      "min_dist": 3.01,
+      "closest_receptor_atom": "CE1"
+     },
+     "A101TYR": {
+      "chain": "A",
+      "resnum": 101,
+      "resname": "TYR",
+      "min_dist": 3.06,
+      "closest_receptor_atom": "OH"
+     },
+     "A102ARG": {
+      "chain": "A",
+      "resnum": 102,
+      "resname": "ARG",
+      "min_dist": 3.86,
+      "closest_receptor_atom": "CD"
+     },
+     "A105PHE": {
+      "chain": "A",
+      "resnum": 105,
+      "resname": "PHE",
+      "min_dist": 3.23,
+      "closest_receptor_atom": "CB"
+     },
+     "A106SER": {
+      "chain": "A",
+      "resnum": 106,
+      "resname": "SER",
+      "min_dist": 3.46,
+      "closest_receptor_atom": "O"
+     },
+     "A108LEU": {
+      "chain": "A",
+      "resnum": 108,
+      "resname": "LEU",
+      "min_dist": 3.46,
+      "closest_receptor_atom": "CD1"
+     },
+     "A129GLU": {
+      "chain": "A",
+      "resnum": 129,
+      "resname": "GLU",
+      "min_dist": 3.68,
+      "closest_receptor_atom": "CG"
+     },
+     "A130LEU": {
+      "chain": "A",
+      "resnum": 130,
+      "resname": "LEU",
+      "min_dist": 3.21,
+      "closest_receptor_atom": "CD1"
+     },
+     "A132ARG": {
+      "chain": "A",
+      "resnum": 132,
+      "resname": "ARG",
+      "min_dist": 3.64,
+      "closest_receptor_atom": "NH1"
+     },
+     "A136ASN": {
+      "chain": "A",
+      "resnum": 136,
+      "resname": "ASN",
+      "min_dist": 3.35,
+      "closest_receptor_atom": "OD1"
+     },
+     "A138GLY": {
+      "chain": "A",
+      "resnum": 138,
+      "resname": "GLY",
+      "min_dist": 3.85,
+      "closest_receptor_atom": "CA"
+     },
+     "A139ARG": {
+      "chain": "A",
+      "resnum": 139,
+      "resname": "ARG",
+      "min_dist": 3.13,
+      "closest_receptor_atom": "CG"
+     },
+     "A141VAL": {
+      "chain": "A",
+      "resnum": 141,
+      "resname": "VAL",
+      "min_dist": 3.6,
+      "closest_receptor_atom": "CG1"
+     },
+     "A142ALA": {
+      "chain": "A",
+      "resnum": 142,
+      "resname": "ALA",
+      "min_dist": 3.16,
+      "closest_receptor_atom": "CB"
+     },
+     "A145SER": {
+      "chain": "A",
+      "resnum": 145,
+      "resname": "SER",
+      "min_dist": 3.94,
+      "closest_receptor_atom": "OG"
+     },
+     "A146PHE": {
+      "chain": "A",
+      "resnum": 146,
+      "resname": "PHE",
+      "min_dist": 3.9,
+      "closest_receptor_atom": "CB"
+     },
+     "A194LEU": {
+      "chain": "A",
+      "resnum": 194,
+      "resname": "LEU",
+      "min_dist": 3.59,
+      "closest_receptor_atom": "O"
+     },
+     "A195TYR": {
+      "chain": "A",
+      "resnum": 195,
+      "resname": "TYR",
+      "min_dist": 3.07,
+      "closest_receptor_atom": "OH"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A101TYR": {
+      "min_dist": 3.06,
+      "receptor_atom": "OH",
+      "ligand_element": "O"
+     },
+     "A195TYR": {
+      "min_dist": 3.07,
+      "receptor_atom": "OH",
+      "ligand_element": "N"
+     }
+    },
+    "centroid": [
+     -17.08,
+     6.9,
+     4.46
+    ],
+    "n_ligand_heavy_atoms": 61,
+    "contacts_4p0A": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A108LEU",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A194LEU",
+     "A195TYR",
+     "A92GLU",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "pose_path": "bcl2/results/screen_4QVX/venetoclax/poses.pdbqt"
+   },
+   "netarsudil": {
+    "contacts_4p5A": {
+     "A93ALA": {
+      "chain": "A",
+      "resnum": 93,
+      "resname": "ALA",
+      "min_dist": 3.68,
+      "closest_receptor_atom": "O"
+     },
+     "A96GLU": {
+      "chain": "A",
+      "resnum": 96,
+      "resname": "GLU",
+      "min_dist": 3.67,
+      "closest_receptor_atom": "CG"
+     },
+     "A97PHE": {
+      "chain": "A",
+      "resnum": 97,
+      "resname": "PHE",
+      "min_dist": 2.92,
+      "closest_receptor_atom": "CD1"
+     },
+     "A101TYR": {
+      "chain": "A",
+      "resnum": 101,
+      "resname": "TYR",
+      "min_dist": 3.55,
+      "closest_receptor_atom": "CE1"
+     },
+     "A102ARG": {
+      "chain": "A",
+      "resnum": 102,
+      "resname": "ARG",
+      "min_dist": 3.56,
+      "closest_receptor_atom": "CD"
+     },
+     "A105PHE": {
+      "chain": "A",
+      "resnum": 105,
+      "resname": "PHE",
+      "min_dist": 3.42,
+      "closest_receptor_atom": "CD2"
+     },
+     "A106SER": {
+      "chain": "A",
+      "resnum": 106,
+      "resname": "SER",
+      "min_dist": 3.12,
+      "closest_receptor_atom": "O"
+     },
+     "A107ASP": {
+      "chain": "A",
+      "resnum": 107,
+      "resname": "ASP",
+      "min_dist": 3.46,
+      "closest_receptor_atom": "OD1"
+     },
+     "A108LEU": {
+      "chain": "A",
+      "resnum": 108,
+      "resname": "LEU",
+      "min_dist": 3.77,
+      "closest_receptor_atom": "CD1"
+     },
+     "A109THR": {
+      "chain": "A",
+      "resnum": 109,
+      "resname": "THR",
+      "min_dist": 4.21,
+      "closest_receptor_atom": "CG2"
+     },
+     "A129GLU": {
+      "chain": "A",
+      "resnum": 129,
+      "resname": "GLU",
+      "min_dist": 3.61,
+      "closest_receptor_atom": "O"
+     },
+     "A130LEU": {
+      "chain": "A",
+      "resnum": 130,
+      "resname": "LEU",
+      "min_dist": 3.29,
+      "closest_receptor_atom": "CG"
+     },
+     "A132ARG": {
+      "chain": "A",
+      "resnum": 132,
+      "resname": "ARG",
+      "min_dist": 3.54,
+      "closest_receptor_atom": "NH2"
+     },
+     "A138GLY": {
+      "chain": "A",
+      "resnum": 138,
+      "resname": "GLY",
+      "min_dist": 3.19,
+      "closest_receptor_atom": "O"
+     },
+     "A139ARG": {
+      "chain": "A",
+      "resnum": 139,
+      "resname": "ARG",
+      "min_dist": 3.43,
+      "closest_receptor_atom": "CG"
+     },
+     "A141VAL": {
+      "chain": "A",
+      "resnum": 141,
+      "resname": "VAL",
+      "min_dist": 3.74,
+      "closest_receptor_atom": "CG1"
+     },
+     "A142ALA": {
+      "chain": "A",
+      "resnum": 142,
+      "resname": "ALA",
+      "min_dist": 3.37,
+      "closest_receptor_atom": "O"
+     },
+     "A146PHE": {
+      "chain": "A",
+      "resnum": 146,
+      "resname": "PHE",
+      "min_dist": 3.62,
+      "closest_receptor_atom": "CB"
+     },
+     "A195TYR": {
+      "chain": "A",
+      "resnum": 195,
+      "resname": "TYR",
+      "min_dist": 3.55,
+      "closest_receptor_atom": "CE2"
+     }
+    },
+    "hbond_like_3p5A": {
+     "A138GLY": {
+      "min_dist": 3.19,
+      "receptor_atom": "O",
+      "ligand_element": "O"
+     }
+    },
+    "centroid": [
+     -19.76,
+     2.47,
+     5.82
+    ],
+    "n_ligand_heavy_atoms": 34,
+    "contacts_4p0A": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A146PHE",
+     "A195TYR",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "pose_path": "bcl2/expansion/results/screen/chembl4594250/poses.pdbqt"
+   }
+  },
+  "summary": {
+   "core_pair": [
+    "a-1155463",
+    "wehi-539"
+   ],
+   "core_contacts": [
+    "A101TYR",
+    "A102ARG",
+    "A105PHE",
+    "A106SER",
+    "A107ASP",
+    "A108LEU",
+    "A109THR",
+    "A129GLU",
+    "A130LEU",
+    "A132ARG",
+    "A136ASN",
+    "A138GLY",
+    "A139ARG",
+    "A141VAL",
+    "A142ALA",
+    "A145SER",
+    "A146PHE",
+    "A149ALA",
+    "A195TYR",
+    "A93ALA",
+    "A96GLU",
+    "A97PHE"
+   ],
+   "activator_consensus_ge3of4": [
+    "A101TYR",
+    "A102ARG",
+    "A105PHE",
+    "A106SER",
+    "A108LEU",
+    "A129GLU",
+    "A130LEU",
+    "A132ARG",
+    "A136ASN",
+    "A138GLY",
+    "A139ARG",
+    "A141VAL",
+    "A142ALA",
+    "A145SER",
+    "A146PHE",
+    "A195TYR",
+    "A93ALA",
+    "A96GLU",
+    "A97PHE"
+   ],
+   "activator_contact_counts": {
+    "A101TYR": 3,
+    "A102ARG": 3,
+    "A105PHE": 3,
+    "A106SER": 3,
+    "A107ASP": 2,
+    "A108LEU": 3,
+    "A109THR": 2,
+    "A129GLU": 3,
+    "A130LEU": 3,
+    "A132ARG": 3,
+    "A136ASN": 3,
+    "A138GLY": 3,
+    "A139ARG": 3,
+    "A141VAL": 3,
+    "A142ALA": 3,
+    "A145SER": 3,
+    "A146PHE": 3,
+    "A149ALA": 2,
+    "A194LEU": 1,
+    "A195TYR": 3,
+    "A92GLU": 2,
+    "A93ALA": 3,
+    "A96GLU": 3,
+    "A97PHE": 3
+   },
+   "a-1155463": {
+    "n_contacts_4p5A": 23,
+    "contacts": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A109THR",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A149ALA",
+     "A195TYR",
+     "A92GLU",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "hbond_like": [
+     "A106SER",
+     "A108LEU",
+     "A136ASN",
+     "A139ARG",
+     "A195TYR"
+    ],
+    "jaccard_vs_a-1155463": 1.0,
+    "jaccard_vs_wehi-539": 0.957,
+    "core_recall": "22/22",
+    "core_missing": [],
+    "consensus_recall": "19/19",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     -19.03,
+     3.66,
+     5.82
+    ]
+   },
+   "wehi-539": {
+    "n_contacts_4p5A": 22,
+    "contacts": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A109THR",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A149ALA",
+     "A195TYR",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "hbond_like": [
+     "A106SER",
+     "A108LEU",
+     "A136ASN",
+     "A139ARG",
+     "A96GLU"
+    ],
+    "jaccard_vs_a-1155463": 0.957,
+    "jaccard_vs_wehi-539": 1.0,
+    "core_recall": "22/22",
+    "core_missing": [],
+    "consensus_recall": "19/19",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     -19.38,
+     3.08,
+     5.85
+    ]
+   },
+   "venetoclax": {
+    "n_contacts_4p5A": 21,
+    "contacts": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A108LEU",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A136ASN",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A145SER",
+     "A146PHE",
+     "A194LEU",
+     "A195TYR",
+     "A92GLU",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "hbond_like": [
+     "A101TYR",
+     "A195TYR"
+    ],
+    "jaccard_vs_a-1155463": 0.833,
+    "jaccard_vs_wehi-539": 0.792,
+    "core_recall": "19/22",
+    "core_missing": [
+     "A107ASP",
+     "A109THR",
+     "A149ALA"
+    ],
+    "consensus_recall": "19/19",
+    "consensus_missing": [],
+    "candidate_only_vs_core_pair_union": [
+     "A194LEU"
+    ],
+    "centroid": [
+     -17.08,
+     6.9,
+     4.46
+    ]
+   },
+   "netarsudil": {
+    "n_contacts_4p5A": 19,
+    "contacts": [
+     "A101TYR",
+     "A102ARG",
+     "A105PHE",
+     "A106SER",
+     "A107ASP",
+     "A108LEU",
+     "A109THR",
+     "A129GLU",
+     "A130LEU",
+     "A132ARG",
+     "A138GLY",
+     "A139ARG",
+     "A141VAL",
+     "A142ALA",
+     "A146PHE",
+     "A195TYR",
+     "A93ALA",
+     "A96GLU",
+     "A97PHE"
+    ],
+    "hbond_like": [
+     "A138GLY"
+    ],
+    "jaccard_vs_a-1155463": 0.826,
+    "jaccard_vs_wehi-539": 0.864,
+    "core_recall": "19/22",
+    "core_missing": [
+     "A136ASN",
+     "A145SER",
+     "A149ALA"
+    ],
+    "consensus_recall": "17/19",
+    "consensus_missing": [
+     "A136ASN",
+     "A145SER"
+    ],
+    "candidate_only_vs_core_pair_union": [],
+    "centroid": [
+     -19.76,
+     2.47,
+     5.82
+    ]
+   }
+  }
+ }
+}

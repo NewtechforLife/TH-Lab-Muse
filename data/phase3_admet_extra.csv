@@ -1,0 +1,4 @@
+name,mw,logp,hbd,hba,tpsa,rotb,qed,lipinski_violations,smiles,error
+SRT1720_freebase,469.57,3.66,2,7,87.45,5,0.409,0,C1CN(CCN1)CC2=CSC3=NC(=CN23)C4=CC=CC=C4NC(=O)C5=NC6=CC=CC=C6N=C5,
+NP-A1-R,472.62,4.38,1,6,75.94,6,0.42,0,CSc1ccc(CNC(=O)[C@@H]2CCCN(c3ncnc4nn(-c5ccc(C)cc5)cc34)C2)cc1,
+NAT,299.37,3.71,2,3,58.56,4,0.846,0,CC(C)(C)c1ccccc1OCC(=O)Nc1ccc(O)cc1,

@@ -1,0 +1,2027 @@
+[
+  {
+    "slug": "a-1155463",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -13.531,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.531
+      },
+      {
+        "pose": 2,
+        "affinity": -11.841
+      },
+      {
+        "pose": 3,
+        "affinity": -11.534
+      },
+      {
+        "pose": 4,
+        "affinity": -11.277
+      },
+      {
+        "pose": 5,
+        "affinity": -11.188
+      },
+      {
+        "pose": 6,
+        "affinity": -11.101
+      },
+      {
+        "pose": 7,
+        "affinity": -11.055
+      },
+      {
+        "pose": 8,
+        "affinity": -11.037
+      },
+      {
+        "pose": 9,
+        "affinity": -10.644
+      }
+    ],
+    "seconds": 201.3
+  },
+  {
+    "slug": "a-1155463",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -13.362,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.362
+      },
+      {
+        "pose": 2,
+        "affinity": -11.926
+      },
+      {
+        "pose": 3,
+        "affinity": -11.301
+      },
+      {
+        "pose": 4,
+        "affinity": -11.246
+      },
+      {
+        "pose": 5,
+        "affinity": -11.015
+      },
+      {
+        "pose": 6,
+        "affinity": -10.8
+      },
+      {
+        "pose": 7,
+        "affinity": -10.707
+      },
+      {
+        "pose": 8,
+        "affinity": -10.412
+      },
+      {
+        "pose": 9,
+        "affinity": -10.389
+      }
+    ],
+    "seconds": 190.1
+  },
+  {
+    "slug": "a-1155463",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -13.349,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.349
+      },
+      {
+        "pose": 2,
+        "affinity": -11.912
+      },
+      {
+        "pose": 3,
+        "affinity": -11.523
+      },
+      {
+        "pose": 4,
+        "affinity": -11.282
+      },
+      {
+        "pose": 5,
+        "affinity": -11.146
+      },
+      {
+        "pose": 6,
+        "affinity": -11.031
+      },
+      {
+        "pose": 7,
+        "affinity": -10.861
+      },
+      {
+        "pose": 8,
+        "affinity": -10.831
+      },
+      {
+        "pose": 9,
+        "affinity": -10.807
+      }
+    ],
+    "seconds": 314.5
+  },
+  {
+    "slug": "a-1155463",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -13.409,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.409
+      },
+      {
+        "pose": 2,
+        "affinity": -12.029
+      },
+      {
+        "pose": 3,
+        "affinity": -11.353
+      },
+      {
+        "pose": 4,
+        "affinity": -11.289
+      },
+      {
+        "pose": 5,
+        "affinity": -11.116
+      },
+      {
+        "pose": 6,
+        "affinity": -10.981
+      },
+      {
+        "pose": 7,
+        "affinity": -10.952
+      },
+      {
+        "pose": 8,
+        "affinity": -10.631
+      },
+      {
+        "pose": 9,
+        "affinity": -10.587
+      }
+    ],
+    "seconds": 302.6
+  },
+  {
+    "slug": "a-1155463",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -13.269,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.269
+      },
+      {
+        "pose": 2,
+        "affinity": -11.941
+      },
+      {
+        "pose": 3,
+        "affinity": -11.169
+      },
+      {
+        "pose": 4,
+        "affinity": -11.111
+      },
+      {
+        "pose": 5,
+        "affinity": -11.038
+      },
+      {
+        "pose": 6,
+        "affinity": -10.951
+      },
+      {
+        "pose": 7,
+        "affinity": -10.62
+      },
+      {
+        "pose": 8,
+        "affinity": -10.539
+      },
+      {
+        "pose": 9,
+        "affinity": -10.511
+      }
+    ],
+    "seconds": 308.6
+  },
+  {
+    "slug": "a-1331852",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -11.249,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.249
+      },
+      {
+        "pose": 2,
+        "affinity": -11.174
+      },
+      {
+        "pose": 3,
+        "affinity": -10.483
+      },
+      {
+        "pose": 4,
+        "affinity": -10.256
+      },
+      {
+        "pose": 5,
+        "affinity": -10.195
+      },
+      {
+        "pose": 6,
+        "affinity": -9.403
+      },
+      {
+        "pose": 7,
+        "affinity": -9.395
+      },
+      {
+        "pose": 8,
+        "affinity": -9.149
+      },
+      {
+        "pose": 9,
+        "affinity": -8.999
+      }
+    ],
+    "seconds": 142.3
+  },
+  {
+    "slug": "a-1331852",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -11.35,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.35
+      },
+      {
+        "pose": 2,
+        "affinity": -11.303
+      },
+      {
+        "pose": 3,
+        "affinity": -11.056
+      },
+      {
+        "pose": 4,
+        "affinity": -11.056
+      },
+      {
+        "pose": 5,
+        "affinity": -10.893
+      },
+      {
+        "pose": 6,
+        "affinity": -10.532
+      },
+      {
+        "pose": 7,
+        "affinity": -10.038
+      },
+      {
+        "pose": 8,
+        "affinity": -9.985
+      },
+      {
+        "pose": 9,
+        "affinity": -9.951
+      }
+    ],
+    "seconds": 147.2
+  },
+  {
+    "slug": "a-1331852",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -10.147,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.147
+      },
+      {
+        "pose": 2,
+        "affinity": -9.635
+      },
+      {
+        "pose": 3,
+        "affinity": -9.494
+      },
+      {
+        "pose": 4,
+        "affinity": -9.089
+      },
+      {
+        "pose": 5,
+        "affinity": -8.277
+      },
+      {
+        "pose": 6,
+        "affinity": -8.271
+      },
+      {
+        "pose": 7,
+        "affinity": -8.091
+      },
+      {
+        "pose": 8,
+        "affinity": -8.068
+      },
+      {
+        "pose": 9,
+        "affinity": -7.968
+      }
+    ],
+    "seconds": 210.6
+  },
+  {
+    "slug": "a-1331852",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -11.394,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.394
+      },
+      {
+        "pose": 2,
+        "affinity": -11.34
+      },
+      {
+        "pose": 3,
+        "affinity": -11.148
+      },
+      {
+        "pose": 4,
+        "affinity": -10.993
+      },
+      {
+        "pose": 5,
+        "affinity": -10.192
+      },
+      {
+        "pose": 6,
+        "affinity": -10.146
+      },
+      {
+        "pose": 7,
+        "affinity": -9.623
+      },
+      {
+        "pose": 8,
+        "affinity": -9.474
+      },
+      {
+        "pose": 9,
+        "affinity": -9.277
+      }
+    ],
+    "seconds": 229.4
+  },
+  {
+    "slug": "a-1331852",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -10.203,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.203
+      },
+      {
+        "pose": 2,
+        "affinity": -10.171
+      },
+      {
+        "pose": 3,
+        "affinity": -9.961
+      },
+      {
+        "pose": 4,
+        "affinity": -9.959
+      },
+      {
+        "pose": 5,
+        "affinity": -9.802
+      },
+      {
+        "pose": 6,
+        "affinity": -9.056
+      },
+      {
+        "pose": 7,
+        "affinity": -9.005
+      },
+      {
+        "pose": 8,
+        "affinity": -8.939
+      },
+      {
+        "pose": 9,
+        "affinity": -8.79
+      }
+    ],
+    "seconds": 216.6
+  },
+  {
+    "slug": "apigenin",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -10.051,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.051
+      },
+      {
+        "pose": 2,
+        "affinity": -9.647
+      },
+      {
+        "pose": 3,
+        "affinity": -9.426
+      },
+      {
+        "pose": 4,
+        "affinity": -9.134
+      },
+      {
+        "pose": 5,
+        "affinity": -9.082
+      },
+      {
+        "pose": 6,
+        "affinity": -8.7
+      },
+      {
+        "pose": 7,
+        "affinity": -8.697
+      },
+      {
+        "pose": 8,
+        "affinity": -8.638
+      },
+      {
+        "pose": 9,
+        "affinity": -8.302
+      }
+    ],
+    "seconds": 14.6
+  },
+  {
+    "slug": "apigenin",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -10.077,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.077
+      },
+      {
+        "pose": 2,
+        "affinity": -9.727
+      },
+      {
+        "pose": 3,
+        "affinity": -9.628
+      },
+      {
+        "pose": 4,
+        "affinity": -9.192
+      },
+      {
+        "pose": 5,
+        "affinity": -9.135
+      },
+      {
+        "pose": 6,
+        "affinity": -9.082
+      },
+      {
+        "pose": 7,
+        "affinity": -8.699
+      },
+      {
+        "pose": 8,
+        "affinity": -8.647
+      },
+      {
+        "pose": 9,
+        "affinity": -8.606
+      }
+    ],
+    "seconds": 14.7
+  },
+  {
+    "slug": "apigenin",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -10.035,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.035
+      },
+      {
+        "pose": 2,
+        "affinity": -9.675
+      },
+      {
+        "pose": 3,
+        "affinity": -9.422
+      },
+      {
+        "pose": 4,
+        "affinity": -9.133
+      },
+      {
+        "pose": 5,
+        "affinity": -9.081
+      },
+      {
+        "pose": 6,
+        "affinity": -8.721
+      },
+      {
+        "pose": 7,
+        "affinity": -8.275
+      },
+      {
+        "pose": 8,
+        "affinity": -7.761
+      },
+      {
+        "pose": 9,
+        "affinity": -7.632
+      }
+    ],
+    "seconds": 13.2
+  },
+  {
+    "slug": "apigenin",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -10.068,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.068
+      },
+      {
+        "pose": 2,
+        "affinity": -9.652
+      },
+      {
+        "pose": 3,
+        "affinity": -9.399
+      },
+      {
+        "pose": 4,
+        "affinity": -9.135
+      },
+      {
+        "pose": 5,
+        "affinity": -9.101
+      },
+      {
+        "pose": 6,
+        "affinity": -8.637
+      },
+      {
+        "pose": 7,
+        "affinity": -8.302
+      },
+      {
+        "pose": 8,
+        "affinity": -7.37
+      },
+      {
+        "pose": 9,
+        "affinity": -7.335
+      }
+    ],
+    "seconds": 19.7
+  },
+  {
+    "slug": "apigenin",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -10.071,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.071
+      },
+      {
+        "pose": 2,
+        "affinity": -9.68
+      },
+      {
+        "pose": 3,
+        "affinity": -9.454
+      },
+      {
+        "pose": 4,
+        "affinity": -9.13
+      },
+      {
+        "pose": 5,
+        "affinity": -9.116
+      },
+      {
+        "pose": 6,
+        "affinity": -9.108
+      },
+      {
+        "pose": 7,
+        "affinity": -8.703
+      },
+      {
+        "pose": 8,
+        "affinity": -8.671
+      },
+      {
+        "pose": 9,
+        "affinity": -8.628
+      }
+    ],
+    "seconds": 17.6
+  },
+  {
+    "slug": "gate_input_a-1155463",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -12.852,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.852
+      },
+      {
+        "pose": 2,
+        "affinity": -11.327
+      },
+      {
+        "pose": 3,
+        "affinity": -11.276
+      },
+      {
+        "pose": 4,
+        "affinity": -10.949
+      },
+      {
+        "pose": 5,
+        "affinity": -10.901
+      },
+      {
+        "pose": 6,
+        "affinity": -10.865
+      },
+      {
+        "pose": 7,
+        "affinity": -10.826
+      },
+      {
+        "pose": 8,
+        "affinity": -10.678
+      },
+      {
+        "pose": 9,
+        "affinity": -10.549
+      }
+    ],
+    "seconds": 192.5
+  },
+  {
+    "slug": "gate_input_a-1155463",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -12.668,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.668
+      },
+      {
+        "pose": 2,
+        "affinity": -11.18
+      },
+      {
+        "pose": 3,
+        "affinity": -10.969
+      },
+      {
+        "pose": 4,
+        "affinity": -10.67
+      },
+      {
+        "pose": 5,
+        "affinity": -10.472
+      },
+      {
+        "pose": 6,
+        "affinity": -10.421
+      },
+      {
+        "pose": 7,
+        "affinity": -10.344
+      },
+      {
+        "pose": 8,
+        "affinity": -10.322
+      },
+      {
+        "pose": 9,
+        "affinity": -10.229
+      }
+    ],
+    "seconds": 198.3
+  },
+  {
+    "slug": "gate_input_a-1155463",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -12.801,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.801
+      },
+      {
+        "pose": 2,
+        "affinity": -11.347
+      },
+      {
+        "pose": 3,
+        "affinity": -11.207
+      },
+      {
+        "pose": 4,
+        "affinity": -11.124
+      },
+      {
+        "pose": 5,
+        "affinity": -10.999
+      },
+      {
+        "pose": 6,
+        "affinity": -10.938
+      },
+      {
+        "pose": 7,
+        "affinity": -10.924
+      },
+      {
+        "pose": 8,
+        "affinity": -10.604
+      },
+      {
+        "pose": 9,
+        "affinity": -10.557
+      }
+    ],
+    "seconds": 287.8
+  },
+  {
+    "slug": "gate_input_a-1155463",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -13.004,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -13.004
+      },
+      {
+        "pose": 2,
+        "affinity": -11.283
+      },
+      {
+        "pose": 3,
+        "affinity": -11.174
+      },
+      {
+        "pose": 4,
+        "affinity": -11.143
+      },
+      {
+        "pose": 5,
+        "affinity": -10.989
+      },
+      {
+        "pose": 6,
+        "affinity": -10.966
+      },
+      {
+        "pose": 7,
+        "affinity": -10.874
+      },
+      {
+        "pose": 8,
+        "affinity": -10.845
+      },
+      {
+        "pose": 9,
+        "affinity": -10.714
+      }
+    ],
+    "seconds": 318.6
+  },
+  {
+    "slug": "gate_input_a-1155463",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -12.735,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.735
+      },
+      {
+        "pose": 2,
+        "affinity": -11.595
+      },
+      {
+        "pose": 3,
+        "affinity": -11.129
+      },
+      {
+        "pose": 4,
+        "affinity": -10.976
+      },
+      {
+        "pose": 5,
+        "affinity": -10.653
+      },
+      {
+        "pose": 6,
+        "affinity": -10.619
+      },
+      {
+        "pose": 7,
+        "affinity": -10.574
+      },
+      {
+        "pose": 8,
+        "affinity": -10.344
+      },
+      {
+        "pose": 9,
+        "affinity": -10.109
+      }
+    ],
+    "seconds": 302.2
+  },
+  {
+    "slug": "losartan",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -9.857,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.857
+      },
+      {
+        "pose": 2,
+        "affinity": -9.759
+      },
+      {
+        "pose": 3,
+        "affinity": -8.732
+      },
+      {
+        "pose": 4,
+        "affinity": -8.709
+      },
+      {
+        "pose": 5,
+        "affinity": -8.508
+      },
+      {
+        "pose": 6,
+        "affinity": -7.961
+      },
+      {
+        "pose": 7,
+        "affinity": -7.885
+      },
+      {
+        "pose": 8,
+        "affinity": -7.816
+      },
+      {
+        "pose": 9,
+        "affinity": -7.672
+      }
+    ],
+    "seconds": 54.8
+  },
+  {
+    "slug": "losartan",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -10.317,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.317
+      },
+      {
+        "pose": 2,
+        "affinity": -10.212
+      },
+      {
+        "pose": 3,
+        "affinity": -9.538
+      },
+      {
+        "pose": 4,
+        "affinity": -9.017
+      },
+      {
+        "pose": 5,
+        "affinity": -8.935
+      },
+      {
+        "pose": 6,
+        "affinity": -8.886
+      },
+      {
+        "pose": 7,
+        "affinity": -8.773
+      },
+      {
+        "pose": 8,
+        "affinity": -8.523
+      },
+      {
+        "pose": 9,
+        "affinity": -8.361
+      }
+    ],
+    "seconds": 52.2
+  },
+  {
+    "slug": "losartan",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -10.306,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.306
+      },
+      {
+        "pose": 2,
+        "affinity": -10.204
+      },
+      {
+        "pose": 3,
+        "affinity": -9.05
+      },
+      {
+        "pose": 4,
+        "affinity": -9.03
+      },
+      {
+        "pose": 5,
+        "affinity": -8.947
+      },
+      {
+        "pose": 6,
+        "affinity": -8.634
+      },
+      {
+        "pose": 7,
+        "affinity": -8.607
+      },
+      {
+        "pose": 8,
+        "affinity": -8.27
+      },
+      {
+        "pose": 9,
+        "affinity": -8.147
+      }
+    ],
+    "seconds": 54.5
+  },
+  {
+    "slug": "losartan",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -9.936,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.936
+      },
+      {
+        "pose": 2,
+        "affinity": -8.754
+      },
+      {
+        "pose": 3,
+        "affinity": -8.678
+      },
+      {
+        "pose": 4,
+        "affinity": -8.489
+      },
+      {
+        "pose": 5,
+        "affinity": -8.295
+      },
+      {
+        "pose": 6,
+        "affinity": -8.282
+      },
+      {
+        "pose": 7,
+        "affinity": -8.085
+      },
+      {
+        "pose": 8,
+        "affinity": -8.024
+      },
+      {
+        "pose": 9,
+        "affinity": -7.812
+      }
+    ],
+    "seconds": 75.4
+  },
+  {
+    "slug": "losartan",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -10.248,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.248
+      },
+      {
+        "pose": 2,
+        "affinity": -10.103
+      },
+      {
+        "pose": 3,
+        "affinity": -8.904
+      },
+      {
+        "pose": 4,
+        "affinity": -8.886
+      },
+      {
+        "pose": 5,
+        "affinity": -8.799
+      },
+      {
+        "pose": 6,
+        "affinity": -8.79
+      },
+      {
+        "pose": 7,
+        "affinity": -8.661
+      },
+      {
+        "pose": 8,
+        "affinity": -8.495
+      },
+      {
+        "pose": 9,
+        "affinity": -8.246
+      }
+    ],
+    "seconds": 82.9
+  },
+  {
+    "slug": "nordihydroguaiaretic_acid",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -10.164,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.164
+      },
+      {
+        "pose": 2,
+        "affinity": -10.15
+      },
+      {
+        "pose": 3,
+        "affinity": -10.099
+      },
+      {
+        "pose": 4,
+        "affinity": -9.847
+      },
+      {
+        "pose": 5,
+        "affinity": -9.805
+      },
+      {
+        "pose": 6,
+        "affinity": -9.586
+      },
+      {
+        "pose": 7,
+        "affinity": -9.341
+      },
+      {
+        "pose": 8,
+        "affinity": -9.275
+      },
+      {
+        "pose": 9,
+        "affinity": -9.226
+      }
+    ],
+    "seconds": 31.8
+  },
+  {
+    "slug": "nordihydroguaiaretic_acid",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -9.405,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.405
+      },
+      {
+        "pose": 2,
+        "affinity": -9.314
+      },
+      {
+        "pose": 3,
+        "affinity": -9.068
+      },
+      {
+        "pose": 4,
+        "affinity": -8.506
+      },
+      {
+        "pose": 5,
+        "affinity": -8.499
+      },
+      {
+        "pose": 6,
+        "affinity": -8.491
+      },
+      {
+        "pose": 7,
+        "affinity": -8.473
+      },
+      {
+        "pose": 8,
+        "affinity": -8.453
+      },
+      {
+        "pose": 9,
+        "affinity": -8.029
+      }
+    ],
+    "seconds": 31.7
+  },
+  {
+    "slug": "nordihydroguaiaretic_acid",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -10.236,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.236
+      },
+      {
+        "pose": 2,
+        "affinity": -10.182
+      },
+      {
+        "pose": 3,
+        "affinity": -9.899
+      },
+      {
+        "pose": 4,
+        "affinity": -9.839
+      },
+      {
+        "pose": 5,
+        "affinity": -9.563
+      },
+      {
+        "pose": 6,
+        "affinity": -9.55
+      },
+      {
+        "pose": 7,
+        "affinity": -9.407
+      },
+      {
+        "pose": 8,
+        "affinity": -9.341
+      },
+      {
+        "pose": 9,
+        "affinity": -9.325
+      }
+    ],
+    "seconds": 31.4
+  },
+  {
+    "slug": "nordihydroguaiaretic_acid",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -10.153,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.153
+      },
+      {
+        "pose": 2,
+        "affinity": -10.129
+      },
+      {
+        "pose": 3,
+        "affinity": -10.057
+      },
+      {
+        "pose": 4,
+        "affinity": -9.986
+      },
+      {
+        "pose": 5,
+        "affinity": -9.779
+      },
+      {
+        "pose": 6,
+        "affinity": -9.362
+      },
+      {
+        "pose": 7,
+        "affinity": -9.28
+      },
+      {
+        "pose": 8,
+        "affinity": -9.221
+      },
+      {
+        "pose": 9,
+        "affinity": -9.124
+      }
+    ],
+    "seconds": 44.7
+  },
+  {
+    "slug": "nordihydroguaiaretic_acid",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -10.183,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -10.183
+      },
+      {
+        "pose": 2,
+        "affinity": -10.161
+      },
+      {
+        "pose": 3,
+        "affinity": -10.149
+      },
+      {
+        "pose": 4,
+        "affinity": -9.916
+      },
+      {
+        "pose": 5,
+        "affinity": -9.883
+      },
+      {
+        "pose": 6,
+        "affinity": -9.809
+      },
+      {
+        "pose": 7,
+        "affinity": -9.231
+      },
+      {
+        "pose": 8,
+        "affinity": -9.198
+      },
+      {
+        "pose": 9,
+        "affinity": -9.146
+      }
+    ],
+    "seconds": 44.4
+  },
+  {
+    "slug": "pioglitazone",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -9.539,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.539
+      },
+      {
+        "pose": 2,
+        "affinity": -9.314
+      },
+      {
+        "pose": 3,
+        "affinity": -9.04
+      },
+      {
+        "pose": 4,
+        "affinity": -9.028
+      },
+      {
+        "pose": 5,
+        "affinity": -8.904
+      },
+      {
+        "pose": 6,
+        "affinity": -8.882
+      },
+      {
+        "pose": 7,
+        "affinity": -8.332
+      },
+      {
+        "pose": 8,
+        "affinity": -8.268
+      },
+      {
+        "pose": 9,
+        "affinity": -8.226
+      }
+    ],
+    "seconds": 33.6
+  },
+  {
+    "slug": "pioglitazone",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -9.53,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.53
+      },
+      {
+        "pose": 2,
+        "affinity": -9.426
+      },
+      {
+        "pose": 3,
+        "affinity": -9.254
+      },
+      {
+        "pose": 4,
+        "affinity": -9.005
+      },
+      {
+        "pose": 5,
+        "affinity": -8.922
+      },
+      {
+        "pose": 6,
+        "affinity": -8.78
+      },
+      {
+        "pose": 7,
+        "affinity": -8.668
+      },
+      {
+        "pose": 8,
+        "affinity": -8.295
+      },
+      {
+        "pose": 9,
+        "affinity": -8.258
+      }
+    ],
+    "seconds": 36.3
+  },
+  {
+    "slug": "pioglitazone",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -9.664,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.664
+      },
+      {
+        "pose": 2,
+        "affinity": -9.419
+      },
+      {
+        "pose": 3,
+        "affinity": -9.201
+      },
+      {
+        "pose": 4,
+        "affinity": -9.184
+      },
+      {
+        "pose": 5,
+        "affinity": -9.181
+      },
+      {
+        "pose": 6,
+        "affinity": -8.667
+      },
+      {
+        "pose": 7,
+        "affinity": -8.491
+      },
+      {
+        "pose": 8,
+        "affinity": -8.455
+      },
+      {
+        "pose": 9,
+        "affinity": -8.074
+      }
+    ],
+    "seconds": 36.2
+  },
+  {
+    "slug": "pioglitazone",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -9.378,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.378
+      },
+      {
+        "pose": 2,
+        "affinity": -9.237
+      },
+      {
+        "pose": 3,
+        "affinity": -9.184
+      },
+      {
+        "pose": 4,
+        "affinity": -9.057
+      },
+      {
+        "pose": 5,
+        "affinity": -8.912
+      },
+      {
+        "pose": 6,
+        "affinity": -8.739
+      },
+      {
+        "pose": 7,
+        "affinity": -8.723
+      },
+      {
+        "pose": 8,
+        "affinity": -8.604
+      },
+      {
+        "pose": 9,
+        "affinity": -8.496
+      }
+    ],
+    "seconds": 50.2
+  },
+  {
+    "slug": "pioglitazone",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -9.54,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -9.54
+      },
+      {
+        "pose": 2,
+        "affinity": -9.223
+      },
+      {
+        "pose": 3,
+        "affinity": -9.21
+      },
+      {
+        "pose": 4,
+        "affinity": -9.148
+      },
+      {
+        "pose": 5,
+        "affinity": -9.07
+      },
+      {
+        "pose": 6,
+        "affinity": -8.714
+      },
+      {
+        "pose": 7,
+        "affinity": -8.551
+      },
+      {
+        "pose": 8,
+        "affinity": -8.462
+      },
+      {
+        "pose": 9,
+        "affinity": -8.344
+      }
+    ],
+    "seconds": 47.8
+  },
+  {
+    "slug": "venetoclax",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -11.996,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.996
+      },
+      {
+        "pose": 2,
+        "affinity": -11.611
+      },
+      {
+        "pose": 3,
+        "affinity": -11.381
+      },
+      {
+        "pose": 4,
+        "affinity": -11.009
+      },
+      {
+        "pose": 5,
+        "affinity": -10.599
+      },
+      {
+        "pose": 6,
+        "affinity": -10.544
+      },
+      {
+        "pose": 7,
+        "affinity": -10.443
+      },
+      {
+        "pose": 8,
+        "affinity": -10.328
+      },
+      {
+        "pose": 9,
+        "affinity": -10.325
+      }
+    ],
+    "seconds": 364.5
+  },
+  {
+    "slug": "venetoclax",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -11.991,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.991
+      },
+      {
+        "pose": 2,
+        "affinity": -11.451
+      },
+      {
+        "pose": 3,
+        "affinity": -11.158
+      },
+      {
+        "pose": 4,
+        "affinity": -11.071
+      },
+      {
+        "pose": 5,
+        "affinity": -11.003
+      },
+      {
+        "pose": 6,
+        "affinity": -10.678
+      },
+      {
+        "pose": 7,
+        "affinity": -10.498
+      },
+      {
+        "pose": 8,
+        "affinity": -10.333
+      },
+      {
+        "pose": 9,
+        "affinity": -10.25
+      }
+    ],
+    "seconds": 379.5
+  },
+  {
+    "slug": "venetoclax",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -12.033,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.033
+      },
+      {
+        "pose": 2,
+        "affinity": -11.522
+      },
+      {
+        "pose": 3,
+        "affinity": -11.457
+      },
+      {
+        "pose": 4,
+        "affinity": -11.026
+      },
+      {
+        "pose": 5,
+        "affinity": -10.705
+      },
+      {
+        "pose": 6,
+        "affinity": -10.504
+      },
+      {
+        "pose": 7,
+        "affinity": -10.465
+      },
+      {
+        "pose": 8,
+        "affinity": -10.412
+      },
+      {
+        "pose": 9,
+        "affinity": -10.369
+      }
+    ],
+    "seconds": 622.2
+  },
+  {
+    "slug": "venetoclax",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -11.954,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -11.954
+      },
+      {
+        "pose": 2,
+        "affinity": -11.476
+      },
+      {
+        "pose": 3,
+        "affinity": -11.335
+      },
+      {
+        "pose": 4,
+        "affinity": -10.989
+      },
+      {
+        "pose": 5,
+        "affinity": -10.668
+      },
+      {
+        "pose": 6,
+        "affinity": -10.413
+      },
+      {
+        "pose": 7,
+        "affinity": -10.388
+      },
+      {
+        "pose": 8,
+        "affinity": -10.28
+      },
+      {
+        "pose": 9,
+        "affinity": -10.235
+      }
+    ],
+    "seconds": 592.5
+  },
+  {
+    "slug": "venetoclax",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -12.006,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.006
+      },
+      {
+        "pose": 2,
+        "affinity": -11.343
+      },
+      {
+        "pose": 3,
+        "affinity": -10.959
+      },
+      {
+        "pose": 4,
+        "affinity": -10.33
+      },
+      {
+        "pose": 5,
+        "affinity": -10.315
+      },
+      {
+        "pose": 6,
+        "affinity": -10.204
+      },
+      {
+        "pose": 7,
+        "affinity": -10.192
+      },
+      {
+        "pose": 8,
+        "affinity": -10.191
+      },
+      {
+        "pose": 9,
+        "affinity": -10.061
+      }
+    ],
+    "seconds": 613.1
+  },
+  {
+    "slug": "wehi-539",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -12.285,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.285
+      },
+      {
+        "pose": 2,
+        "affinity": -10.793
+      },
+      {
+        "pose": 3,
+        "affinity": -10.751
+      },
+      {
+        "pose": 4,
+        "affinity": -10.594
+      },
+      {
+        "pose": 5,
+        "affinity": -10.426
+      },
+      {
+        "pose": 6,
+        "affinity": -10.321
+      },
+      {
+        "pose": 7,
+        "affinity": -10.237
+      },
+      {
+        "pose": 8,
+        "affinity": -10.055
+      },
+      {
+        "pose": 9,
+        "affinity": -9.971
+      }
+    ],
+    "seconds": 139.6
+  },
+  {
+    "slug": "wehi-539",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -12.069,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.069
+      },
+      {
+        "pose": 2,
+        "affinity": -10.899
+      },
+      {
+        "pose": 3,
+        "affinity": -10.687
+      },
+      {
+        "pose": 4,
+        "affinity": -10.479
+      },
+      {
+        "pose": 5,
+        "affinity": -10.319
+      },
+      {
+        "pose": 6,
+        "affinity": -10.158
+      },
+      {
+        "pose": 7,
+        "affinity": -10.14
+      },
+      {
+        "pose": 8,
+        "affinity": -9.665
+      },
+      {
+        "pose": 9,
+        "affinity": -9.43
+      }
+    ],
+    "seconds": 132.9
+  },
+  {
+    "slug": "wehi-539",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -12.292,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.292
+      },
+      {
+        "pose": 2,
+        "affinity": -10.946
+      },
+      {
+        "pose": 3,
+        "affinity": -10.818
+      },
+      {
+        "pose": 4,
+        "affinity": -10.817
+      },
+      {
+        "pose": 5,
+        "affinity": -10.747
+      },
+      {
+        "pose": 6,
+        "affinity": -10.483
+      },
+      {
+        "pose": 7,
+        "affinity": -10.351
+      },
+      {
+        "pose": 8,
+        "affinity": -9.681
+      },
+      {
+        "pose": 9,
+        "affinity": -9.565
+      }
+    ],
+    "seconds": 185.3
+  },
+  {
+    "slug": "wehi-539",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -12.285,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.285
+      },
+      {
+        "pose": 2,
+        "affinity": -10.967
+      },
+      {
+        "pose": 3,
+        "affinity": -10.689
+      },
+      {
+        "pose": 4,
+        "affinity": -10.526
+      },
+      {
+        "pose": 5,
+        "affinity": -10.446
+      },
+      {
+        "pose": 6,
+        "affinity": -10.446
+      },
+      {
+        "pose": 7,
+        "affinity": -10.224
+      },
+      {
+        "pose": 8,
+        "affinity": -10.127
+      },
+      {
+        "pose": 9,
+        "affinity": -9.942
+      }
+    ],
+    "seconds": 182.8
+  },
+  {
+    "slug": "wehi-539",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -12.31,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -12.31
+      },
+      {
+        "pose": 2,
+        "affinity": -10.8
+      },
+      {
+        "pose": 3,
+        "affinity": -10.726
+      },
+      {
+        "pose": 4,
+        "affinity": -10.702
+      },
+      {
+        "pose": 5,
+        "affinity": -10.398
+      },
+      {
+        "pose": 6,
+        "affinity": -10.386
+      },
+      {
+        "pose": 7,
+        "affinity": -10.287
+      },
+      {
+        "pose": 8,
+        "affinity": -9.515
+      },
+      {
+        "pose": 9,
+        "affinity": -9.504
+      }
+    ],
+    "seconds": 195.0
+  }
+]

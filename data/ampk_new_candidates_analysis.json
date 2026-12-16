@@ -1,0 +1,2596 @@
+{
+  "protocol": {
+    "receptor": "ampk/data/4CFE/receptor.pdbqt",
+    "box_center": [
+      476.9,
+      42.27,
+      987.993
+    ],
+    "box_size_A": 20,
+    "exhaustiveness": 8,
+    "n_poses": 9,
+    "seeds": [
+      11,
+      23,
+      47,
+      101,
+      202
+    ],
+    "n_conformers_per_compound": 10,
+    "conformer_note": "10 instead of SRT1720's 20 (ozanimod docking 308 s in expansion screen)"
+  },
+  "candidates": {
+    "ozanimod": {
+      "name_ko": "오자니모드",
+      "slug": "chembl3707246",
+      "chembl_id": "CHEMBL3707246",
+      "smiles": "CC(C)Oc1ccc(-c2nc(-c3cccc4c3CC[C@@H]4NCCO)no2)cc1C#N",
+      "expansion_rank_of_1242": 8,
+      "expansion_top_affinity": -9.887,
+      "seed_robustness": {
+        "symmetry_permutations": 2,
+        "original_top_affinity": -9.887,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -9.9418,
+          "sd_sample": 0.05678203941388503,
+          "median": -9.948,
+          "min": -10.001,
+          "max": -9.85,
+          "range": 0.1509999999999998
+        },
+        "n_stronger_than_original": 4,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.05520643118739841,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.18564200272063747,
+          "sd_sample": 0.09134440419036638,
+          "median": 0.17819916733797622,
+          "min": 0.05504573855743961,
+          "max": 0.3193099852285618,
+          "range": 0.2642642466711222
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.16303377871343544,
+          "sd_sample": 0.060020972012754886,
+          "median": 0.15669896830121366,
+          "min": 0.09996766143775183,
+          "max": 0.2605907391549664,
+          "range": 0.16062307771721457
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -9.9418
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "VAL11A": 5,
+          "ARG83B": 5,
+          "ASN48A": 5,
+          "PHE27A": 5,
+          "GLY19A": 5,
+          "VAL113B": 5,
+          "LEU18A": 5,
+          "ASN111B": 5,
+          "VAL81B": 5,
+          "LYS29A": 5,
+          "ASP88A": 5,
+          "PHE90A": 5,
+          "GLY28A": 5,
+          "LEU47A": 5,
+          "ILE46A": 5,
+          "LYS51A": 5,
+          "LYS31A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -9.948,
+            "all_affinities": [
+              -9.948,
+              -9.302,
+              -8.949,
+              -8.787,
+              -8.74,
+              -7.862,
+              -7.755,
+              -7.413
+            ],
+            "centroid": [
+              477.7468,
+              41.467200000000005,
+              989.7477333333333
+            ],
+            "centroid_dist_to_991_A": 2.5769355294507745,
+            "poses_within_5A_of_991": "8/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.09996766143775183,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -10.001,
+            "all_affinities": [
+              -10.001,
+              -9.513,
+              -8.885,
+              -8.773,
+              -8.077,
+              -7.585,
+              -7.549,
+              -7.541,
+              -7.339
+            ],
+            "centroid": [
+              477.7386333333334,
+              41.46676666666667,
+              989.7433333333335
+            ],
+            "centroid_dist_to_991_A": 2.570141025545182,
+            "poses_within_5A_of_991": "8/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.16442931612094291,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -9.938,
+            "all_affinities": [
+              -9.938,
+              -9.573,
+              -8.911,
+              -8.22,
+              -7.826,
+              -7.395,
+              -7.312,
+              -7.254,
+              -7.124
+            ],
+            "centroid": [
+              477.79826666666685,
+              41.46976666666667,
+              989.7577999999999
+            ],
+            "centroid_dist_to_991_A": 2.6045683983515047,
+            "poses_within_5A_of_991": "7/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.15669896830121366,
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -9.972,
+            "all_affinities": [
+              -9.972,
+              -9.657,
+              -9.027,
+              -8.854,
+              -8.742,
+              -8.245,
+              -7.942,
+              -7.907,
+              -7.757
+            ],
+            "centroid": [
+              477.7238,
+              41.46206666666665,
+              989.7418333333335
+            ],
+            "centroid_dist_to_991_A": 2.5647042146364596,
+            "poses_within_5A_of_991": "9/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.13348220855230256,
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -9.85,
+            "all_affinities": [
+              -9.85,
+              -8.994,
+              -8.823,
+              -8.699,
+              -8.056,
+              -7.741,
+              -7.647,
+              -7.559,
+              -7.453
+            ],
+            "centroid": [
+              477.75743333333327,
+              41.50836666666667,
+              989.8621333333334
+            ],
+            "centroid_dist_to_991_A": 2.6720956899690886,
+            "poses_within_5A_of_991": "9/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.2605907391549664,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 1.0068337783783523,
+        "median": 2.057670920602209,
+        "max": 2.6592586619291554
+      },
+      "conformer_consistency": {
+        "symmetry_permutations": 2,
+        "original_top_affinity": -9.887,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -9.5923,
+          "sd_sample": 0.4663734912420873,
+          "median": -9.7085,
+          "min": -10.03,
+          "max": -8.872,
+          "range": 1.1579999999999995
+        },
+        "n_stronger_than_original": 5,
+        "n_within_0p5_of_original": 6,
+        "centroid_rms_spread_A": 0.5128644553984314,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 4.460731777307178,
+          "sd_sample": 4.398065849837117,
+          "median": 1.8693796029699243,
+          "min": 0.12431358198792651,
+          "max": 10.338831017092797,
+          "range": 10.21451743510487
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 2.7564818844145647,
+          "sd_sample": 4.014297435541331,
+          "median": 1.0325254335032163,
+          "min": 0.16891506741555143,
+          "max": 10.226838467157554,
+          "range": 10.057923399742004
+        },
+        "n_within_2A_of_original_pose": 7,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 7,
+            "members": [
+              "ozanimod_conf01",
+              "ozanimod_conf02",
+              "ozanimod_conf03",
+              "ozanimod_conf04",
+              "ozanimod_conf06",
+              "ozanimod_conf08",
+              "ozanimod_conf09"
+            ],
+            "mean_top_affinity": -9.810857142857143
+          },
+          {
+            "cluster": 1,
+            "size": 2,
+            "members": [
+              "ozanimod_conf05",
+              "ozanimod_conf07"
+            ],
+            "mean_top_affinity": -8.886
+          },
+          {
+            "cluster": 2,
+            "size": 1,
+            "members": [
+              "ozanimod_conf10"
+            ],
+            "mean_top_affinity": -9.475
+          }
+        ],
+        "dominant_cluster_fraction": 0.7,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.7568378199194369,
+          "sd_sample": 0.1546837544567168,
+          "median": 0.6666666666666666,
+          "min": 0.5652173913043478,
+          "max": 1.0,
+          "range": 0.4347826086956522
+        },
+        "contacts_in_at_least_half": {
+          "ARG83B": 10,
+          "ASN48A": 10,
+          "PHE27A": 10,
+          "VAL113B": 10,
+          "ASN111B": 10,
+          "LYS29A": 10,
+          "ASP88A": 10,
+          "PHE90A": 10,
+          "GLY28A": 10,
+          "ILE46A": 10,
+          "LYS51A": 10,
+          "LYS31A": 10,
+          "VAL81B": 8,
+          "LEU47A": 8,
+          "VAL11A": 8,
+          "LEU18A": 7,
+          "VAL24A": 5,
+          "GLY19A": 5
+        },
+        "rows": [
+          {
+            "label": "ozanimod_conf01",
+            "top_affinity": -9.347,
+            "all_affinities": [
+              -9.347,
+              -8.992,
+              -8.968,
+              -8.91,
+              -8.17,
+              -8.082,
+              -7.971,
+              -7.784,
+              -7.609
+            ],
+            "centroid": [
+              477.6879,
+              41.875099999999996,
+              989.5654999999999
+            ],
+            "centroid_dist_to_991_A": 2.3058590741395464,
+            "poses_within_5A_of_991": "8/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE46A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "VAL113B",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 1.6147958281673414,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf02",
+            "top_affinity": -9.345,
+            "all_affinities": [
+              -9.345,
+              -9.299,
+              -8.699,
+              -8.247,
+              -8.15,
+              -7.769,
+              -6.765,
+              -6.718,
+              -6.605
+            ],
+            "centroid": [
+              477.6222333333333,
+              41.87296666666667,
+              989.3050333333333
+            ],
+            "centroid_dist_to_991_A": 2.0438200966918108,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE46A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 1.6765131374373399,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf03",
+            "top_affinity": -9.942,
+            "all_affinities": [
+              -9.942,
+              -9.12,
+              -8.809,
+              -8.634,
+              -8.16,
+              -8.026,
+              -7.868,
+              -7.512
+            ],
+            "centroid": [
+              477.7705000000002,
+              41.467200000000005,
+              989.7492333333336
+            ],
+            "centroid_dist_to_991_A": 2.58711681639179,
+            "poses_within_5A_of_991": "8/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.17765997485833693,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf04",
+            "top_affinity": -10.018,
+            "all_affinities": [
+              -10.018,
+              -9.442,
+              -8.937,
+              -8.869,
+              -8.833,
+              -8.152,
+              -8.102,
+              -7.906,
+              -7.76
+            ],
+            "centroid": [
+              477.7506999999999,
+              41.46556666666667,
+              989.7886666666668
+            ],
+            "centroid_dist_to_991_A": 2.6151839392274363,
+            "poses_within_5A_of_991": "9/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.19777259668619696,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf05",
+            "top_affinity": -8.872,
+            "all_affinities": [
+              -8.872,
+              -7.855,
+              -7.639,
+              -6.856,
+              -6.8,
+              -6.736,
+              -6.695,
+              -6.495,
+              -6.235
+            ],
+            "centroid": [
+              477.1943333333333,
+              41.57619999999999,
+              990.5997000000001
+            ],
+            "centroid_dist_to_991_A": 3.2203436071994793,
+            "poses_within_5A_of_991": "4/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A"
+            ],
+            "rmsd_to_original_top_pose_A": 10.221222544294786,
+            "cluster": 1
+          },
+          {
+            "label": "ozanimod_conf06",
+            "top_affinity": -10.026,
+            "all_affinities": [
+              -10.026,
+              -9.453,
+              -8.866,
+              -8.719,
+              -8.691,
+              -8.564,
+              -7.896,
+              -7.741,
+              -7.688
+            ],
+            "centroid": [
+              477.8429333333333,
+              41.54189999999999,
+              989.8678333333334
+            ],
+            "centroid_dist_to_991_A": 2.7010398764285597,
+            "poses_within_5A_of_991": "9/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.45025503883909135,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf07",
+            "top_affinity": -8.9,
+            "all_affinities": [
+              -8.9,
+              -8.393,
+              -8.217,
+              -7.882,
+              -7.763,
+              -6.949,
+              -6.915,
+              -6.885,
+              -6.602
+            ],
+            "centroid": [
+              477.14893333333333,
+              41.54696666666667,
+              990.6196666666667
+            ],
+            "centroid_dist_to_991_A": 3.240090426905313,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A"
+            ],
+            "rmsd_to_original_top_pose_A": 10.226838467157554,
+            "cluster": 1
+          },
+          {
+            "label": "ozanimod_conf08",
+            "top_affinity": -10.03,
+            "all_affinities": [
+              -10.03,
+              -9.574,
+              -9.232,
+              -8.869,
+              -8.817,
+              -8.582,
+              -7.803,
+              -7.702,
+              -7.471
+            ],
+            "centroid": [
+              477.72666666666663,
+              41.42576666666667,
+              989.7578000000004
+            ],
+            "centroid_dist_to_991_A": 2.5902764088348995,
+            "poses_within_5A_of_991": "8/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.16891506741555143,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf09",
+            "top_affinity": -9.968,
+            "all_affinities": [
+              -9.968,
+              -9.347,
+              -9.009,
+              -8.707,
+              -7.804,
+              -7.558,
+              -7.527,
+              -7.276
+            ],
+            "centroid": [
+              477.6575333333333,
+              41.42686666666667,
+              989.7252000000001
+            ],
+            "centroid_dist_to_991_A": 2.536747003392094,
+            "poses_within_5A_of_991": "6/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY19A",
+              "GLY28A",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE27A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.36078627098787425,
+            "cluster": 0
+          },
+          {
+            "label": "ozanimod_conf10",
+            "top_affinity": -9.475,
+            "all_affinities": [
+              -9.475,
+              -9.421,
+              -8.797,
+              -8.392,
+              -8.388,
+              -8.064,
+              -7.7,
+              -7.597,
+              -7.493
+            ],
+            "centroid": [
+              477.3935333333333,
+              41.86063333333334,
+              989.4078333333333
+            ],
+            "centroid_dist_to_991_A": 2.0610659402113707,
+            "poses_within_5A_of_991": "8/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE46A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "VAL113B",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 2.4700599183015757,
+            "cluster": 2
+          }
+        ]
+      }
+    },
+    "eltrombopag": {
+      "name_ko": "엘트롬보팍",
+      "slug": "chembl461101",
+      "chembl_id": "CHEMBL461101",
+      "smiles": "CC1=NN(c2ccc(C)c(C)c2)C(=O)/C1=N\\Nc1cccc(-c2cccc(C(=O)O)c2)c1O",
+      "expansion_rank_of_1242": 4,
+      "expansion_top_affinity": -10.458,
+      "seed_robustness": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.458,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -10.406200000000002,
+          "sd_sample": 0.12269963325128604,
+          "median": -10.454,
+          "min": -10.492,
+          "max": -10.19,
+          "range": 0.3020000000000014
+        },
+        "n_stronger_than_original": 2,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 1.90150764096551,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 3.2517162596631914,
+          "sd_sample": 4.111719073661698,
+          "median": 0.07722272642147879,
+          "min": 0.05433314742484644,
+          "max": 8.049028876112004,
+          "range": 7.994695728687158
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 1.6556729770106684,
+          "sd_sample": 3.5551199942215708,
+          "median": 0.07300477360897373,
+          "min": 0.03723186969804646,
+          "max": 8.015189438015348,
+          "range": 7.977957568317302
+        },
+        "n_within_2A_of_original_pose": 4,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 4,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_202"
+            ],
+            "mean_top_affinity": -10.46025
+          },
+          {
+            "cluster": 1,
+            "size": 1,
+            "members": [
+              "seed_101"
+            ],
+            "mean_top_affinity": -10.19
+          }
+        ],
+        "dominant_cluster_fraction": 0.8,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 0.765692007797271,
+          "sd_sample": 0.26958719001451564,
+          "median": 0.9473684210526315,
+          "min": 0.4444444444444444,
+          "max": 1.0,
+          "range": 0.5555555555555556
+        },
+        "contacts_in_at_least_half": {
+          "VAL11A": 5,
+          "ARG83B": 5,
+          "ARG107B": 5,
+          "ASN111B": 5,
+          "ASP88A": 5,
+          "LEU18A": 5,
+          "LYS29A": 5,
+          "VAL81B": 5,
+          "ILE46A": 5,
+          "VAL113B": 5,
+          "LYS31A": 5,
+          "HIS109B": 5,
+          "THR21A": 4,
+          "GLY19A": 4,
+          "ASN110B": 4,
+          "ASP20A": 4,
+          "ILE115B": 4,
+          "PHE90A": 4
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -10.433,
+            "all_affinities": [
+              -10.433,
+              -10.332,
+              -8.956,
+              -8.945,
+              -8.918,
+              -8.795,
+              -8.388,
+              -8.369,
+              -8.225
+            ],
+            "centroid": [
+              474.1838484848484,
+              41.45563636363637,
+              985.6011515151513
+            ],
+            "centroid_dist_to_991_A": 3.2863757203042954,
+            "poses_within_5A_of_991": "5/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASP20A",
+              "ASP88A",
+              "GLY19A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.08371343616133618,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -10.462,
+            "all_affinities": [
+              -10.462,
+              -10.367,
+              -8.972,
+              -8.972,
+              -8.945,
+              -8.94,
+              -8.749,
+              -8.746,
+              -8.393
+            ],
+            "centroid": [
+              474.1871818181818,
+              41.49078787878788,
+              985.6547878787877
+            ],
+            "centroid_dist_to_991_A": 3.2459939641825906,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASP20A",
+              "ASP88A",
+              "GLY19A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.07300477360897373,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -10.454,
+            "all_affinities": [
+              -10.454,
+              -10.357,
+              -8.965,
+              -8.962,
+              -8.921,
+              -8.562,
+              -8.233,
+              -8.184,
+              -7.86
+            ],
+            "centroid": [
+              474.18651515151515,
+              41.46530303030304,
+              985.6407272727274
+            ],
+            "centroid_dist_to_991_A": 3.2598672203230015,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASP20A",
+              "ASP88A",
+              "GLY19A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.03723186969804646,
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -10.19,
+            "all_affinities": [
+              -10.19,
+              -8.831,
+              -8.755,
+              -8.589,
+              -8.398,
+              -8.256,
+              -8.114,
+              -7.852,
+              -7.637
+            ],
+            "centroid": [
+              477.07163636363634,
+              41.882303030303035,
+              989.3943636363637
+            ],
+            "centroid_dist_to_991_A": 1.9748757179976533,
+            "poses_within_5A_of_991": "4/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "THR106B",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 8.015189438015348,
+            "cluster": 1
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -10.492,
+            "all_affinities": [
+              -10.492,
+              -10.305,
+              -8.989,
+              -8.988,
+              -8.969,
+              -8.906,
+              -8.841,
+              -8.663,
+              -8.526
+            ],
+            "centroid": [
+              474.196787878788,
+              41.446666666666644,
+              985.6566060606061
+            ],
+            "centroid_dist_to_991_A": 3.2469462887751055,
+            "poses_within_5A_of_991": "7/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "GLY19A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.06922536756963868,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 1.0053589869924209,
+        "median": 1.8054157973231444,
+        "max": 2.4873125290980056
+      },
+      "conformer_consistency": {
+        "symmetry_permutations": 1,
+        "original_top_affinity": -10.458,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -10.4268,
+          "sd_sample": 0.10988559707461412,
+          "median": -10.409,
+          "min": -10.55,
+          "max": -10.225,
+          "range": 0.32500000000000107
+        },
+        "n_stronger_than_original": 4,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 2.241777013815041,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 4.475101795575698,
+          "sd_sample": 3.929049559650909,
+          "median": 8.04483855046392,
+          "min": 0.05877847472423809,
+          "max": 8.184736946218115,
+          "range": 8.125958471493876
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 3.5842539129646696,
+          "sd_sample": 3.7994463706401924,
+          "median": 0.8346106217795826,
+          "min": 0.30566544396834433,
+          "max": 8.028496853538202,
+          "range": 7.722831409569858
+        },
+        "n_within_2A_of_original_pose": 6,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 6,
+            "members": [
+              "eltrombopag_conf01",
+              "eltrombopag_conf03",
+              "eltrombopag_conf05",
+              "eltrombopag_conf06",
+              "eltrombopag_conf08",
+              "eltrombopag_conf10"
+            ],
+            "mean_top_affinity": -10.494166666666667
+          },
+          {
+            "cluster": 1,
+            "size": 4,
+            "members": [
+              "eltrombopag_conf02",
+              "eltrombopag_conf04",
+              "eltrombopag_conf07",
+              "eltrombopag_conf09"
+            ],
+            "mean_top_affinity": -10.32575
+          }
+        ],
+        "dominant_cluster_fraction": 0.6,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.7435403608736944,
+          "sd_sample": 0.21171177668419075,
+          "median": 0.56,
+          "min": 0.5384615384615384,
+          "max": 1.0,
+          "range": 0.46153846153846156
+        },
+        "contacts_in_at_least_half": {
+          "VAL11A": 10,
+          "ARG83B": 10,
+          "ASN48A": 10,
+          "ARG107B": 10,
+          "ASN111B": 10,
+          "LEU18A": 10,
+          "ASP88A": 10,
+          "LYS29A": 10,
+          "PHE90A": 10,
+          "VAL81B": 10,
+          "ILE46A": 10,
+          "VAL113B": 10,
+          "LYS31A": 10,
+          "HIS109B": 10,
+          "THR21A": 6,
+          "ASN110B": 6,
+          "ASP20A": 5
+        },
+        "rows": [
+          {
+            "label": "eltrombopag_conf01",
+            "top_affinity": -10.543,
+            "all_affinities": [
+              -10.543,
+              -10.447,
+              -9.176,
+              -9.066,
+              -8.987,
+              -8.941,
+              -8.789,
+              -8.779,
+              -8.629
+            ],
+            "centroid": [
+              474.36481818181807,
+              41.678090909090905,
+              985.8611212121214
+            ],
+            "centroid_dist_to_991_A": 2.952234842238068,
+            "poses_within_5A_of_991": "7/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8404535932603534,
+            "cluster": 0
+          },
+          {
+            "label": "eltrombopag_conf02",
+            "top_affinity": -10.312,
+            "all_affinities": [
+              -10.312,
+              -8.939,
+              -8.862,
+              -8.72,
+              -8.613,
+              -8.508,
+              -8.287,
+              -8.243,
+              -8.219
+            ],
+            "centroid": [
+              477.00951515151513,
+              41.90490909090909,
+              989.5055151515154
+            ],
+            "centroid_dist_to_991_A": 2.0732924321240924,
+            "poses_within_5A_of_991": "4/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 8.028496853538202,
+            "cluster": 1
+          },
+          {
+            "label": "eltrombopag_conf03",
+            "top_affinity": -10.55,
+            "all_affinities": [
+              -10.55,
+              -10.291,
+              -9.219,
+              -9.058,
+              -8.858,
+              -8.801,
+              -8.507,
+              -8.387,
+              -8.338
+            ],
+            "centroid": [
+              474.39493939393935,
+              41.69469696969698,
+              985.9058787878787
+            ],
+            "centroid_dist_to_991_A": 2.9004442589761834,
+            "poses_within_5A_of_991": "5/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7773170836182971,
+            "cluster": 0
+          },
+          {
+            "label": "eltrombopag_conf04",
+            "top_affinity": -10.363,
+            "all_affinities": [
+              -10.363,
+              -10.348,
+              -8.877,
+              -8.714,
+              -8.656,
+              -8.431,
+              -8.23,
+              -8.177,
+              -7.895
+            ],
+            "centroid": [
+              476.9866363636364,
+              41.904696969696964,
+              989.3495151515152
+            ],
+            "centroid_dist_to_991_A": 1.9172992677196847,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 7.9395464281562464,
+            "cluster": 1
+          },
+          {
+            "label": "eltrombopag_conf05",
+            "top_affinity": -10.508,
+            "all_affinities": [
+              -10.508,
+              -10.454,
+              -9.175,
+              -9.004,
+              -8.956,
+              -8.903,
+              -8.773,
+              -8.354,
+              -8.349
+            ],
+            "centroid": [
+              474.39518181818187,
+              41.68251515151516,
+              985.9043333333334
+            ],
+            "centroid_dist_to_991_A": 2.9031348676864366,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8287676502988117,
+            "cluster": 0
+          },
+          {
+            "label": "eltrombopag_conf06",
+            "top_affinity": -10.406,
+            "all_affinities": [
+              -10.406,
+              -10.13,
+              -8.95,
+              -8.839,
+              -8.657,
+              -8.631,
+              -8.458,
+              -8.364,
+              -8.277
+            ],
+            "centroid": [
+              474.1954848484848,
+              41.52090909090909,
+              985.5339090909091
+            ],
+            "centroid_dist_to_991_A": 3.302140985446045,
+            "poses_within_5A_of_991": "4/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.30566544396834433,
+            "cluster": 0
+          },
+          {
+            "label": "eltrombopag_conf07",
+            "top_affinity": -10.403,
+            "all_affinities": [
+              -10.403,
+              -9.158,
+              -8.723,
+              -8.449,
+              -8.44,
+              -8.272,
+              -8.248,
+              -7.866,
+              -7.546
+            ],
+            "centroid": [
+              477.00960606060613,
+              41.997303030303016,
+              989.4833636363636
+            ],
+            "centroid_dist_to_991_A": 2.0411455616080625,
+            "poses_within_5A_of_991": "4/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 7.991164416233261,
+            "cluster": 1
+          },
+          {
+            "label": "eltrombopag_conf08",
+            "top_affinity": -10.546,
+            "all_affinities": [
+              -10.546,
+              -10.436,
+              -9.006,
+              -8.999,
+              -8.959,
+              -8.887,
+              -8.704,
+              -8.425
+            ],
+            "centroid": [
+              474.36148484848496,
+              41.659030303030306,
+              985.8881212121214
+            ],
+            "centroid_dist_to_991_A": 2.9437519651454127,
+            "poses_within_5A_of_991": "5/8",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8066491107531126,
+            "cluster": 0
+          },
+          {
+            "label": "eltrombopag_conf09",
+            "top_affinity": -10.225,
+            "all_affinities": [
+              -10.225,
+              -9.013,
+              -8.907,
+              -8.774,
+              -8.685,
+              -8.629,
+              -8.488,
+              -8.224,
+              -7.846
+            ],
+            "centroid": [
+              477.0486060606061,
+              41.945545454545446,
+              989.4549696969697
+            ],
+            "centroid_dist_to_991_A": 2.022912844342084,
+            "poses_within_5A_of_991": "5/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY25A",
+              "GLY28A",
+              "HIS109B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE112B",
+              "PHE27A",
+              "PHE90A",
+              "THR106B",
+              "THR26A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 8.012499141020141,
+            "cluster": 1
+          },
+          {
+            "label": "eltrombopag_conf10",
+            "top_affinity": -10.412,
+            "all_affinities": [
+              -10.412,
+              -10.26,
+              -9.021,
+              -8.927,
+              -8.877,
+              -8.861,
+              -8.805,
+              -8.323,
+              -8.046
+            ],
+            "centroid": [
+              474.2078787878789,
+              41.52378787878789,
+              985.5665454545455
+            ],
+            "centroid_dist_to_991_A": 3.2728140415471274,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG107B",
+              "ARG83B",
+              "ASN110B",
+              "ASN111B",
+              "ASN48A",
+              "ASP20A",
+              "ASP88A",
+              "HIS109B",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "THR21A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.3119794087999271,
+            "cluster": 0
+          }
+        ]
+      }
+    },
+    "tecovirimat": {
+      "name_ko": "테코비리마트",
+      "slug": "chembl1257073",
+      "chembl_id": "CHEMBL1257073",
+      "smiles": "O=C(NN1C(=O)[C@@H]2[C@@H]3C=C[C@@H]([C@H]4C[C@@H]34)[C@@H]2C1=O)c1ccc(C(F)(F)F)cc1",
+      "expansion_rank_of_1242": 16,
+      "expansion_top_affinity": -9.553,
+      "seed_robustness": {
+        "symmetry_permutations": 24,
+        "original_top_affinity": -9.553,
+        "top_score_distribution": {
+          "n": 5,
+          "mean": -9.5504,
+          "sd_sample": 0.004037325847637276,
+          "median": -9.55,
+          "min": -9.555,
+          "max": -9.546,
+          "range": 0.009000000000000341
+        },
+        "n_stronger_than_original": 2,
+        "n_within_0p5_of_original": 5,
+        "centroid_rms_spread_A": 0.011214168972028444,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 10,
+          "mean": 0.026697010383432855,
+          "sd_sample": 0.007121173979144662,
+          "median": 0.027881261834402465,
+          "min": 0.01570798334418607,
+          "max": 0.0370695042878568,
+          "range": 0.021361520943670727
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 5,
+          "mean": 0.029159200451757766,
+          "sd_sample": 0.008108088620772506,
+          "median": 0.03258777321270481,
+          "min": 0.017795130420053866,
+          "max": 0.0377624151769851,
+          "range": 0.019967284756931235
+        },
+        "n_within_2A_of_original_pose": 5,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 5,
+            "members": [
+              "seed_11",
+              "seed_23",
+              "seed_47",
+              "seed_101",
+              "seed_202"
+            ],
+            "mean_top_affinity": -9.5504
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 10,
+          "mean": 1.0,
+          "sd_sample": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "range": 0.0
+        },
+        "contacts_in_at_least_half": {
+          "VAL11A": 5,
+          "ARG83B": 5,
+          "ASN48A": 5,
+          "VAL24A": 5,
+          "ILE115B": 5,
+          "ASN111B": 5,
+          "LEU18A": 5,
+          "LYS29A": 5,
+          "ASP88A": 5,
+          "PHE90A": 5,
+          "GLY28A": 5,
+          "LEU47A": 5,
+          "VAL81B": 5,
+          "ILE46A": 5,
+          "VAL113B": 5,
+          "LYS31A": 5
+        },
+        "rows": [
+          {
+            "label": "seed_11",
+            "top_affinity": -9.555,
+            "all_affinities": [
+              -9.555,
+              -9.026,
+              -8.967,
+              -7.546,
+              -6.885
+            ],
+            "centroid": [
+              477.8434814814814,
+              42.000259259259245,
+              989.8231851851854
+            ],
+            "centroid_dist_to_991_A": 2.5902230893496903,
+            "poses_within_5A_of_991": "4/5",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.017795130420053866,
+            "cluster": 0
+          },
+          {
+            "label": "seed_23",
+            "top_affinity": -9.554,
+            "all_affinities": [
+              -9.554,
+              -9.018,
+              -8.261,
+              -7.969,
+              -7.471,
+              -7.449,
+              -7.323,
+              -6.889
+            ],
+            "centroid": [
+              477.8615185185185,
+              41.99840740740741,
+              989.8404074074074
+            ],
+            "centroid_dist_to_991_A": 2.6133760566589097,
+            "poses_within_5A_of_991": "7/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.0377624151769851,
+            "cluster": 0
+          },
+          {
+            "label": "seed_47",
+            "top_affinity": -9.546,
+            "all_affinities": [
+              -9.546,
+              -9.002,
+              -8.908,
+              -8.495,
+              -7.937,
+              -7.467,
+              -7.458,
+              -6.556
+            ],
+            "centroid": [
+              477.8360740740741,
+              42.00066666666666,
+              989.8318888888886
+            ],
+            "centroid_dist_to_991_A": 2.5951492456329577,
+            "poses_within_5A_of_991": "6/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.023935097428030128,
+            "cluster": 0
+          },
+          {
+            "label": "seed_101",
+            "top_affinity": -9.547,
+            "all_affinities": [
+              -9.547,
+              -9.024,
+              -8.984,
+              -8.512,
+              -8.323,
+              -8.012,
+              -7.286,
+              -7.177,
+              -6.882
+            ],
+            "centroid": [
+              477.8401481481481,
+              42.00437037037037,
+              989.830259259259
+            ],
+            "centroid_dist_to_991_A": 2.595047380609794,
+            "poses_within_5A_of_991": "7/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.03371558602101494,
+            "cluster": 0
+          },
+          {
+            "label": "seed_202",
+            "top_affinity": -9.55,
+            "all_affinities": [
+              -9.55,
+              -8.681,
+              -8.61,
+              -8.012,
+              -7.555,
+              -6.871,
+              -6.665,
+              -6.572,
+              -6.556
+            ],
+            "centroid": [
+              477.83614814814814,
+              41.998000000000005,
+              989.8345925925926
+            ],
+            "centroid_dist_to_991_A": 2.5978336086459355,
+            "poses_within_5A_of_991": "5/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.03258777321270481,
+            "cluster": 0
+          }
+        ]
+      },
+      "conformer_input_diversity": {
+        "min": 0.7790637873722261,
+        "median": 1.1418787818331164,
+        "max": 1.5887947060662881
+      },
+      "conformer_consistency": {
+        "symmetry_permutations": 24,
+        "original_top_affinity": -9.553,
+        "top_score_distribution": {
+          "n": 10,
+          "mean": -9.878599999999999,
+          "sd_sample": 0.1876054962473709,
+          "median": -9.946,
+          "min": -10.053,
+          "max": -9.556,
+          "range": 0.49700000000000166
+        },
+        "n_stronger_than_original": 10,
+        "n_within_0p5_of_original": 10,
+        "centroid_rms_spread_A": 0.4817301525507952,
+        "pairwise_top_pose_rmsd_A": {
+          "n": 45,
+          "mean": 0.9960705495058086,
+          "sd_sample": 0.7846122020280651,
+          "median": 0.7241999672691181,
+          "min": 0.019504985117762188,
+          "max": 2.0926844181753905,
+          "range": 2.0731794330576285
+        },
+        "rmsd_to_original_top_pose_A": {
+          "n": 10,
+          "mean": 0.8651028213397449,
+          "sd_sample": 0.6470676505860818,
+          "median": 0.7508525383395454,
+          "min": 0.04865258548189208,
+          "max": 1.9709409390403276,
+          "range": 1.9222883535584356
+        },
+        "n_within_2A_of_original_pose": 10,
+        "clusters_at_2A": [
+          {
+            "cluster": 0,
+            "size": 10,
+            "members": [
+              "tecovirimat_conf01",
+              "tecovirimat_conf02",
+              "tecovirimat_conf03",
+              "tecovirimat_conf04",
+              "tecovirimat_conf05",
+              "tecovirimat_conf06",
+              "tecovirimat_conf07",
+              "tecovirimat_conf08",
+              "tecovirimat_conf09",
+              "tecovirimat_conf10"
+            ],
+            "mean_top_affinity": -9.878599999999999
+          }
+        ],
+        "dominant_cluster_fraction": 1.0,
+        "contact_jaccard_pairwise": {
+          "n": 45,
+          "mean": 0.9343137254901961,
+          "sd_sample": 0.06119669747373921,
+          "median": 0.9375,
+          "min": 0.8235294117647058,
+          "max": 1.0,
+          "range": 0.17647058823529416
+        },
+        "contacts_in_at_least_half": {
+          "VAL11A": 10,
+          "ARG83B": 10,
+          "ASN48A": 10,
+          "ILE115B": 10,
+          "ASN111B": 10,
+          "LEU18A": 10,
+          "LYS29A": 10,
+          "ASP88A": 10,
+          "PHE90A": 10,
+          "GLY28A": 10,
+          "VAL81B": 10,
+          "ILE46A": 10,
+          "VAL113B": 10,
+          "LYS31A": 10,
+          "LEU47A": 8
+        },
+        "rows": [
+          {
+            "label": "tecovirimat_conf01",
+            "top_affinity": -9.556,
+            "all_affinities": [
+              -9.556,
+              -8.926,
+              -8.75,
+              -8.256,
+              -8.034,
+              -7.546,
+              -7.492,
+              -6.868,
+              -6.587
+            ],
+            "centroid": [
+              477.863111111111,
+              41.99840740740741,
+              989.8406296296295
+            ],
+            "centroid_dist_to_991_A": 2.614229116073232,
+            "poses_within_5A_of_991": "7/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.04865258548189208,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf02",
+            "top_affinity": -9.562,
+            "all_affinities": [
+              -9.562,
+              -8.972,
+              -8.697,
+              -7.954,
+              -7.486,
+              -6.895,
+              -6.879,
+              -6.6
+            ],
+            "centroid": [
+              477.8832592592593,
+              41.99862962962965,
+              989.8404074074076
+            ],
+            "centroid_dist_to_991_A": 2.622315158176344,
+            "poses_within_5A_of_991": "5/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL24A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.08624963768039769,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf03",
+            "top_affinity": -9.828,
+            "all_affinities": [
+              -9.828,
+              -9.721,
+              -8.916,
+              -8.463,
+              -7.883,
+              -6.875
+            ],
+            "centroid": [
+              478.39470370370367,
+              42.05,
+              990.7560740740743
+            ],
+            "centroid_dist_to_991_A": 3.6647733892269283,
+            "poses_within_5A_of_991": "5/6",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 1.9627922665125466,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf04",
+            "top_affinity": -9.816,
+            "all_affinities": [
+              -9.816,
+              -9.697,
+              -8.394,
+              -7.962,
+              -7.401,
+              -6.859
+            ],
+            "centroid": [
+              478.3545925925926,
+              42.062333333333335,
+              990.8159629629632
+            ],
+            "centroid_dist_to_991_A": 3.7012008471889755,
+            "poses_within_5A_of_991": "5/6",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LYS29A",
+              "LYS31A",
+              "LYS51A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 1.9709409390403276,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf05",
+            "top_affinity": -10.006,
+            "all_affinities": [
+              -10.006,
+              -9.673,
+              -8.921,
+              -8.742,
+              -8.404,
+              -7.636
+            ],
+            "centroid": [
+              478.1904444444444,
+              42.2385925925926,
+              989.6226666666668
+            ],
+            "centroid_dist_to_991_A": 2.573372050492752,
+            "poses_within_5A_of_991": "6/6",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7500011111102907,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf06",
+            "top_affinity": -10.053,
+            "all_affinities": [
+              -10.053,
+              -9.691,
+              -8.882,
+              -8.395,
+              -7.675
+            ],
+            "centroid": [
+              478.1989259259259,
+              42.22766666666667,
+              989.617851851852
+            ],
+            "centroid_dist_to_991_A": 2.5737229920200924,
+            "poses_within_5A_of_991": "5/5",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7517039655688,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf07",
+            "top_affinity": -9.956,
+            "all_affinities": [
+              -9.956,
+              -9.061,
+              -9.015,
+              -8.643,
+              -8.086,
+              -7.623,
+              -7.449,
+              -7.222
+            ],
+            "centroid": [
+              478.31437037037034,
+              42.14137037037037,
+              989.7254074074075
+            ],
+            "centroid_dist_to_991_A": 2.726949531993184,
+            "poses_within_5A_of_991": "6/8",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8054027747839172,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf08",
+            "top_affinity": -9.936,
+            "all_affinities": [
+              -9.936,
+              -9.03,
+              -8.947,
+              -8.862,
+              -8.38,
+              -7.556,
+              -7.267,
+              -7.173,
+              -6.971
+            ],
+            "centroid": [
+              478.3180370370371,
+              42.13011111111112,
+              989.7343333333332
+            ],
+            "centroid_dist_to_991_A": 2.73658464654876,
+            "poses_within_5A_of_991": "6/9",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.8043194500804857,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf09",
+            "top_affinity": -10.046,
+            "all_affinities": [
+              -10.046,
+              -9.728,
+              -8.922,
+              -8.423,
+              -7.729,
+              -7.444,
+              -7.083
+            ],
+            "centroid": [
+              478.1714444444445,
+              42.2382962962963,
+              989.6333333333334
+            ],
+            "centroid_dist_to_991_A": 2.5721047069870866,
+            "poses_within_5A_of_991": "7/7",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7233085505227068,
+            "cluster": 0
+          },
+          {
+            "label": "tecovirimat_conf10",
+            "top_affinity": -10.027,
+            "all_affinities": [
+              -10.027,
+              -9.734,
+              -9.411,
+              -8.935,
+              -8.416,
+              -7.672,
+              -7.048
+            ],
+            "centroid": [
+              478.19933333333324,
+              42.243481481481496,
+              989.6402592592591
+            ],
+            "centroid_dist_to_991_A": 2.593083720174569,
+            "poses_within_5A_of_991": "7/7",
+            "contacts_4p5A": [
+              "ARG83B",
+              "ASN111B",
+              "ASN48A",
+              "ASP88A",
+              "GLY28A",
+              "ILE115B",
+              "ILE46A",
+              "LEU18A",
+              "LEU47A",
+              "LYS29A",
+              "LYS31A",
+              "PHE90A",
+              "VAL113B",
+              "VAL11A",
+              "VAL81B"
+            ],
+            "rmsd_to_original_top_pose_A": 0.7476569326160843,
+            "cluster": 0
+          }
+        ]
+      }
+    }
+  },
+  "mm_gbsa": [
+    {
+      "key": "ozanimod",
+      "slug": "chembl3707246",
+      "name": "ozanimod",
+      "role": "new_candidate_expansion",
+      "vina_top": -9.887,
+      "dG_kcal": -27.05,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -27.05
+      },
+      "min_time_s": 52.7,
+      "E_complex_kcal": -17367.24,
+      "E_receptor_kcal": -17428.64,
+      "E_ligand_kcal": 88.45
+    },
+    {
+      "key": "eltrombopag",
+      "slug": "chembl461101",
+      "name": "eltrombopag",
+      "role": "new_candidate_expansion",
+      "vina_top": -10.458,
+      "dG_kcal": 1.06,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": 1.06
+      },
+      "min_time_s": 54.0,
+      "E_complex_kcal": -17454.8,
+      "E_receptor_kcal": -17535.18,
+      "E_ligand_kcal": 79.32
+    },
+    {
+      "key": "tecovirimat",
+      "slug": "chembl1257073",
+      "name": "tecovirimat",
+      "role": "new_candidate_expansion",
+      "vina_top": -9.553,
+      "dG_kcal": -1.68,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -1.68
+      },
+      "min_time_s": 55.7,
+      "E_complex_kcal": -17527.24,
+      "E_receptor_kcal": -17567.08,
+      "E_ligand_kcal": 41.53
+    },
+    {
+      "key": "compound_991",
+      "slug": "compound_991",
+      "name": "compound 991",
+      "role": "reference_activator",
+      "vina_top": -11.026,
+      "dG_kcal": -48.26,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -48.26
+      },
+      "min_time_s": 52.7,
+      "E_complex_kcal": -17616.91,
+      "E_receptor_kcal": -17548.44,
+      "E_ligand_kcal": -20.21,
+      "cached_ampk_json_dG_kcal": -47.2
+    },
+    {
+      "key": "srt1720",
+      "slug": "srt1720",
+      "name": "SRT1720",
+      "role": "previous_consensus_candidate",
+      "vina_top": -8.998,
+      "dG_kcal": -17.44,
+      "charge_method": "mmff94",
+      "min_steps": 20,
+      "poses": {
+        "1": -17.44
+      },
+      "min_time_s": 52.7,
+      "E_complex_kcal": -17383.75,
+      "E_receptor_kcal": -17533.71,
+      "E_ligand_kcal": 167.39,
+      "cached_ampk_json_dG_kcal": -21.24
+    }
+  ]
+}

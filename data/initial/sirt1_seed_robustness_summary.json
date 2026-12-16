@@ -1,0 +1,2027 @@
+[
+  {
+    "slug": "17alpha-estradiol",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -5.796,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.796
+      },
+      {
+        "pose": 2,
+        "affinity": -5.573
+      },
+      {
+        "pose": 3,
+        "affinity": -5.372
+      },
+      {
+        "pose": 4,
+        "affinity": -5.346
+      },
+      {
+        "pose": 5,
+        "affinity": -5.228
+      },
+      {
+        "pose": 6,
+        "affinity": -5.205
+      },
+      {
+        "pose": 7,
+        "affinity": -5.095
+      },
+      {
+        "pose": 8,
+        "affinity": -5.049
+      },
+      {
+        "pose": 9,
+        "affinity": -4.975
+      }
+    ],
+    "seconds": 8.9
+  },
+  {
+    "slug": "17alpha-estradiol",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -5.782,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.782
+      },
+      {
+        "pose": 2,
+        "affinity": -5.531
+      },
+      {
+        "pose": 3,
+        "affinity": -5.336
+      },
+      {
+        "pose": 4,
+        "affinity": -5.225
+      },
+      {
+        "pose": 5,
+        "affinity": -5.167
+      },
+      {
+        "pose": 6,
+        "affinity": -5.03
+      },
+      {
+        "pose": 7,
+        "affinity": -4.951
+      },
+      {
+        "pose": 8,
+        "affinity": -4.828
+      },
+      {
+        "pose": 9,
+        "affinity": -4.775
+      }
+    ],
+    "seconds": 9.4
+  },
+  {
+    "slug": "17alpha-estradiol",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -5.8,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.8
+      },
+      {
+        "pose": 2,
+        "affinity": -5.552
+      },
+      {
+        "pose": 3,
+        "affinity": -5.354
+      },
+      {
+        "pose": 4,
+        "affinity": -5.243
+      },
+      {
+        "pose": 5,
+        "affinity": -5.158
+      },
+      {
+        "pose": 6,
+        "affinity": -5.124
+      },
+      {
+        "pose": 7,
+        "affinity": -4.978
+      },
+      {
+        "pose": 8,
+        "affinity": -4.807
+      },
+      {
+        "pose": 9,
+        "affinity": -4.716
+      }
+    ],
+    "seconds": 8.6
+  },
+  {
+    "slug": "17alpha-estradiol",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -5.779,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.779
+      },
+      {
+        "pose": 2,
+        "affinity": -5.557
+      },
+      {
+        "pose": 3,
+        "affinity": -5.349
+      },
+      {
+        "pose": 4,
+        "affinity": -5.233
+      },
+      {
+        "pose": 5,
+        "affinity": -4.982
+      },
+      {
+        "pose": 6,
+        "affinity": -4.975
+      },
+      {
+        "pose": 7,
+        "affinity": -4.681
+      },
+      {
+        "pose": 8,
+        "affinity": -4.586
+      },
+      {
+        "pose": 9,
+        "affinity": -4.393
+      }
+    ],
+    "seconds": 7.8
+  },
+  {
+    "slug": "17alpha-estradiol",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -5.79,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.79
+      },
+      {
+        "pose": 2,
+        "affinity": -5.572
+      },
+      {
+        "pose": 3,
+        "affinity": -5.365
+      },
+      {
+        "pose": 4,
+        "affinity": -5.335
+      },
+      {
+        "pose": 5,
+        "affinity": -5.253
+      },
+      {
+        "pose": 6,
+        "affinity": -5.179
+      },
+      {
+        "pose": 7,
+        "affinity": -5.103
+      },
+      {
+        "pose": 8,
+        "affinity": -5.016
+      },
+      {
+        "pose": 9,
+        "affinity": -5.008
+      }
+    ],
+    "seconds": 8.5
+  },
+  {
+    "slug": "4tq",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -7.229,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.229
+      },
+      {
+        "pose": 2,
+        "affinity": -7.111
+      },
+      {
+        "pose": 3,
+        "affinity": -7.027
+      },
+      {
+        "pose": 4,
+        "affinity": -6.925
+      },
+      {
+        "pose": 5,
+        "affinity": -6.825
+      },
+      {
+        "pose": 6,
+        "affinity": -6.802
+      },
+      {
+        "pose": 7,
+        "affinity": -6.769
+      },
+      {
+        "pose": 8,
+        "affinity": -6.742
+      },
+      {
+        "pose": 9,
+        "affinity": -6.659
+      }
+    ],
+    "seconds": 58.4
+  },
+  {
+    "slug": "4tq",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -7.294,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.294
+      },
+      {
+        "pose": 2,
+        "affinity": -7.131
+      },
+      {
+        "pose": 3,
+        "affinity": -7.012
+      },
+      {
+        "pose": 4,
+        "affinity": -6.967
+      },
+      {
+        "pose": 5,
+        "affinity": -6.889
+      },
+      {
+        "pose": 6,
+        "affinity": -6.839
+      },
+      {
+        "pose": 7,
+        "affinity": -6.834
+      },
+      {
+        "pose": 8,
+        "affinity": -6.814
+      },
+      {
+        "pose": 9,
+        "affinity": -6.733
+      }
+    ],
+    "seconds": 56.7
+  },
+  {
+    "slug": "4tq",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -7.245,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.245
+      },
+      {
+        "pose": 2,
+        "affinity": -7.084
+      },
+      {
+        "pose": 3,
+        "affinity": -6.985
+      },
+      {
+        "pose": 4,
+        "affinity": -6.941
+      },
+      {
+        "pose": 5,
+        "affinity": -6.797
+      },
+      {
+        "pose": 6,
+        "affinity": -6.76
+      },
+      {
+        "pose": 7,
+        "affinity": -6.608
+      },
+      {
+        "pose": 8,
+        "affinity": -6.57
+      },
+      {
+        "pose": 9,
+        "affinity": -6.535
+      }
+    ],
+    "seconds": 58.5
+  },
+  {
+    "slug": "4tq",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -7.318,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.318
+      },
+      {
+        "pose": 2,
+        "affinity": -7.236
+      },
+      {
+        "pose": 3,
+        "affinity": -7.141
+      },
+      {
+        "pose": 4,
+        "affinity": -7.077
+      },
+      {
+        "pose": 5,
+        "affinity": -6.969
+      },
+      {
+        "pose": 6,
+        "affinity": -6.914
+      },
+      {
+        "pose": 7,
+        "affinity": -6.892
+      },
+      {
+        "pose": 8,
+        "affinity": -6.834
+      },
+      {
+        "pose": 9,
+        "affinity": -6.759
+      }
+    ],
+    "seconds": 57.6
+  },
+  {
+    "slug": "4tq",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -7.227,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.227
+      },
+      {
+        "pose": 2,
+        "affinity": -7.144
+      },
+      {
+        "pose": 3,
+        "affinity": -7.016
+      },
+      {
+        "pose": 4,
+        "affinity": -6.98
+      },
+      {
+        "pose": 5,
+        "affinity": -6.919
+      },
+      {
+        "pose": 6,
+        "affinity": -6.918
+      },
+      {
+        "pose": 7,
+        "affinity": -6.732
+      },
+      {
+        "pose": 8,
+        "affinity": -6.678
+      },
+      {
+        "pose": 9,
+        "affinity": -6.608
+      }
+    ],
+    "seconds": 55.8
+  },
+  {
+    "slug": "dasatinib",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -5.825,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.825
+      },
+      {
+        "pose": 2,
+        "affinity": -5.628
+      },
+      {
+        "pose": 3,
+        "affinity": -5.365
+      },
+      {
+        "pose": 4,
+        "affinity": -5.293
+      },
+      {
+        "pose": 5,
+        "affinity": -5.211
+      },
+      {
+        "pose": 6,
+        "affinity": -5.015
+      },
+      {
+        "pose": 7,
+        "affinity": -4.978
+      },
+      {
+        "pose": 8,
+        "affinity": -4.944
+      },
+      {
+        "pose": 9,
+        "affinity": -4.925
+      }
+    ],
+    "seconds": 68.7
+  },
+  {
+    "slug": "dasatinib",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -5.823,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.823
+      },
+      {
+        "pose": 2,
+        "affinity": -5.683
+      },
+      {
+        "pose": 3,
+        "affinity": -5.547
+      },
+      {
+        "pose": 4,
+        "affinity": -5.362
+      },
+      {
+        "pose": 5,
+        "affinity": -5.343
+      },
+      {
+        "pose": 6,
+        "affinity": -5.134
+      },
+      {
+        "pose": 7,
+        "affinity": -5.121
+      },
+      {
+        "pose": 8,
+        "affinity": -5.054
+      },
+      {
+        "pose": 9,
+        "affinity": -5.054
+      }
+    ],
+    "seconds": 66.4
+  },
+  {
+    "slug": "dasatinib",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -5.772,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.772
+      },
+      {
+        "pose": 2,
+        "affinity": -5.754
+      },
+      {
+        "pose": 3,
+        "affinity": -5.477
+      },
+      {
+        "pose": 4,
+        "affinity": -5.332
+      },
+      {
+        "pose": 5,
+        "affinity": -5.292
+      },
+      {
+        "pose": 6,
+        "affinity": -5.146
+      },
+      {
+        "pose": 7,
+        "affinity": -5.118
+      },
+      {
+        "pose": 8,
+        "affinity": -5.001
+      },
+      {
+        "pose": 9,
+        "affinity": -4.9
+      }
+    ],
+    "seconds": 68.1
+  },
+  {
+    "slug": "dasatinib",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -5.831,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.831
+      },
+      {
+        "pose": 2,
+        "affinity": -5.811
+      },
+      {
+        "pose": 3,
+        "affinity": -5.439
+      },
+      {
+        "pose": 4,
+        "affinity": -5.41
+      },
+      {
+        "pose": 5,
+        "affinity": -5.386
+      },
+      {
+        "pose": 6,
+        "affinity": -5.33
+      },
+      {
+        "pose": 7,
+        "affinity": -5.14
+      },
+      {
+        "pose": 8,
+        "affinity": -4.97
+      },
+      {
+        "pose": 9,
+        "affinity": -4.894
+      }
+    ],
+    "seconds": 68.3
+  },
+  {
+    "slug": "dasatinib",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -5.833,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.833
+      },
+      {
+        "pose": 2,
+        "affinity": -5.578
+      },
+      {
+        "pose": 3,
+        "affinity": -5.338
+      },
+      {
+        "pose": 4,
+        "affinity": -5.298
+      },
+      {
+        "pose": 5,
+        "affinity": -5.232
+      },
+      {
+        "pose": 6,
+        "affinity": -5.168
+      },
+      {
+        "pose": 7,
+        "affinity": -5.157
+      },
+      {
+        "pose": 8,
+        "affinity": -5.123
+      },
+      {
+        "pose": 9,
+        "affinity": -5.012
+      }
+    ],
+    "seconds": 68.0
+  },
+  {
+    "slug": "dehydroepiandrosterone",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -5.852,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.852
+      },
+      {
+        "pose": 2,
+        "affinity": -5.665
+      },
+      {
+        "pose": 3,
+        "affinity": -5.649
+      },
+      {
+        "pose": 4,
+        "affinity": -5.467
+      },
+      {
+        "pose": 5,
+        "affinity": -5.465
+      },
+      {
+        "pose": 6,
+        "affinity": -5.406
+      },
+      {
+        "pose": 7,
+        "affinity": -5.157
+      },
+      {
+        "pose": 8,
+        "affinity": -5.116
+      },
+      {
+        "pose": 9,
+        "affinity": -5.073
+      }
+    ],
+    "seconds": 7.6
+  },
+  {
+    "slug": "dehydroepiandrosterone",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -5.838,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.838
+      },
+      {
+        "pose": 2,
+        "affinity": -5.663
+      },
+      {
+        "pose": 3,
+        "affinity": -5.481
+      },
+      {
+        "pose": 4,
+        "affinity": -5.465
+      },
+      {
+        "pose": 5,
+        "affinity": -5.381
+      },
+      {
+        "pose": 6,
+        "affinity": -5.084
+      },
+      {
+        "pose": 7,
+        "affinity": -5.075
+      },
+      {
+        "pose": 8,
+        "affinity": -4.727
+      },
+      {
+        "pose": 9,
+        "affinity": -4.656
+      }
+    ],
+    "seconds": 7.9
+  },
+  {
+    "slug": "dehydroepiandrosterone",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -5.842,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.842
+      },
+      {
+        "pose": 2,
+        "affinity": -5.665
+      },
+      {
+        "pose": 3,
+        "affinity": -5.645
+      },
+      {
+        "pose": 4,
+        "affinity": -5.457
+      },
+      {
+        "pose": 5,
+        "affinity": -5.408
+      },
+      {
+        "pose": 6,
+        "affinity": -5.317
+      },
+      {
+        "pose": 7,
+        "affinity": -5.081
+      },
+      {
+        "pose": 8,
+        "affinity": -4.973
+      },
+      {
+        "pose": 9,
+        "affinity": -4.749
+      }
+    ],
+    "seconds": 7.7
+  },
+  {
+    "slug": "dehydroepiandrosterone",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -5.851,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.851
+      },
+      {
+        "pose": 2,
+        "affinity": -5.666
+      },
+      {
+        "pose": 3,
+        "affinity": -5.409
+      },
+      {
+        "pose": 4,
+        "affinity": -5.112
+      },
+      {
+        "pose": 5,
+        "affinity": -5.067
+      },
+      {
+        "pose": 6,
+        "affinity": -4.964
+      },
+      {
+        "pose": 7,
+        "affinity": -4.96
+      },
+      {
+        "pose": 8,
+        "affinity": -4.932
+      },
+      {
+        "pose": 9,
+        "affinity": -4.545
+      }
+    ],
+    "seconds": 7.3
+  },
+  {
+    "slug": "dehydroepiandrosterone",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -5.858,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.858
+      },
+      {
+        "pose": 2,
+        "affinity": -5.653
+      },
+      {
+        "pose": 3,
+        "affinity": -5.478
+      },
+      {
+        "pose": 4,
+        "affinity": -5.409
+      },
+      {
+        "pose": 5,
+        "affinity": -5.252
+      },
+      {
+        "pose": 6,
+        "affinity": -5.123
+      },
+      {
+        "pose": 7,
+        "affinity": -5.073
+      },
+      {
+        "pose": 8,
+        "affinity": -4.875
+      },
+      {
+        "pose": 9,
+        "affinity": -4.862
+      }
+    ],
+    "seconds": 6.9
+  },
+  {
+    "slug": "gate_input_4tq",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -6.65,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.65
+      },
+      {
+        "pose": 2,
+        "affinity": -6.487
+      },
+      {
+        "pose": 3,
+        "affinity": -6.468
+      },
+      {
+        "pose": 4,
+        "affinity": -6.421
+      },
+      {
+        "pose": 5,
+        "affinity": -6.321
+      },
+      {
+        "pose": 6,
+        "affinity": -6.32
+      },
+      {
+        "pose": 7,
+        "affinity": -6.268
+      },
+      {
+        "pose": 8,
+        "affinity": -6.014
+      },
+      {
+        "pose": 9,
+        "affinity": -5.985
+      }
+    ],
+    "seconds": 58.9
+  },
+  {
+    "slug": "gate_input_4tq",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -6.657,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.657
+      },
+      {
+        "pose": 2,
+        "affinity": -6.531
+      },
+      {
+        "pose": 3,
+        "affinity": -6.484
+      },
+      {
+        "pose": 4,
+        "affinity": -6.464
+      },
+      {
+        "pose": 5,
+        "affinity": -6.334
+      },
+      {
+        "pose": 6,
+        "affinity": -6.324
+      },
+      {
+        "pose": 7,
+        "affinity": -6.286
+      },
+      {
+        "pose": 8,
+        "affinity": -6.24
+      },
+      {
+        "pose": 9,
+        "affinity": -6.199
+      }
+    ],
+    "seconds": 56.4
+  },
+  {
+    "slug": "gate_input_4tq",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -6.668,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.668
+      },
+      {
+        "pose": 2,
+        "affinity": -6.529
+      },
+      {
+        "pose": 3,
+        "affinity": -6.524
+      },
+      {
+        "pose": 4,
+        "affinity": -6.486
+      },
+      {
+        "pose": 5,
+        "affinity": -6.416
+      },
+      {
+        "pose": 6,
+        "affinity": -6.392
+      },
+      {
+        "pose": 7,
+        "affinity": -6.322
+      },
+      {
+        "pose": 8,
+        "affinity": -6.262
+      },
+      {
+        "pose": 9,
+        "affinity": -6.21
+      }
+    ],
+    "seconds": 55.9
+  },
+  {
+    "slug": "gate_input_4tq",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -6.666,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.666
+      },
+      {
+        "pose": 2,
+        "affinity": -6.639
+      },
+      {
+        "pose": 3,
+        "affinity": -6.499
+      },
+      {
+        "pose": 4,
+        "affinity": -6.441
+      },
+      {
+        "pose": 5,
+        "affinity": -6.437
+      },
+      {
+        "pose": 6,
+        "affinity": -6.418
+      },
+      {
+        "pose": 7,
+        "affinity": -6.306
+      },
+      {
+        "pose": 8,
+        "affinity": -6.286
+      },
+      {
+        "pose": 9,
+        "affinity": -6.067
+      }
+    ],
+    "seconds": 57.7
+  },
+  {
+    "slug": "gate_input_4tq",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -6.678,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.678
+      },
+      {
+        "pose": 2,
+        "affinity": -6.633
+      },
+      {
+        "pose": 3,
+        "affinity": -6.499
+      },
+      {
+        "pose": 4,
+        "affinity": -6.48
+      },
+      {
+        "pose": 5,
+        "affinity": -6.465
+      },
+      {
+        "pose": 6,
+        "affinity": -6.412
+      },
+      {
+        "pose": 7,
+        "affinity": -6.336
+      },
+      {
+        "pose": 8,
+        "affinity": -6.286
+      },
+      {
+        "pose": 9,
+        "affinity": -6.281
+      }
+    ],
+    "seconds": 55.8
+  },
+  {
+    "slug": "simvastatin",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -5.47,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.47
+      },
+      {
+        "pose": 2,
+        "affinity": -5.229
+      },
+      {
+        "pose": 3,
+        "affinity": -5.196
+      },
+      {
+        "pose": 4,
+        "affinity": -5.057
+      },
+      {
+        "pose": 5,
+        "affinity": -5.03
+      },
+      {
+        "pose": 6,
+        "affinity": -5.0
+      },
+      {
+        "pose": 7,
+        "affinity": -4.816
+      },
+      {
+        "pose": 8,
+        "affinity": -4.753
+      },
+      {
+        "pose": 9,
+        "affinity": -4.717
+      }
+    ],
+    "seconds": 50.5
+  },
+  {
+    "slug": "simvastatin",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -5.457,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.457
+      },
+      {
+        "pose": 2,
+        "affinity": -5.231
+      },
+      {
+        "pose": 3,
+        "affinity": -5.176
+      },
+      {
+        "pose": 4,
+        "affinity": -5.044
+      },
+      {
+        "pose": 5,
+        "affinity": -4.982
+      },
+      {
+        "pose": 6,
+        "affinity": -4.927
+      },
+      {
+        "pose": 7,
+        "affinity": -4.836
+      },
+      {
+        "pose": 8,
+        "affinity": -4.823
+      },
+      {
+        "pose": 9,
+        "affinity": -4.724
+      }
+    ],
+    "seconds": 49.4
+  },
+  {
+    "slug": "simvastatin",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -5.433,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.433
+      },
+      {
+        "pose": 2,
+        "affinity": -5.245
+      },
+      {
+        "pose": 3,
+        "affinity": -5.238
+      },
+      {
+        "pose": 4,
+        "affinity": -5.052
+      },
+      {
+        "pose": 5,
+        "affinity": -5.004
+      },
+      {
+        "pose": 6,
+        "affinity": -4.799
+      },
+      {
+        "pose": 7,
+        "affinity": -4.764
+      },
+      {
+        "pose": 8,
+        "affinity": -4.758
+      },
+      {
+        "pose": 9,
+        "affinity": -4.74
+      }
+    ],
+    "seconds": 51.2
+  },
+  {
+    "slug": "simvastatin",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -5.456,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.456
+      },
+      {
+        "pose": 2,
+        "affinity": -5.306
+      },
+      {
+        "pose": 3,
+        "affinity": -5.237
+      },
+      {
+        "pose": 4,
+        "affinity": -5.125
+      },
+      {
+        "pose": 5,
+        "affinity": -5.09
+      },
+      {
+        "pose": 6,
+        "affinity": -5.059
+      },
+      {
+        "pose": 7,
+        "affinity": -4.736
+      },
+      {
+        "pose": 8,
+        "affinity": -4.679
+      },
+      {
+        "pose": 9,
+        "affinity": -4.615
+      }
+    ],
+    "seconds": 48.7
+  },
+  {
+    "slug": "simvastatin",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -5.462,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.462
+      },
+      {
+        "pose": 2,
+        "affinity": -5.267
+      },
+      {
+        "pose": 3,
+        "affinity": -5.237
+      },
+      {
+        "pose": 4,
+        "affinity": -5.086
+      },
+      {
+        "pose": 5,
+        "affinity": -5.074
+      },
+      {
+        "pose": 6,
+        "affinity": -5.045
+      },
+      {
+        "pose": 7,
+        "affinity": -4.812
+      },
+      {
+        "pose": 8,
+        "affinity": -4.5
+      },
+      {
+        "pose": 9,
+        "affinity": -4.434
+      }
+    ],
+    "seconds": 48.4
+  },
+  {
+    "slug": "srt1720",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -6.36,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.36
+      },
+      {
+        "pose": 2,
+        "affinity": -6.338
+      },
+      {
+        "pose": 3,
+        "affinity": -6.211
+      },
+      {
+        "pose": 4,
+        "affinity": -6.138
+      },
+      {
+        "pose": 5,
+        "affinity": -6.04
+      },
+      {
+        "pose": 6,
+        "affinity": -5.891
+      },
+      {
+        "pose": 7,
+        "affinity": -5.842
+      },
+      {
+        "pose": 8,
+        "affinity": -5.697
+      },
+      {
+        "pose": 9,
+        "affinity": -5.695
+      }
+    ],
+    "seconds": 63.6
+  },
+  {
+    "slug": "srt1720",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -6.364,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.364
+      },
+      {
+        "pose": 2,
+        "affinity": -6.32
+      },
+      {
+        "pose": 3,
+        "affinity": -6.235
+      },
+      {
+        "pose": 4,
+        "affinity": -6.16
+      },
+      {
+        "pose": 5,
+        "affinity": -5.988
+      },
+      {
+        "pose": 6,
+        "affinity": -5.976
+      },
+      {
+        "pose": 7,
+        "affinity": -5.756
+      },
+      {
+        "pose": 8,
+        "affinity": -5.586
+      },
+      {
+        "pose": 9,
+        "affinity": -5.495
+      }
+    ],
+    "seconds": 62.2
+  },
+  {
+    "slug": "srt1720",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -6.366,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.366
+      },
+      {
+        "pose": 2,
+        "affinity": -6.28
+      },
+      {
+        "pose": 3,
+        "affinity": -6.215
+      },
+      {
+        "pose": 4,
+        "affinity": -6.186
+      },
+      {
+        "pose": 5,
+        "affinity": -6.049
+      },
+      {
+        "pose": 6,
+        "affinity": -5.859
+      },
+      {
+        "pose": 7,
+        "affinity": -5.798
+      },
+      {
+        "pose": 8,
+        "affinity": -5.693
+      },
+      {
+        "pose": 9,
+        "affinity": -5.659
+      }
+    ],
+    "seconds": 63.5
+  },
+  {
+    "slug": "srt1720",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -6.285,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.285
+      },
+      {
+        "pose": 2,
+        "affinity": -6.131
+      },
+      {
+        "pose": 3,
+        "affinity": -6.092
+      },
+      {
+        "pose": 4,
+        "affinity": -6.075
+      },
+      {
+        "pose": 5,
+        "affinity": -5.906
+      },
+      {
+        "pose": 6,
+        "affinity": -5.853
+      },
+      {
+        "pose": 7,
+        "affinity": -5.817
+      },
+      {
+        "pose": 8,
+        "affinity": -5.676
+      },
+      {
+        "pose": 9,
+        "affinity": -5.647
+      }
+    ],
+    "seconds": 61.0
+  },
+  {
+    "slug": "srt1720",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -6.335,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.335
+      },
+      {
+        "pose": 2,
+        "affinity": -6.294
+      },
+      {
+        "pose": 3,
+        "affinity": -6.22
+      },
+      {
+        "pose": 4,
+        "affinity": -6.206
+      },
+      {
+        "pose": 5,
+        "affinity": -5.964
+      },
+      {
+        "pose": 6,
+        "affinity": -5.947
+      },
+      {
+        "pose": 7,
+        "affinity": -5.862
+      },
+      {
+        "pose": 8,
+        "affinity": -5.686
+      },
+      {
+        "pose": 9,
+        "affinity": -5.556
+      }
+    ],
+    "seconds": 60.0
+  },
+  {
+    "slug": "srt2104",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -5.831,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.831
+      },
+      {
+        "pose": 2,
+        "affinity": -5.71
+      },
+      {
+        "pose": 3,
+        "affinity": -5.537
+      },
+      {
+        "pose": 4,
+        "affinity": -5.395
+      },
+      {
+        "pose": 5,
+        "affinity": -5.378
+      },
+      {
+        "pose": 6,
+        "affinity": -5.243
+      },
+      {
+        "pose": 7,
+        "affinity": -5.23
+      },
+      {
+        "pose": 8,
+        "affinity": -5.143
+      },
+      {
+        "pose": 9,
+        "affinity": -5.071
+      }
+    ],
+    "seconds": 76.9
+  },
+  {
+    "slug": "srt2104",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -5.804,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.804
+      },
+      {
+        "pose": 2,
+        "affinity": -5.682
+      },
+      {
+        "pose": 3,
+        "affinity": -5.607
+      },
+      {
+        "pose": 4,
+        "affinity": -5.473
+      },
+      {
+        "pose": 5,
+        "affinity": -5.436
+      },
+      {
+        "pose": 6,
+        "affinity": -5.366
+      },
+      {
+        "pose": 7,
+        "affinity": -5.309
+      },
+      {
+        "pose": 8,
+        "affinity": -5.294
+      },
+      {
+        "pose": 9,
+        "affinity": -5.081
+      }
+    ],
+    "seconds": 75.9
+  },
+  {
+    "slug": "srt2104",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -5.826,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.826
+      },
+      {
+        "pose": 2,
+        "affinity": -5.63
+      },
+      {
+        "pose": 3,
+        "affinity": -5.569
+      },
+      {
+        "pose": 4,
+        "affinity": -5.38
+      },
+      {
+        "pose": 5,
+        "affinity": -5.314
+      },
+      {
+        "pose": 6,
+        "affinity": -5.305
+      },
+      {
+        "pose": 7,
+        "affinity": -5.288
+      },
+      {
+        "pose": 8,
+        "affinity": -5.286
+      },
+      {
+        "pose": 9,
+        "affinity": -5.228
+      }
+    ],
+    "seconds": 72.2
+  },
+  {
+    "slug": "srt2104",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -5.815,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.815
+      },
+      {
+        "pose": 2,
+        "affinity": -5.7
+      },
+      {
+        "pose": 3,
+        "affinity": -5.524
+      },
+      {
+        "pose": 4,
+        "affinity": -5.384
+      },
+      {
+        "pose": 5,
+        "affinity": -5.356
+      },
+      {
+        "pose": 6,
+        "affinity": -5.227
+      },
+      {
+        "pose": 7,
+        "affinity": -5.223
+      },
+      {
+        "pose": 8,
+        "affinity": -5.052
+      },
+      {
+        "pose": 9,
+        "affinity": -5.005
+      }
+    ],
+    "seconds": 73.1
+  },
+  {
+    "slug": "srt2104",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -5.816,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.816
+      },
+      {
+        "pose": 2,
+        "affinity": -5.772
+      },
+      {
+        "pose": 3,
+        "affinity": -5.713
+      },
+      {
+        "pose": 4,
+        "affinity": -5.621
+      },
+      {
+        "pose": 5,
+        "affinity": -5.612
+      },
+      {
+        "pose": 6,
+        "affinity": -5.544
+      },
+      {
+        "pose": 7,
+        "affinity": -5.378
+      },
+      {
+        "pose": 8,
+        "affinity": -5.36
+      },
+      {
+        "pose": 9,
+        "affinity": -5.314
+      }
+    ],
+    "seconds": 71.4
+  },
+  {
+    "slug": "ursolic_acid",
+    "seed": 11,
+    "status": "ok",
+    "top_affinity": -6.242,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.242
+      },
+      {
+        "pose": 2,
+        "affinity": -6.215
+      },
+      {
+        "pose": 3,
+        "affinity": -5.76
+      },
+      {
+        "pose": 4,
+        "affinity": -5.702
+      },
+      {
+        "pose": 5,
+        "affinity": -5.591
+      },
+      {
+        "pose": 6,
+        "affinity": -5.517
+      },
+      {
+        "pose": 7,
+        "affinity": -5.4
+      },
+      {
+        "pose": 8,
+        "affinity": -5.348
+      },
+      {
+        "pose": 9,
+        "affinity": -5.339
+      }
+    ],
+    "seconds": 19.3
+  },
+  {
+    "slug": "ursolic_acid",
+    "seed": 23,
+    "status": "ok",
+    "top_affinity": -6.316,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.316
+      },
+      {
+        "pose": 2,
+        "affinity": -6.301
+      },
+      {
+        "pose": 3,
+        "affinity": -5.795
+      },
+      {
+        "pose": 4,
+        "affinity": -5.681
+      },
+      {
+        "pose": 5,
+        "affinity": -5.638
+      },
+      {
+        "pose": 6,
+        "affinity": -5.577
+      },
+      {
+        "pose": 7,
+        "affinity": -5.498
+      },
+      {
+        "pose": 8,
+        "affinity": -5.402
+      },
+      {
+        "pose": 9,
+        "affinity": -5.388
+      }
+    ],
+    "seconds": 19.2
+  },
+  {
+    "slug": "ursolic_acid",
+    "seed": 47,
+    "status": "ok",
+    "top_affinity": -6.291,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.291
+      },
+      {
+        "pose": 2,
+        "affinity": -6.262
+      },
+      {
+        "pose": 3,
+        "affinity": -5.848
+      },
+      {
+        "pose": 4,
+        "affinity": -5.811
+      },
+      {
+        "pose": 5,
+        "affinity": -5.666
+      },
+      {
+        "pose": 6,
+        "affinity": -5.609
+      },
+      {
+        "pose": 7,
+        "affinity": -5.559
+      },
+      {
+        "pose": 8,
+        "affinity": -5.488
+      },
+      {
+        "pose": 9,
+        "affinity": -5.41
+      }
+    ],
+    "seconds": 19.5
+  },
+  {
+    "slug": "ursolic_acid",
+    "seed": 101,
+    "status": "ok",
+    "top_affinity": -6.254,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.254
+      },
+      {
+        "pose": 2,
+        "affinity": -6.219
+      },
+      {
+        "pose": 3,
+        "affinity": -5.592
+      },
+      {
+        "pose": 4,
+        "affinity": -5.492
+      },
+      {
+        "pose": 5,
+        "affinity": -5.371
+      },
+      {
+        "pose": 6,
+        "affinity": -5.357
+      },
+      {
+        "pose": 7,
+        "affinity": -5.329
+      },
+      {
+        "pose": 8,
+        "affinity": -5.197
+      },
+      {
+        "pose": 9,
+        "affinity": -4.95
+      }
+    ],
+    "seconds": 19.5
+  },
+  {
+    "slug": "ursolic_acid",
+    "seed": 202,
+    "status": "ok",
+    "top_affinity": -6.241,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.241
+      },
+      {
+        "pose": 2,
+        "affinity": -6.217
+      },
+      {
+        "pose": 3,
+        "affinity": -5.566
+      },
+      {
+        "pose": 4,
+        "affinity": -5.413
+      },
+      {
+        "pose": 5,
+        "affinity": -5.359
+      },
+      {
+        "pose": 6,
+        "affinity": -5.083
+      },
+      {
+        "pose": 7,
+        "affinity": -5.07
+      },
+      {
+        "pose": 8,
+        "affinity": -4.983
+      },
+      {
+        "pose": 9,
+        "affinity": -4.96
+      }
+    ],
+    "seconds": 19.1
+  }
+]

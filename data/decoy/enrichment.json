@@ -1,0 +1,185 @@
+{
+  "nampt": {
+    "target": "nampt",
+    "n_total": 78,
+    "n_actives": 3,
+    "n_decoys": 75,
+    "decoys_missing": [],
+    "auc": 0.631,
+    "ef1": 0.0,
+    "ef1_hits": 0,
+    "ef1_k": 1,
+    "ef5": 6.67,
+    "ef5_hits": 1,
+    "ef5_k": 4,
+    "ef10": 3.33,
+    "ef10_hits": 1,
+    "ef10_k": 8,
+    "active_ranks": {
+      "NP-A1-R": {
+        "rank": 4,
+        "of": 78,
+        "percentile": 5.1,
+        "score": -10.05
+      },
+      "SBI-797812": {
+        "rank": 31,
+        "of": 78,
+        "percentile": 39.7,
+        "score": -8.754
+      },
+      "NAT": {
+        "rank": 54,
+        "of": 78,
+        "percentile": 69.2,
+        "score": -8.2
+      }
+    },
+    "consensus_ranks": {
+      "CB30865": {
+        "rank": 6,
+        "of": 79,
+        "percentile": 7.6,
+        "score": -9.911,
+        "vinardo_top": -5.71
+      },
+      "losartan": {
+        "rank": 12,
+        "of": 79,
+        "percentile": 15.2,
+        "score": -9.419,
+        "vinardo_top": -6.438
+      },
+      "STF-118804": {
+        "rank": 11,
+        "of": 79,
+        "percentile": 13.9,
+        "score": -9.67,
+        "vinardo_top": -6.318
+      }
+    },
+    "use_vinardo": true
+  },
+  "mtor": {
+    "target": "mtor",
+    "n_total": 246,
+    "n_actives": 12,
+    "n_decoys": 234,
+    "decoys_missing": [],
+    "auc": 0.855,
+    "ef1": 8.33,
+    "ef1_hits": 1,
+    "ef1_k": 2,
+    "ef5": 5.0,
+    "ef5_hits": 3,
+    "ef5_k": 12,
+    "ef10": 3.33,
+    "ef10_hits": 4,
+    "ef10_k": 25,
+    "active_ranks": {
+      "BEZ235": {
+        "rank": 2,
+        "of": 246,
+        "percentile": 0.8,
+        "score": -11.456
+      },
+      "Torin1": {
+        "rank": 5,
+        "of": 246,
+        "percentile": 2.0,
+        "score": -10.503
+      },
+      "Torin2": {
+        "rank": 12,
+        "of": 246,
+        "percentile": 4.9,
+        "score": -10.113
+      },
+      "Vistusertib": {
+        "rank": 20,
+        "of": 246,
+        "percentile": 8.1,
+        "score": -9.592
+      },
+      "AZD8055": {
+        "rank": 26,
+        "of": 246,
+        "percentile": 10.6,
+        "score": -9.523
+      },
+      "WYE-354": {
+        "rank": 27,
+        "of": 246,
+        "percentile": 11.0,
+        "score": -9.467
+      },
+      "PI-103": {
+        "rank": 43,
+        "of": 246,
+        "percentile": 17.5,
+        "score": -9.089
+      },
+      "PP242": {
+        "rank": 59,
+        "of": 246,
+        "percentile": 24.0,
+        "score": -8.824
+      },
+      "OSI-027": {
+        "rank": 63,
+        "of": 246,
+        "percentile": 25.6,
+        "score": -8.801
+      },
+      "Ku-0063794": {
+        "rank": 65,
+        "of": 246,
+        "percentile": 26.4,
+        "score": -8.77
+      },
+      "Sapanisertib": {
+        "rank": 69,
+        "of": 246,
+        "percentile": 28.0,
+        "score": -8.725
+      },
+      "GDC-0980": {
+        "rank": 93,
+        "of": 246,
+        "percentile": 37.8,
+        "score": -8.305
+      }
+    },
+    "consensus_ranks": {
+      "dasatinib": {
+        "rank": 48,
+        "of": 247,
+        "percentile": 19.4,
+        "score": -9.022,
+        "vinardo_top": -6.338
+      },
+      "genistein": {
+        "rank": 73,
+        "of": 247,
+        "percentile": 29.6,
+        "score": -8.626,
+        "vinardo_top": -6.744
+      },
+      "BEZ235": {
+        "rank": 2,
+        "of": 247,
+        "percentile": 0.8,
+        "score": -11.456,
+        "vinardo_top": -7.915
+      },
+      "Torin2": {
+        "rank": 12,
+        "of": 247,
+        "percentile": 4.9,
+        "score": -10.113,
+        "vinardo_top": -6.668
+      }
+    },
+    "use_vinardo": true
+  }
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "4tq",
+  "name": "4TQ",
+  "role": "reference_activator",
+  "vina_top": -7.16,
+  "dG_kcal": -23.98,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -23.98
+  },
+  "min_time_s": 21.1,
+  "E_complex_kcal": -10184.35,
+  "E_receptor_kcal": -10166.38,
+  "E_ligand_kcal": 6.01
+ },
+ {
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "sirt1_activator_claimed",
+  "vina_top": -6.363,
+  "dG_kcal": -28.22,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -28.22
+  },
+  "min_time_s": 21.4,
+  "E_complex_kcal": -10047.82,
+  "E_receptor_kcal": -10172.34,
+  "E_ligand_kcal": 152.74
+ },
+ {
+  "slug": "ursolic_acid",
+  "name": "ursolic acid",
+  "role": "drugage",
+  "vina_top": -6.307,
+  "dG_kcal": -18.1,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -18.1
+  },
+  "min_time_s": 20.9,
+  "E_complex_kcal": -10075.1,
+  "E_receptor_kcal": -10165.8,
+  "E_ligand_kcal": 108.8
+ },
+ {
+  "slug": "srt2183",
+  "name": "SRT2183",
+  "role": "sirt1_activator_claimed",
+  "vina_top": -6.239,
+  "dG_kcal": -25.26,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -25.26
+  },
+  "min_time_s": 20.2,
+  "E_complex_kcal": -10161.27,
+  "E_receptor_kcal": -10166.96,
+  "E_ligand_kcal": 30.96
+ },
+ {
+  "slug": "navitoclax",
+  "name": "navitoclax",
+  "role": "drugage",
+  "vina_top": -6.077,
+  "dG_kcal": -16.05,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -16.05
+  },
+  "min_time_s": 20.6,
+  "E_complex_kcal": -10001.96,
+  "E_receptor_kcal": -10151.33,
+  "E_ligand_kcal": 165.43
+ },
+ {
+  "slug": "dehydroepiandrosterone",
+  "name": "dehydroepiandrosterone",
+  "role": "drugage",
+  "vina_top": -5.851,
+  "dG_kcal": -11.68,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -11.68
+  },
+  "min_time_s": 20.5,
+  "E_complex_kcal": -9406.85,
+  "E_receptor_kcal": -9515.36,
+  "E_ligand_kcal": 120.18
+ },
+ {
+  "slug": "srt2104",
+  "name": "SRT2104",
+  "role": "sirt1_activator_claimed",
+  "vina_top": -5.85,
+  "dG_kcal": -26.08,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -26.08
+  },
+  "min_time_s": 19.8,
+  "E_complex_kcal": -10137.32,
+  "E_receptor_kcal": -10172.99,
+  "E_ligand_kcal": 61.75
+ },
+ {
+  "slug": "dasatinib",
+  "name": "dasatinib",
+  "role": "drugage",
+  "vina_top": -5.782,
+  "dG_kcal": -27.14,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -27.14
+  },
+  "min_time_s": 21.0,
+  "E_complex_kcal": -10262.48,
+  "E_receptor_kcal": -10175.4,
+  "E_ligand_kcal": -59.94
+ },
+ {
+  "slug": "17alpha-estradiol",
+  "name": "17alpha-estradiol",
+  "role": "drugage",
+  "vina_top": -5.782,
+  "dG_kcal": -11.49,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -11.49
+  },
+  "min_time_s": 19.1,
+  "E_complex_kcal": -10124.4,
+  "E_receptor_kcal": -10172.93,
+  "E_ligand_kcal": 60.02
+ },
+ {
+  "slug": "simvastatin",
+  "name": "simvastatin",
+  "role": "drugage",
+  "vina_top": -5.459,
+  "dG_kcal": -26.91,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -26.91
+  },
+  "min_time_s": 20.6,
+  "E_complex_kcal": -10188.47,
+  "E_receptor_kcal": -10173.8,
+  "E_ligand_kcal": 12.24
+ }
+]

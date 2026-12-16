@@ -1,0 +1,12 @@
+{
+ "status": "skipped_cpu_infeasible",
+ "measured": {
+  "complex": "netarsudil_bclxl",
+  "atoms": 2215,
+  "build_s": 18.4,
+  "minimize_100_steps_s": 67.9,
+  "md_100_steps_0p2ps_s": 13.49,
+  "extrapolated_2ns_hours": 37.5
+ },
+ "note": "GBSA-OBC2 NoCutoff CPU MD: smallest complex (BCL-xL, 2215 atoms) needs ~37 h for 2 ns; AMPK complexes (~4x atoms) longer. Per task instruction, MD skipped rather than run truncated."
+}

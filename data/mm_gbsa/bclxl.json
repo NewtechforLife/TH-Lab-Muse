@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "a-1155463",
+  "name": "A-1155463",
+  "role": "reference_inhibitor",
+  "vina_top": -13.404,
+  "dG_kcal": -74.7,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -74.7
+  },
+  "min_time_s": 3.3,
+  "E_complex_kcal": -4754.47,
+  "E_receptor_kcal": -4629.01,
+  "E_ligand_kcal": -50.76
+ },
+ {
+  "slug": "wehi-539",
+  "name": "WEHI-539",
+  "role": "bclxl_inhibitor",
+  "vina_top": -12.303,
+  "dG_kcal": -67.97,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -67.97
+  },
+  "min_time_s": 3.3,
+  "E_complex_kcal": -4692.44,
+  "E_receptor_kcal": -4659.43,
+  "E_ligand_kcal": 34.96
+ },
+ {
+  "slug": "venetoclax",
+  "name": "venetoclax",
+  "role": "bcl2_inhibitor",
+  "vina_top": -12.005,
+  "dG_kcal": -56.36,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -56.36
+  },
+  "min_time_s": 3.7,
+  "E_complex_kcal": -4621.02,
+  "E_receptor_kcal": -4589.19,
+  "E_ligand_kcal": 24.52
+ },
+ {
+  "slug": "a-1331852",
+  "name": "A-1331852",
+  "role": "bclxl_inhibitor",
+  "vina_top": -11.382,
+  "dG_kcal": -43.55,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -43.55
+  },
+  "min_time_s": 3.8,
+  "E_complex_kcal": -4633.43,
+  "E_receptor_kcal": -4608.48,
+  "E_ligand_kcal": 18.6
+ },
+ {
+  "slug": "navitoclax",
+  "name": "navitoclax",
+  "role": "bcl2_bclxl_inhibitor",
+  "vina_top": -10.393,
+  "dG_kcal": -54.67,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -54.67
+  },
+  "min_time_s": 4.0,
+  "E_complex_kcal": -4407.14,
+  "E_receptor_kcal": -4550.78,
+  "E_ligand_kcal": 198.31
+ },
+ {
+  "slug": "losartan",
+  "name": "losartan",
+  "role": "drugage",
+  "vina_top": -10.311,
+  "dG_kcal": -34.8,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -34.8
+  },
+  "min_time_s": 3.2,
+  "E_complex_kcal": -4695.94,
+  "E_receptor_kcal": -4683.4,
+  "E_ligand_kcal": 22.26
+ },
+ {
+  "slug": "nordihydroguaiaretic_acid",
+  "name": "nordihydroguaiaretic acid",
+  "role": "drugage",
+  "vina_top": -10.194,
+  "dG_kcal": -60.99,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -60.99
+  },
+  "min_time_s": 3.4,
+  "E_complex_kcal": -4602.92,
+  "E_receptor_kcal": -4613.59,
+  "E_ligand_kcal": 71.67
+ },
+ {
+  "slug": "apigenin",
+  "name": "apigenin",
+  "role": "nad_pathway",
+  "vina_top": -10.063,
+  "dG_kcal": -19.86,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -19.86
+  },
+  "min_time_s": 2.9,
+  "E_complex_kcal": -4760.76,
+  "E_receptor_kcal": -4659.19,
+  "E_ligand_kcal": -81.71
+ },
+ {
+  "slug": "dasatinib",
+  "name": "dasatinib",
+  "role": "drugage",
+  "vina_top": -9.986,
+  "dG_kcal": -55.13,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -55.13
+  },
+  "min_time_s": 3.3,
+  "E_complex_kcal": -4778.5,
+  "E_receptor_kcal": -4664.88,
+  "E_ligand_kcal": -58.49
+ },
+ {
+  "slug": "pioglitazone",
+  "name": "pioglitazone",
+  "role": "drugage",
+  "vina_top": -9.706,
+  "dG_kcal": -32.48,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -32.48
+  },
+  "min_time_s": 3.2,
+  "E_complex_kcal": -4789.97,
+  "E_receptor_kcal": -4674.97,
+  "E_ligand_kcal": -82.52
+ }
+]

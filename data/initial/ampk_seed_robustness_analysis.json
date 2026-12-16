@@ -1,0 +1,878 @@
+{
+  "protocol": {
+    "receptor": "data/4CFE/receptor.pdbqt",
+    "box_center_A": [
+      476.9,
+      42.27,
+      987.993
+    ],
+    "box_size_A": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "exhaustiveness": 8,
+    "n_poses_requested": 9,
+    "seeds": [
+      11,
+      23,
+      47,
+      101,
+      202
+    ],
+    "ligand_inputs": "screening library lib/<slug>.pdbqt for all 7 compounds",
+    "gate_input_note": "Original gate used crystal-conformation data/C991.pdbqt; seed runs use screening-library lib/compound_991.pdbqt."
+  },
+  "seed_control": {
+    "genistein_seed11": {
+      "energies_kcal_mol": [
+        -8.119,
+        -7.754,
+        -7.695,
+        -7.607,
+        -7.31,
+        -6.653,
+        -6.574,
+        -6.53,
+        -6.522
+      ],
+      "poses_sha256": "7a156131f96b60d375ef1eaaa6599af01382ff2dac4b95fe96b7a3a95739219c"
+    },
+    "genistein_seed11_repeat": {
+      "energies_kcal_mol": [
+        -8.119,
+        -7.754,
+        -7.695,
+        -7.607,
+        -7.31,
+        -6.653,
+        -6.574,
+        -6.53,
+        -6.522
+      ],
+      "poses_sha256": "7a156131f96b60d375ef1eaaa6599af01382ff2dac4b95fe96b7a3a95739219c"
+    },
+    "genistein_seed23": {
+      "energies_kcal_mol": [
+        -8.118,
+        -7.743,
+        -7.611,
+        -7.282,
+        -6.65,
+        -6.562,
+        -6.541,
+        -5.867,
+        -5.772
+      ],
+      "poses_sha256": "df23a86698c4c041215524deac579b1a88c881c6944bf99c3fa599e60913f3d3"
+    },
+    "same_seed_energies_identical": true,
+    "same_seed_poses_identical": true,
+    "different_seed_energies_differ": true,
+    "different_seed_poses_differ": true
+  },
+  "compounds": {
+    "compound_991": {
+      "name": "compound 991",
+      "slug": "compound_991",
+      "role": "reference_activator",
+      "screen_rank_of_47": 1,
+      "screen_top_affinity": -11.026,
+      "top_scores_by_seed": {
+        "11": -11.561,
+        "23": -11.624,
+        "47": -11.628,
+        "101": -11.02,
+        "202": -11.557
+      },
+      "top_score_mean": -11.478,
+      "top_score_min": -11.628,
+      "top_score_max": -11.02,
+      "top_score_range": 0.608,
+      "top_score_std": 0.258,
+      "n_poses_by_seed": {
+        "11": 6,
+        "23": 9,
+        "47": 8,
+        "101": 7,
+        "202": 8
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 0.642,
+        "23": 0.612,
+        "47": 0.605,
+        "101": 0.565,
+        "202": 0.622
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 6,
+        "23": 9,
+        "47": 8,
+        "101": 7,
+        "202": 8
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.055,
+        "11-47": 0.074,
+        "11-101": 2.114,
+        "11-202": 0.085,
+        "23-47": 0.036,
+        "23-101": 2.101,
+        "23-202": 0.071,
+        "47-101": 2.087,
+        "47-202": 0.081,
+        "101-202": 2.117
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.083,
+      "top_pose_pairwise_rmsd_max_A": 2.117,
+      "dominant_top_pose_mode_count": "4/5",
+      "rank_within_7_by_seed": {
+        "11": 1.0,
+        "23": 1.0,
+        "47": 1.0,
+        "101": 1.0,
+        "202": 1.0
+      },
+      "rank_within_7_mean": 1.0,
+      "rank_within_7_range": [
+        1.0,
+        1.0
+      ],
+      "rank_by_mean_top_score": 1,
+      "crystal_rmsd_by_seed": {
+        "11": {
+          "top_pose_affinity": -11.561,
+          "top_pose_symm_rmsd_A": 2.621,
+          "best_pose": 2,
+          "best_pose_affinity": -11.53,
+          "best_pose_symm_rmsd_A": 1.515,
+          "best_in_top3_symm_rmsd_A": 1.515,
+          "all_symm_rmsd_A": [
+            2.621,
+            1.515,
+            2.649,
+            9.705,
+            9.415,
+            9.368
+          ],
+          "strict_pass": false,
+          "relaxed_pass_top3": true
+        },
+        "23": {
+          "top_pose_affinity": -11.624,
+          "top_pose_symm_rmsd_A": 2.612,
+          "best_pose": 2,
+          "best_pose_affinity": -11.552,
+          "best_pose_symm_rmsd_A": 1.5,
+          "best_in_top3_symm_rmsd_A": 1.5,
+          "all_symm_rmsd_A": [
+            2.612,
+            1.5,
+            1.765,
+            2.826,
+            9.704,
+            9.432,
+            2.201,
+            2.333,
+            9.377
+          ],
+          "strict_pass": false,
+          "relaxed_pass_top3": true
+        },
+        "47": {
+          "top_pose_affinity": -11.628,
+          "top_pose_symm_rmsd_A": 2.603,
+          "best_pose": 2,
+          "best_pose_affinity": -11.56,
+          "best_pose_symm_rmsd_A": 1.501,
+          "best_in_top3_symm_rmsd_A": 1.501,
+          "all_symm_rmsd_A": [
+            2.603,
+            1.501,
+            1.871,
+            9.702,
+            2.597,
+            9.433,
+            10.22,
+            3.781
+          ],
+          "strict_pass": false,
+          "relaxed_pass_top3": true
+        },
+        "101": {
+          "top_pose_affinity": -11.02,
+          "top_pose_symm_rmsd_A": 1.515,
+          "best_pose": 1,
+          "best_pose_affinity": -11.02,
+          "best_pose_symm_rmsd_A": 1.515,
+          "best_in_top3_symm_rmsd_A": 1.515,
+          "all_symm_rmsd_A": [
+            1.515,
+            1.924,
+            2.867,
+            9.699,
+            9.421,
+            10.209,
+            10.324
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        },
+        "202": {
+          "top_pose_affinity": -11.557,
+          "top_pose_symm_rmsd_A": 2.614,
+          "best_pose": 2,
+          "best_pose_affinity": -11.531,
+          "best_pose_symm_rmsd_A": 1.525,
+          "best_in_top3_symm_rmsd_A": 1.525,
+          "all_symm_rmsd_A": [
+            2.614,
+            1.525,
+            1.628,
+            9.719,
+            9.452,
+            2.201,
+            10.239,
+            9.379
+          ],
+          "strict_pass": false,
+          "relaxed_pass_top3": true
+        }
+      },
+      "strict_gate_pass_count": "1/5",
+      "relaxed_gate_pass_count": "5/5",
+      "exact_gate_input_crystal_rmsd_by_seed": {
+        "11": {
+          "top_pose_affinity": -10.628,
+          "top_pose_symm_rmsd_A": 1.509,
+          "best_pose": 2,
+          "best_pose_affinity": -10.508,
+          "best_pose_symm_rmsd_A": 0.711,
+          "best_in_top3_symm_rmsd_A": 0.711,
+          "all_symm_rmsd_A": [
+            1.509,
+            0.711,
+            2.05,
+            3.092,
+            1.883,
+            9.131,
+            9.248,
+            9.281
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        },
+        "23": {
+          "top_pose_affinity": -10.627,
+          "top_pose_symm_rmsd_A": 1.505,
+          "best_pose": 1,
+          "best_pose_affinity": -10.627,
+          "best_pose_symm_rmsd_A": 1.505,
+          "best_in_top3_symm_rmsd_A": 1.505,
+          "all_symm_rmsd_A": [
+            1.505,
+            2.66,
+            1.924,
+            9.63,
+            2.415,
+            9.27,
+            10.301
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        },
+        "47": {
+          "top_pose_affinity": -10.606,
+          "top_pose_symm_rmsd_A": 1.5,
+          "best_pose": 3,
+          "best_pose_affinity": -9.291,
+          "best_pose_symm_rmsd_A": 1.027,
+          "best_in_top3_symm_rmsd_A": 1.027,
+          "all_symm_rmsd_A": [
+            1.5,
+            2.202,
+            1.027,
+            1.742,
+            2.579,
+            9.685,
+            9.159,
+            9.242,
+            9.276
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        },
+        "101": {
+          "top_pose_affinity": -10.628,
+          "top_pose_symm_rmsd_A": 1.515,
+          "best_pose": 1,
+          "best_pose_affinity": -10.628,
+          "best_pose_symm_rmsd_A": 1.515,
+          "best_in_top3_symm_rmsd_A": 1.515,
+          "all_symm_rmsd_A": [
+            1.515,
+            2.014,
+            1.742,
+            2.585,
+            9.675,
+            9.17,
+            9.245,
+            9.285
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        },
+        "202": {
+          "top_pose_affinity": -10.619,
+          "top_pose_symm_rmsd_A": 1.506,
+          "best_pose": 2,
+          "best_pose_affinity": -9.748,
+          "best_pose_symm_rmsd_A": 0.81,
+          "best_in_top3_symm_rmsd_A": 0.81,
+          "all_symm_rmsd_A": [
+            1.506,
+            0.81,
+            3.061,
+            9.152,
+            9.741
+          ],
+          "strict_pass": true,
+          "relaxed_pass_top3": true
+        }
+      },
+      "exact_gate_input_strict_pass_count": "5/5",
+      "exact_gate_input_relaxed_pass_count": "5/5"
+    },
+    "mk-8722": {
+      "name": "MK-8722",
+      "slug": "mk-8722",
+      "role": "reference_activator",
+      "screen_rank_of_47": 2,
+      "screen_top_affinity": -10.91,
+      "top_scores_by_seed": {
+        "11": -10.929,
+        "23": -9.694,
+        "47": -10.938,
+        "101": -10.926,
+        "202": -10.928
+      },
+      "top_score_mean": -10.683,
+      "top_score_min": -10.938,
+      "top_score_max": -9.694,
+      "top_score_range": 1.244,
+      "top_score_std": 0.553,
+      "n_poses_by_seed": {
+        "11": 4,
+        "23": 7,
+        "47": 5,
+        "101": 6,
+        "202": 5
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 1.344,
+        "23": 1.261,
+        "47": 1.334,
+        "101": 1.336,
+        "202": 1.352
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 3,
+        "23": 6,
+        "47": 4,
+        "101": 5,
+        "202": 4
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 10.937,
+        "11-47": 0.029,
+        "11-101": 0.037,
+        "11-202": 0.025,
+        "23-47": 10.938,
+        "23-101": 10.938,
+        "23-202": 10.936,
+        "47-101": 0.043,
+        "47-202": 0.048,
+        "101-202": 0.035
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.045,
+      "top_pose_pairwise_rmsd_max_A": 10.938,
+      "dominant_top_pose_mode_count": "4/5",
+      "rank_within_7_by_seed": {
+        "11": 2.0,
+        "23": 3.0,
+        "47": 2.0,
+        "101": 2.0,
+        "202": 2.0
+      },
+      "rank_within_7_mean": 2.2,
+      "rank_within_7_range": [
+        2.0,
+        3.0
+      ],
+      "rank_by_mean_top_score": 2
+    },
+    "pf-739": {
+      "name": "PF-739",
+      "slug": "pf-739",
+      "role": "reference_activator",
+      "screen_rank_of_47": 3,
+      "screen_top_affinity": -10.181,
+      "top_scores_by_seed": {
+        "11": -10.134,
+        "23": -10.159,
+        "47": -10.176,
+        "101": -10.197,
+        "202": -10.159
+      },
+      "top_score_mean": -10.165,
+      "top_score_min": -10.197,
+      "top_score_max": -10.134,
+      "top_score_range": 0.063,
+      "top_score_std": 0.023,
+      "n_poses_by_seed": {
+        "11": 5,
+        "23": 4,
+        "47": 4,
+        "101": 4,
+        "202": 4
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 0.551,
+        "23": 0.541,
+        "47": 0.542,
+        "101": 0.565,
+        "202": 0.551
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 5,
+        "23": 4,
+        "47": 4,
+        "101": 4,
+        "202": 4
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.052,
+        "11-47": 0.08,
+        "11-101": 0.055,
+        "11-202": 0.036,
+        "23-47": 0.057,
+        "23-101": 0.042,
+        "23-202": 0.04,
+        "47-101": 0.063,
+        "47-202": 0.055,
+        "101-202": 0.041
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.053,
+      "top_pose_pairwise_rmsd_max_A": 0.08,
+      "dominant_top_pose_mode_count": "5/5",
+      "rank_within_7_by_seed": {
+        "11": 3.0,
+        "23": 2.0,
+        "47": 3.0,
+        "101": 3.0,
+        "202": 3.0
+      },
+      "rank_within_7_mean": 2.8,
+      "rank_within_7_range": [
+        2.0,
+        3.0
+      ],
+      "rank_by_mean_top_score": 3
+    },
+    "a-769662": {
+      "name": "A-769662",
+      "slug": "a-769662",
+      "role": "reference_activator",
+      "screen_rank_of_47": 4,
+      "screen_top_affinity": -9.414,
+      "top_scores_by_seed": {
+        "11": -9.425,
+        "23": -9.435,
+        "47": -9.414,
+        "101": -9.444,
+        "202": -9.42
+      },
+      "top_score_mean": -9.428,
+      "top_score_min": -9.444,
+      "top_score_max": -9.414,
+      "top_score_range": 0.03,
+      "top_score_std": 0.012,
+      "n_poses_by_seed": {
+        "11": 9,
+        "23": 9,
+        "47": 9,
+        "101": 9,
+        "202": 9
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 6.415,
+        "23": 6.442,
+        "47": 6.431,
+        "101": 6.425,
+        "202": 6.423
+      },
+      "top_pose_in_pocket_count": "0/5",
+      "pocket_poses_per_seed": {
+        "11": 5,
+        "23": 6,
+        "47": 3,
+        "101": 4,
+        "202": 4
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.037,
+        "11-47": 0.052,
+        "11-101": 0.028,
+        "11-202": 0.067,
+        "23-47": 0.047,
+        "23-101": 0.046,
+        "23-202": 0.07,
+        "47-101": 0.046,
+        "47-202": 0.05,
+        "101-202": 0.059
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.049,
+      "top_pose_pairwise_rmsd_max_A": 0.07,
+      "dominant_top_pose_mode_count": "5/5",
+      "rank_within_7_by_seed": {
+        "11": 4.0,
+        "23": 4.0,
+        "47": 4.0,
+        "101": 4.0,
+        "202": 4.0
+      },
+      "rank_within_7_mean": 4.0,
+      "rank_within_7_range": [
+        4.0,
+        4.0
+      ],
+      "rank_by_mean_top_score": 4
+    },
+    "genistein": {
+      "name": "genistein",
+      "slug": "genistein",
+      "role": "consensus_candidate",
+      "screen_rank_of_47": 9,
+      "screen_top_affinity": -8.123,
+      "top_scores_by_seed": {
+        "11": -8.119,
+        "23": -8.118,
+        "47": -8.111,
+        "101": -8.12,
+        "202": -8.115
+      },
+      "top_score_mean": -8.117,
+      "top_score_min": -8.12,
+      "top_score_max": -8.111,
+      "top_score_range": 0.009,
+      "top_score_std": 0.004,
+      "n_poses_by_seed": {
+        "11": 9,
+        "23": 9,
+        "47": 9,
+        "101": 9,
+        "202": 9
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 3.956,
+        "23": 3.949,
+        "47": 3.956,
+        "101": 3.952,
+        "202": 3.957
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 6,
+        "23": 7,
+        "47": 6,
+        "101": 6,
+        "202": 6
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.009,
+        "11-47": 0.039,
+        "11-101": 0.009,
+        "11-202": 0.025,
+        "23-47": 0.044,
+        "23-101": 0.011,
+        "23-202": 0.03,
+        "47-101": 0.037,
+        "47-202": 0.035,
+        "101-202": 0.025
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.028,
+      "top_pose_pairwise_rmsd_max_A": 0.044,
+      "dominant_top_pose_mode_count": "5/5",
+      "rank_within_7_by_seed": {
+        "11": 7.0,
+        "23": 7.0,
+        "47": 7.0,
+        "101": 7.0,
+        "202": 7.0
+      },
+      "rank_within_7_mean": 7.0,
+      "rank_within_7_range": [
+        7.0,
+        7.0
+      ],
+      "rank_by_mean_top_score": 7
+    },
+    "apigenin": {
+      "name": "apigenin",
+      "slug": "apigenin",
+      "role": "consensus_candidate",
+      "screen_rank_of_47": 8,
+      "screen_top_affinity": -8.365,
+      "top_scores_by_seed": {
+        "11": -8.362,
+        "23": -8.368,
+        "47": -8.369,
+        "101": -8.359,
+        "202": -8.368
+      },
+      "top_score_mean": -8.365,
+      "top_score_min": -8.369,
+      "top_score_max": -8.359,
+      "top_score_range": 0.01,
+      "top_score_std": 0.004,
+      "n_poses_by_seed": {
+        "11": 9,
+        "23": 9,
+        "47": 9,
+        "101": 9,
+        "202": 9
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 3.702,
+        "23": 3.699,
+        "47": 3.701,
+        "101": 3.689,
+        "202": 3.705
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 8,
+        "23": 8,
+        "47": 8,
+        "101": 8,
+        "202": 7
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.013,
+        "11-47": 0.019,
+        "11-101": 0.03,
+        "11-202": 0.031,
+        "23-47": 0.008,
+        "23-101": 0.034,
+        "23-202": 0.022,
+        "47-101": 0.042,
+        "47-202": 0.016,
+        "101-202": 0.056
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.026,
+      "top_pose_pairwise_rmsd_max_A": 0.056,
+      "dominant_top_pose_mode_count": "5/5",
+      "rank_within_7_by_seed": {
+        "11": 6.0,
+        "23": 6.0,
+        "47": 6.0,
+        "101": 6.0,
+        "202": 6.0
+      },
+      "rank_within_7_mean": 6.0,
+      "rank_within_7_range": [
+        6.0,
+        6.0
+      ],
+      "rank_by_mean_top_score": 6
+    },
+    "srt1720": {
+      "name": "SRT1720",
+      "slug": "srt1720",
+      "role": "consensus_candidate",
+      "screen_rank_of_47": 5,
+      "screen_top_affinity": -8.998,
+      "top_scores_by_seed": {
+        "11": -8.912,
+        "23": -8.983,
+        "47": -8.904,
+        "101": -8.89,
+        "202": -8.912
+      },
+      "top_score_mean": -8.92,
+      "top_score_min": -8.983,
+      "top_score_max": -8.89,
+      "top_score_range": 0.093,
+      "top_score_std": 0.036,
+      "n_poses_by_seed": {
+        "11": 9,
+        "23": 9,
+        "47": 9,
+        "101": 9,
+        "202": 9
+      },
+      "top_centroid_distance_to_991_centroid_A": {
+        "11": 4.846,
+        "23": 4.916,
+        "47": 4.905,
+        "101": 4.872,
+        "202": 4.899
+      },
+      "top_pose_in_pocket_count": "5/5",
+      "pocket_poses_per_seed": {
+        "11": 8,
+        "23": 7,
+        "47": 6,
+        "101": 7,
+        "202": 9
+      },
+      "top_pose_pairwise_symm_rmsd_A": {
+        "11-23": 0.222,
+        "11-47": 0.23,
+        "11-101": 0.211,
+        "11-202": 0.168,
+        "23-47": 0.091,
+        "23-101": 0.21,
+        "23-202": 0.22,
+        "47-101": 0.269,
+        "47-202": 0.264,
+        "101-202": 0.14
+      },
+      "top_pose_pairwise_rmsd_median_A": 0.215,
+      "top_pose_pairwise_rmsd_max_A": 0.269,
+      "dominant_top_pose_mode_count": "5/5",
+      "rank_within_7_by_seed": {
+        "11": 5.0,
+        "23": 5.0,
+        "47": 5.0,
+        "101": 5.0,
+        "202": 5.0
+      },
+      "rank_within_7_mean": 5.0,
+      "rank_within_7_range": [
+        5.0,
+        5.0
+      ],
+      "rank_by_mean_top_score": 5
+    }
+  },
+  "ordered_by_seed": {
+    "11": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662",
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "23": [
+      "compound_991",
+      "pf-739",
+      "mk-8722",
+      "a-769662",
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "47": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662",
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "101": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662",
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "202": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662",
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ]
+  },
+  "ordered_by_mean_top_score": [
+    "compound_991",
+    "mk-8722",
+    "pf-739",
+    "a-769662",
+    "srt1720",
+    "apigenin",
+    "genistein"
+  ],
+  "reference_top4_by_seed": {
+    "11": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662"
+    ],
+    "23": [
+      "compound_991",
+      "pf-739",
+      "mk-8722",
+      "a-769662"
+    ],
+    "47": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662"
+    ],
+    "101": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662"
+    ],
+    "202": [
+      "compound_991",
+      "mk-8722",
+      "pf-739",
+      "a-769662"
+    ]
+  },
+  "all_four_references_in_top4_seed_count": "5/5",
+  "candidate_order_by_seed": {
+    "11": [
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "23": [
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "47": [
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "101": [
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ],
+    "202": [
+      "srt1720",
+      "apigenin",
+      "genistein"
+    ]
+  }
+}

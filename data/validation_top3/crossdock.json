@@ -1,0 +1,194 @@
+{
+ "6C9H": {
+  "meta": {
+   "pdb": "6C9H",
+   "target": "AMPK",
+   "lig": "R34",
+   "box": 20.0,
+   "resolution": 2.65,
+   "note": "alpha1 (original 4CFE is alpha2); R34 = hydroxamic acid analog of compound 991 at ADaM site",
+   "chains": [
+    "A",
+    "B"
+   ],
+   "receptor_atoms": 4873,
+   "ligand_heavy_atoms": 32,
+   "ligand_smiles": "Cn1ccc2cc(ccc12)c3cc4nc([nH]c4cc3Cl)Oc5ccc(C)c(c5)C(=O)NO",
+   "ligand_formula": "C24 H19 Cl N4 O3",
+   "box_center": [
+    -18.436,
+    27.09,
+    -40.218
+   ],
+   "ligand_span": [
+    14.68,
+    6.73,
+    5.99
+   ]
+  },
+  "gate_top_affinity": -10.665,
+  "gate_pose_rmsds": [
+   0.481,
+   2.295,
+   2.692,
+   2.195,
+   2.208,
+   2.364,
+   9.229,
+   10.221,
+   4.989
+  ],
+  "gate_top_rmsd": 0.481,
+  "gate_best_rmsd": 0.481,
+  "gate_strict_pass": true,
+  "compounds": {
+   "ozanimod": -9.238,
+   "srt1720": -8.893,
+   "compound_991": -11.335,
+   "a-769662": -10.327
+  }
+ },
+ "6B1U": {
+  "meta": {
+   "pdb": "6B1U",
+   "target": "AMPK",
+   "lig": "CG7",
+   "box": 20.0,
+   "resolution": 2.77,
+   "note": "alpha2; CG7 imidazopyridine activator at ADaM site; second heterotrimer (C/D/E) used, CG7 single copy",
+   "chains": [
+    "C",
+    "D"
+   ],
+   "receptor_atoms": 4987,
+   "ligand_heavy_atoms": 34,
+   "ligand_smiles": "Cc1ccc(Oc2[nH]c3cc(Cl)c(nc3n2)c4ccc(cc4)c5ccccc5O)cc1C(O)=O",
+   "ligand_formula": "C26 H18 Cl N3 O4",
+   "box_center": [
+    -48.976,
+    27.954,
+    -67.14
+   ],
+   "ligand_span": [
+    7.29,
+    3.84,
+    16.22
+   ]
+  },
+  "gate_top_affinity": -10.451,
+  "gate_pose_rmsds": [
+   1.199,
+   1.802,
+   1.973,
+   10.275,
+   9.677,
+   9.869,
+   2.393,
+   10.841,
+   6.956
+  ],
+  "gate_top_rmsd": 1.199,
+  "gate_best_rmsd": 1.199,
+  "gate_strict_pass": true,
+  "compounds": {
+   "ozanimod": -9.516,
+   "srt1720": -9.077,
+   "compound_991": -10.276,
+   "a-769662": -9.036
+  }
+ },
+ "4TUH": {
+  "meta": {
+   "pdb": "4TUH",
+   "target": "BCL-xL",
+   "lig": "38H",
+   "box": 26.0,
+   "resolution": 1.8,
+   "note": "BCL-xL + compound 10 (38H) in BH3 groove",
+   "chains": [
+    "A"
+   ],
+   "receptor_atoms": 1160,
+   "ligand_heavy_atoms": 49,
+   "ligand_smiles": "OC(=O)c1nc(sc1CCCOc2ccc(cc2)n3ncc4cncnc34)N5CCc6cccc(C(=O)Nc7sc8ccccc8n7)c6C5",
+   "ligand_formula": "C35 H28 N8 O4 S2",
+   "box_center": [
+    -4.278,
+    18.023,
+    47.679
+   ],
+   "ligand_span": [
+    17.41,
+    16.04,
+    7.79
+   ]
+  },
+  "gate_top_affinity": -13.379,
+  "gate_pose_rmsds": [
+   0.283,
+   2.969,
+   3.528,
+   6.881,
+   3.1,
+   6.884,
+   7.731,
+   4.687,
+   7.172
+  ],
+  "gate_top_rmsd": 0.283,
+  "gate_best_rmsd": 0.283,
+  "gate_strict_pass": true,
+  "compounds": {
+   "netarsudil": -11.859,
+   "a-1155463": -12.97,
+   "venetoclax": -11.14
+  }
+ },
+ "6O0K": {
+  "meta": {
+   "pdb": "6O0K",
+   "target": "BCL-2",
+   "lig": "LBM",
+   "box": 26.0,
+   "resolution": 1.62,
+   "note": "BCL-2 + venetoclax (LBM, altloc A) in BH3 groove",
+   "chains": [
+    "A"
+   ],
+   "receptor_atoms": 1172,
+   "ligand_heavy_atoms": 61,
+   "ligand_smiles": "CC1(C)CCC(=C(C1)c2ccc(Cl)cc2)CN3CCN(CC3)c4ccc(C(=O)N[S](=O)(=O)c5ccc(NCC6CCOCC6)c(c5)[N+]([O-])=O)c(Oc7cnc8[nH]ccc8c7)c4",
+   "ligand_formula": "C45 H50 Cl N7 O7 S",
+   "box_center": [
+    -15.357,
+    2.24,
+    -9.562
+   ],
+   "ligand_span": [
+    9.21,
+    11.92,
+    18.9
+   ]
+  },
+  "gate_top_affinity": -12.076,
+  "gate_pose_rmsds": [
+   0.695,
+   1.587,
+   1.736,
+   3.988,
+   1.897,
+   5.77,
+   3.729,
+   3.854,
+   5.523
+  ],
+  "gate_top_rmsd": 0.695,
+  "gate_best_rmsd": 0.695,
+  "gate_strict_pass": true,
+  "compounds": {
+   "netarsudil": -9.948,
+   "a-1155463": -10.581,
+   "venetoclax": -12.087
+  }
+ }
+}

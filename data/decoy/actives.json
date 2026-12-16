@@ -1,0 +1,216 @@
+{
+  "nampt": [
+    {
+      "name": "NP-A1-R",
+      "smiles": "CSc1ccc(CNC(=O)[C@@H]2CCCN(c3ncnc4nn(-c5ccc(C)cc5)cc34)C2)cc1",
+      "source": "N-PAM activator; PDB 8DSC ligand TIE; Ratia et al. 2023",
+      "props": {
+        "mw": 472.61800000000017,
+        "logp": 4.378620000000004,
+        "hbd": 1,
+        "hba": 6,
+        "rotb": 6,
+        "charge": 0
+      },
+      "canon": "CSc1ccc(CNC(=O)[C@@H]2CCCN(c3ncnc4nn(-c5ccc(C)cc5)cc34)C2)cc1"
+    },
+    {
+      "name": "NAT",
+      "smiles": "CC(C)(C)c1ccccc1OCC(=O)Nc1ccc(O)cc1",
+      "source": "NAMPT activator; PDB 7ENQ ligand J7F; Yao et al. 2022",
+      "props": {
+        "mw": 299.37,
+        "logp": 3.707200000000002,
+        "hbd": 2,
+        "hba": 3,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "CC(C)(C)c1ccccc1OCC(=O)Nc1ccc(O)cc1"
+    },
+    {
+      "name": "SBI-797812",
+      "smiles": "C1CC2CN(CC1O2)S(=O)(=O)C3=CC=C(C=C3)NC(=O)NCC4=CC=NC=C4",
+      "source": "NAMPT activator; Gardell et al. 2019 (EC50 0.37 uM)",
+      "props": {
+        "mw": 402.4760000000001,
+        "logp": 1.9552,
+        "hbd": 2,
+        "hba": 5,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "O=C(NCc1ccncc1)Nc1ccc(S(=O)(=O)N2CC3CCC(C2)O3)cc1"
+    }
+  ],
+  "mtor": [
+    {
+      "name": "PP242",
+      "smiles": "CC(C)N1C2=NC=NC(=C2C(=N1)C3=CC4=C(N3)C=CC(=C4)O)N",
+      "source": "PDB 4JT5 ligand; Yang et al. Nature 2013",
+      "props": {
+        "mw": 308.3450000000001,
+        "logp": 2.8432999999999997,
+        "hbd": 3,
+        "hba": 5,
+        "rotb": 2,
+        "charge": 0
+      },
+      "canon": "CC(C)n1nc(-c2cc3cc(O)ccc3[nH]2)c2c(N)ncnc21"
+    },
+    {
+      "name": "Torin1",
+      "smiles": "CCC(=O)N1CCN(CC1)C2=C(C=C(C=C2)N3C(=O)C=CC4=CN=C5C=CC(=CC5=C43)C6=CC7=CC=CC=C7N=C6)C(F)(F)F",
+      "source": "ATP-competitive mTOR inhibitor (Thoreen et al. 2009)",
+      "props": {
+        "mw": 607.6360000000003,
+        "logp": 6.8315000000000055,
+        "hbd": 0,
+        "hba": 5,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "CCC(=O)N1CCN(c2ccc(-n3c(=O)ccc4cnc5ccc(-c6cnc7ccccc7c6)cc5c43)cc2C(F)(F)F)CC1"
+    },
+    {
+      "name": "Torin2",
+      "smiles": "C1=CC(=CC(=C1)N2C(=O)C=CC3=CN=C4C=CC(=CC4=C32)C5=CN=C(C=C5)N)C(F)(F)F",
+      "source": "PDB 4JSX ligand; Yang et al. Nature 2013",
+      "props": {
+        "mw": 432.40500000000014,
+        "logp": 5.201900000000003,
+        "hbd": 1,
+        "hba": 4,
+        "rotb": 2,
+        "charge": 0
+      },
+      "canon": "Nc1ccc(-c2ccc3ncc4ccc(=O)n(-c5cccc(C(F)(F)F)c5)c4c3c2)cn1"
+    },
+    {
+      "name": "AZD8055",
+      "smiles": "C[C@H]1COCCN1C2=NC(=NC3=C2C=CC(=N3)C4=CC(=C(C=C4)OC)CO)N5CCOC[C@@H]5C",
+      "source": "ATP-competitive mTOR inhibitor (Chresta et al. 2010)",
+      "props": {
+        "mw": 465.55400000000037,
+        "logp": 2.642900000000001,
+        "hbd": 1,
+        "hba": 9,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "COc1ccc(-c2ccc3c(N4CCOC[C@@H]4C)nc(N4CCOC[C@@H]4C)nc3n2)cc1CO"
+    },
+    {
+      "name": "Sapanisertib",
+      "smiles": "CC(C)N1C2=NC=NC(=C2C(=N1)C3=CC4=C(C=C3)OC(=N4)N)N",
+      "source": "ATP-competitive mTOR inhibitor (INK128; Hsieh et al. 2012)",
+      "props": {
+        "mw": 309.3330000000001,
+        "logp": 2.3797999999999995,
+        "hbd": 2,
+        "hba": 7,
+        "rotb": 2,
+        "charge": 0
+      },
+      "canon": "CC(C)n1nc(-c2ccc3oc(N)nc3c2)c2c(N)ncnc21"
+    },
+    {
+      "name": "PI-103",
+      "smiles": "C1COCCN1C2=NC(=NC3=C2OC4=C3C=CC=N4)C5=CC(=CC=C5)O",
+      "source": "PDB 4JT6 ligand; Yang et al. Nature 2013",
+      "props": {
+        "mw": 348.3620000000001,
+        "logp": 2.980200000000002,
+        "hbd": 1,
+        "hba": 7,
+        "rotb": 2,
+        "charge": 0
+      },
+      "canon": "Oc1cccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)c1"
+    },
+    {
+      "name": "Ku-0063794",
+      "smiles": "C[C@@H]1CN(C[C@@H](O1)C)C2=NC3=C(C=CC(=N3)C4=CC(=C(C=C4)OC)CO)C(=N2)N5CCOCC5",
+      "source": "ATP-competitive mTOR inhibitor (Garcia-Martinez et al. 2009)",
+      "props": {
+        "mw": 465.5540000000003,
+        "logp": 2.6429,
+        "hbd": 1,
+        "hba": 9,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "COc1ccc(-c2ccc3c(N4CCOCC4)nc(N4C[C@@H](C)O[C@@H](C)C4)nc3n2)cc1CO"
+    },
+    {
+      "name": "WYE-354",
+      "smiles": "COC(=O)NC1=CC=C(C=C1)C2=NC3=C(C=NN3C4CCN(CC4)C(=O)OC)C(=N2)N5CCOCC5",
+      "source": "ATP-competitive mTOR inhibitor (Yu et al. 2009)",
+      "props": {
+        "mw": 495.5400000000005,
+        "logp": 2.911500000000001,
+        "hbd": 1,
+        "hba": 9,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "COC(=O)Nc1ccc(-c2nc(N3CCOCC3)c3cnn(C4CCN(C(=O)OC)CC4)c3n2)cc1"
+    },
+    {
+      "name": "OSI-027",
+      "smiles": "COC1=CC=CC2=C1NC(=C2)C3=C4C(=NC=NN4C(=N3)C5CCC(CC5)C(=O)O)N",
+      "source": "ATP-competitive mTOR inhibitor (Bhagwat et al. 2011)",
+      "props": {
+        "mw": 406.44600000000025,
+        "logp": 3.2218,
+        "hbd": 3,
+        "hba": 6,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "COc1cccc2cc(-c3nc(C4CCC(C(=O)O)CC4)n4ncnc(N)c34)[nH]c12"
+    },
+    {
+      "name": "Vistusertib",
+      "smiles": "C[C@H]1COCCN1C2=NC(=NC3=C2C=CC(=N3)C4=CC(=CC=C4)C(=O)NC)N5CCOC[C@@H]5C",
+      "source": "ATP-competitive mTOR inhibitor (AZD2014; Pike et al. 2013)",
+      "props": {
+        "mw": 462.5540000000003,
+        "logp": 2.5016000000000007,
+        "hbd": 1,
+        "hba": 8,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "CNC(=O)c1cccc(-c2ccc3c(N4CCOC[C@@H]4C)nc(N4CCOC[C@@H]4C)nc3n2)c1"
+    },
+    {
+      "name": "BEZ235",
+      "smiles": "CC(C)(C#N)C1=CC=C(C=C1)N2C3=C4C=C(C=CC4=NC=C3N(C2=O)C)C5=CC6=CC=CC=C6N=C5",
+      "source": "ATP-competitive mTOR/PI3K inhibitor (Maira et al. 2008)",
+      "props": {
+        "mw": 469.54800000000023,
+        "logp": 5.893780000000006,
+        "hbd": 0,
+        "hba": 4,
+        "rotb": 3,
+        "charge": 0
+      },
+      "canon": "Cn1c(=O)n(-c2ccc(C(C)(C)C#N)cc2)c2c3cc(-c4cnc5ccccc5c4)ccc3ncc21"
+    },
+    {
+      "name": "GDC-0980",
+      "smiles": "CC1=C(SC2=C1N=C(N=C2N3CCOCC3)C4=CN=C(N=C4)N)CN5CCN(CC5)C(=O)[C@H](C)O",
+      "source": "ATP-competitive mTOR/PI3K inhibitor (Sutherlin et al. 2011)",
+      "props": {
+        "mw": 498.6130000000003,
+        "logp": 0.9005200000000009,
+        "hbd": 2,
+        "hba": 11,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "Cc1c(CN2CCN(C(=O)[C@H](C)O)CC2)sc2c(N3CCOCC3)nc(-c3cnc(N)nc3)nc12"
+    }
+  ]
+}

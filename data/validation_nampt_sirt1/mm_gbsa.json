@@ -1,0 +1,262 @@
+[
+ {
+  "target": "nampt",
+  "key": "aprepitant",
+  "slug": "chembl1471",
+  "name": "aprepitant",
+  "role": "new_candidate_expansion",
+  "vina_top": -10.83,
+  "dG_kcal": -14.84,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -14.84
+  },
+  "min_time_s": 172.4,
+  "E_complex_kcal": -27502.11,
+  "E_receptor_kcal": -27742.97,
+  "E_ligand_kcal": 255.7
+ },
+ {
+  "target": "nampt",
+  "key": "zuranolone",
+  "slug": "chembl4105630",
+  "name": "zuranolone",
+  "role": "new_candidate_expansion",
+  "vina_top": -10.311,
+  "dG_kcal": -22.96,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -22.96
+  },
+  "min_time_s": 177.1,
+  "E_complex_kcal": -27615.35,
+  "E_receptor_kcal": -27682.15,
+  "E_ligand_kcal": 89.76
+ },
+ {
+  "target": "nampt",
+  "key": "abiraterone",
+  "slug": "chembl254328",
+  "name": "abiraterone",
+  "role": "new_candidate_expansion",
+  "vina_top": -10.291,
+  "dG_kcal": -26.18,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -26.18
+  },
+  "min_time_s": 173.7,
+  "E_complex_kcal": -27846.63,
+  "E_receptor_kcal": -27906.47,
+  "E_ligand_kcal": 86.02
+ },
+ {
+  "target": "sirt1",
+  "key": "abiraterone",
+  "slug": "chembl254328",
+  "name": "abiraterone",
+  "role": "new_candidate_expansion",
+  "vina_top": -7.052,
+  "dG_kcal": -18.72,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -18.72
+  },
+  "min_time_s": 27.0,
+  "E_complex_kcal": -10121.65,
+  "E_receptor_kcal": -10191.14,
+  "E_ligand_kcal": 88.22
+ },
+ {
+  "target": "sirt1",
+  "key": "finasteride",
+  "slug": "chembl710",
+  "name": "finasteride",
+  "role": "new_candidate_expansion",
+  "vina_top": -6.649,
+  "dG_kcal": -21.14,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -21.14
+  },
+  "min_time_s": 25.2,
+  "E_complex_kcal": -9244.37,
+  "E_receptor_kcal": -9347.5,
+  "E_ligand_kcal": 124.27
+ },
+ {
+  "target": "sirt1",
+  "key": "doc_acetate",
+  "slug": "chembl1200542",
+  "name": "doc_acetate",
+  "role": "new_candidate_expansion",
+  "vina_top": -6.424,
+  "dG_kcal": -21.11,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -21.11
+  },
+  "min_time_s": 20.7,
+  "E_complex_kcal": -9994.96,
+  "E_receptor_kcal": -10078.95,
+  "E_ligand_kcal": 105.1
+ },
+ {
+  "target": "nampt",
+  "key": "np-a1-r",
+  "slug": "np-a1-r",
+  "name": "NP-A1-R",
+  "role": "reference_activator",
+  "vina_top": -10.05,
+  "dG_kcal": -33.28,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -33.28
+  },
+  "min_time_s": 205.6,
+  "E_complex_kcal": -27022.77,
+  "E_receptor_kcal": -27017.26,
+  "E_ligand_kcal": 27.77,
+  "archived_dG_kcal": -29.98
+ },
+ {
+  "target": "nampt",
+  "key": "cb30865",
+  "slug": "cb30865",
+  "name": "CB30865",
+  "role": "previous_consensus_candidate",
+  "vina_top": -9.911,
+  "dG_kcal": -40.37,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -40.37
+  },
+  "min_time_s": 133.7,
+  "E_complex_kcal": -28316.35,
+  "E_receptor_kcal": -28191.99,
+  "E_ligand_kcal": -83.99,
+  "archived_dG_kcal": -39.64
+ },
+ {
+  "target": "nampt",
+  "key": "srt1720",
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "previous_candidate",
+  "vina_top": -10.197,
+  "dG_kcal": -40.31,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -40.31
+  },
+  "min_time_s": 134.9,
+  "E_complex_kcal": -28178.96,
+  "E_receptor_kcal": -28302.79,
+  "E_ligand_kcal": 164.14,
+  "archived_dG_kcal": -39.52
+ },
+ {
+  "target": "nampt",
+  "key": "kpt-9274",
+  "slug": "kpt-9274",
+  "name": "KPT-9274",
+  "role": "known_inhibitor_reference",
+  "vina_top": -11.039,
+  "dG_kcal": -25.88,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -25.88
+  },
+  "min_time_s": 131.9,
+  "E_complex_kcal": -28315.27,
+  "E_receptor_kcal": -28206.89,
+  "E_ligand_kcal": -82.5,
+  "archived_dG_kcal": -25.44
+ },
+ {
+  "target": "sirt1",
+  "key": "4tq",
+  "slug": "4tq",
+  "name": "4TQ",
+  "role": "crystal_ligand_reference",
+  "vina_top": -7.16,
+  "dG_kcal": -23.77,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -23.77
+  },
+  "min_time_s": 19.6,
+  "E_complex_kcal": -10061.05,
+  "E_receptor_kcal": -10043.17,
+  "E_ligand_kcal": 5.89,
+  "archived_dG_kcal": -23.98
+ },
+ {
+  "target": "sirt1",
+  "key": "srt1720",
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "stac_reference",
+  "vina_top": -6.363,
+  "dG_kcal": -29.19,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -29.19
+  },
+  "min_time_s": 19.2,
+  "E_complex_kcal": -9921.99,
+  "E_receptor_kcal": -10045.34,
+  "E_ligand_kcal": 152.54,
+  "archived_dG_kcal": -28.22
+ },
+ {
+  "target": "sirt1",
+  "key": "srt2183",
+  "slug": "srt2183",
+  "name": "SRT2183",
+  "role": "stac_reference",
+  "vina_top": -6.239,
+  "dG_kcal": -25.97,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -25.97
+  },
+  "min_time_s": 20.3,
+  "E_complex_kcal": -10035.14,
+  "E_receptor_kcal": -10039.66,
+  "E_ligand_kcal": 30.48,
+  "archived_dG_kcal": -25.26
+ },
+ {
+  "target": "sirt1",
+  "key": "ursolic_acid",
+  "slug": "ursolic_acid",
+  "name": "ursolic acid",
+  "role": "previous_candidate",
+  "vina_top": -6.307,
+  "dG_kcal": -19.75,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -19.75
+  },
+  "min_time_s": 19.6,
+  "E_complex_kcal": -9950.0,
+  "E_receptor_kcal": -10038.93,
+  "E_ligand_kcal": 108.68,
+  "archived_dG_kcal": -18.1
+ }
+]

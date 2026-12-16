@@ -1,0 +1,168 @@
+{
+  "ampk": {
+    "target": "ampk",
+    "n_total": 82,
+    "n_actives": 4,
+    "n_decoys": 78,
+    "decoys_missing": [],
+    "prep_failed": [
+      "ampk_d002",
+      "ampk_d004"
+    ],
+    "auc": 0.994,
+    "ef1": 25.0,
+    "ef1_hits": 1,
+    "ef1_k": 1,
+    "ef5": 15.0,
+    "ef5_hits": 3,
+    "ef5_k": 4,
+    "ef10": 10.0,
+    "ef10_hits": 4,
+    "ef10_k": 8,
+    "active_ranks": {
+      "compound 991": {
+        "rank": 1,
+        "of": 82,
+        "percentile": 1.2,
+        "score": -11.026
+      },
+      "MK-8722": {
+        "rank": 2,
+        "of": 82,
+        "percentile": 2.4,
+        "score": -10.91
+      },
+      "PF-739": {
+        "rank": 3,
+        "of": 82,
+        "percentile": 3.7,
+        "score": -10.181
+      },
+      "A-769662": {
+        "rank": 6,
+        "of": 82,
+        "percentile": 7.3,
+        "score": -9.414
+      }
+    },
+    "consensus_ranks": {
+      "apigenin": {
+        "rank": 18,
+        "of": 83,
+        "percentile": 21.7,
+        "score": -8.365
+      },
+      "genistein": {
+        "rank": 26,
+        "of": 83,
+        "percentile": 31.3,
+        "score": -8.123
+      },
+      "SRT1720": {
+        "rank": 8,
+        "of": 83,
+        "percentile": 9.6,
+        "score": -8.998
+      }
+    },
+    "reference_only_ranks": {
+      "17alpha-estradiol": {
+        "rank": 15,
+        "of": 83,
+        "percentile": 18.1,
+        "score": -8.618
+      },
+      "GSK621": {
+        "rank": 37,
+        "of": 83,
+        "percentile": 44.6,
+        "score": -7.676
+      },
+      "salicylic acid": {
+        "rank": 81,
+        "of": 83,
+        "percentile": 97.6,
+        "score": -5.475
+      }
+    },
+    "decoy_score_median": -7.457,
+    "decoy_score_best": -9.803,
+    "decoy_score_worst": -3.758,
+    "top10": [
+      {
+        "rank": 1,
+        "name": "compound 991",
+        "label": "active",
+        "score": -11.026
+      },
+      {
+        "rank": 2,
+        "name": "MK-8722",
+        "label": "active",
+        "score": -10.91
+      },
+      {
+        "rank": 3,
+        "name": "PF-739",
+        "label": "active",
+        "score": -10.181
+      },
+      {
+        "rank": 4,
+        "name": "ampk_d039",
+        "label": "decoy",
+        "score": -9.803
+      },
+      {
+        "rank": 5,
+        "name": "ampk_d076",
+        "label": "decoy",
+        "score": -9.419
+      },
+      {
+        "rank": 6,
+        "name": "A-769662",
+        "label": "active",
+        "score": -9.414
+      },
+      {
+        "rank": 7,
+        "name": "ampk_d018",
+        "label": "decoy",
+        "score": -9.255
+      },
+      {
+        "rank": 8,
+        "name": "ampk_d045",
+        "label": "decoy",
+        "score": -8.767
+      },
+      {
+        "rank": 9,
+        "name": "ampk_d060",
+        "label": "decoy",
+        "score": -8.761
+      },
+      {
+        "rank": 10,
+        "name": "ampk_d043",
+        "label": "decoy",
+        "score": -8.748
+      }
+    ],
+    "collapsed_stereoisomers": {
+      "n_total": 80,
+      "n_decoys": 76,
+      "auc": 0.993,
+      "ef1": 25.0,
+      "ef5": 15.0,
+      "ef10": 10.0,
+      "active_ranks": {
+        "compound 991": 1,
+        "MK-8722": 2,
+        "PF-739": 3,
+        "A-769662": 6
+      }
+    }
+  }
+}

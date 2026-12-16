@@ -1,0 +1,374 @@
+{
+  "nampt:aprepitant": {
+    "aprepitant_conf01": {
+      "status": "ok",
+      "top_affinity": -10.698,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf02": {
+      "status": "ok",
+      "top_affinity": -10.745,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf03": {
+      "status": "ok",
+      "top_affinity": -10.727,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf04": {
+      "status": "ok",
+      "top_affinity": -10.702,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf05": {
+      "status": "ok",
+      "top_affinity": -10.709,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf06": {
+      "status": "ok",
+      "top_affinity": -10.601,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf07": {
+      "status": "ok",
+      "top_affinity": -10.708,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf08": {
+      "status": "ok",
+      "top_affinity": -10.663,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf09": {
+      "status": "ok",
+      "top_affinity": -10.893,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "aprepitant_conf10": {
+      "status": "ok",
+      "top_affinity": -10.86,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "nampt:zuranolone": {
+    "zuranolone_conf01": {
+      "status": "ok",
+      "top_affinity": -9.837,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf02": {
+      "status": "ok",
+      "top_affinity": -9.849,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf03": {
+      "status": "ok",
+      "top_affinity": -9.849,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf04": {
+      "status": "ok",
+      "top_affinity": -9.801,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf05": {
+      "status": "ok",
+      "top_affinity": -9.56,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf06": {
+      "status": "ok",
+      "top_affinity": -9.811,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf07": {
+      "status": "ok",
+      "top_affinity": -9.759,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf08": {
+      "status": "ok",
+      "top_affinity": -10.356,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf09": {
+      "status": "ok",
+      "top_affinity": -10.086,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "zuranolone_conf10": {
+      "status": "ok",
+      "top_affinity": -10.38,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "nampt:abiraterone": {
+    "abiraterone_conf01": {
+      "status": "ok",
+      "top_affinity": -10.289,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf02": {
+      "status": "ok",
+      "top_affinity": -10.256,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf03": {
+      "status": "ok",
+      "top_affinity": -10.577,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf04": {
+      "status": "ok",
+      "top_affinity": -10.557,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf05": {
+      "status": "ok",
+      "top_affinity": -9.69,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf06": {
+      "status": "ok",
+      "top_affinity": -10.281,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf07": {
+      "status": "ok",
+      "top_affinity": -10.038,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf08": {
+      "status": "ok",
+      "top_affinity": -10.186,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf09": {
+      "status": "ok",
+      "top_affinity": -9.949,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf10": {
+      "status": "ok",
+      "top_affinity": -10.36,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:abiraterone": {
+    "abiraterone_conf01": {
+      "status": "ok",
+      "top_affinity": -7.044,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf02": {
+      "status": "ok",
+      "top_affinity": -7.035,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf03": {
+      "status": "ok",
+      "top_affinity": -6.968,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf04": {
+      "status": "ok",
+      "top_affinity": -6.947,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf05": {
+      "status": "ok",
+      "top_affinity": -6.784,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf06": {
+      "status": "ok",
+      "top_affinity": -6.658,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf07": {
+      "status": "ok",
+      "top_affinity": -6.774,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf08": {
+      "status": "ok",
+      "top_affinity": -6.826,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf09": {
+      "status": "ok",
+      "top_affinity": -6.915,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "abiraterone_conf10": {
+      "status": "ok",
+      "top_affinity": -6.732,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:finasteride": {
+    "finasteride_conf01": {
+      "status": "ok",
+      "top_affinity": -6.577,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf02": {
+      "status": "ok",
+      "top_affinity": -6.58,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf03": {
+      "status": "ok",
+      "top_affinity": -6.572,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf04": {
+      "status": "ok",
+      "top_affinity": -6.564,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf05": {
+      "status": "ok",
+      "top_affinity": -6.586,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf06": {
+      "status": "ok",
+      "top_affinity": -6.573,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf07": {
+      "status": "ok",
+      "top_affinity": -6.622,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf08": {
+      "status": "ok",
+      "top_affinity": -6.644,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf09": {
+      "status": "ok",
+      "top_affinity": -6.611,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "finasteride_conf10": {
+      "status": "ok",
+      "top_affinity": -6.653,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "sirt1:doc_acetate": {
+    "doc_acetate_conf01": {
+      "status": "ok",
+      "top_affinity": -6.491,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf02": {
+      "status": "ok",
+      "top_affinity": -6.352,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf03": {
+      "status": "ok",
+      "top_affinity": -6.523,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf04": {
+      "status": "ok",
+      "top_affinity": -6.332,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf05": {
+      "status": "ok",
+      "top_affinity": -6.266,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf06": {
+      "status": "ok",
+      "top_affinity": -6.209,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf07": {
+      "status": "ok",
+      "top_affinity": -6.521,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf08": {
+      "status": "ok",
+      "top_affinity": -6.271,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf09": {
+      "status": "ok",
+      "top_affinity": -6.18,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "doc_acetate_conf10": {
+      "status": "ok",
+      "top_affinity": -6.236,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  }
+}

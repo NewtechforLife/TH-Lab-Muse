@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "kpt-9274",
+  "name": "KPT-9274",
+  "vina_top": -11.039,
+  "dG_kcal": -25.44,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -25.44
+  },
+  "min_time_s": 139.4,
+  "E_complex_kcal": -28509.19,
+  "E_receptor_kcal": -28393.31,
+  "E_ligand_kcal": -90.44
+ },
+ {
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "vina_top": -10.197,
+  "dG_kcal": -39.52,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -39.52
+  },
+  "min_time_s": 134.4,
+  "E_complex_kcal": -28293.04,
+  "E_receptor_kcal": -28408.41,
+  "E_ligand_kcal": 154.89
+ },
+ {
+  "slug": "np-a1-r",
+  "name": "NP-A1-R",
+  "vina_top": -10.05,
+  "dG_kcal": -29.98,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -29.98
+  },
+  "min_time_s": 206.4,
+  "E_complex_kcal": -27256.86,
+  "E_receptor_kcal": -27257.84,
+  "E_ligand_kcal": 30.96
+ },
+ {
+  "slug": "cb30865",
+  "name": "CB30865",
+  "vina_top": -9.911,
+  "dG_kcal": -39.64,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -39.64
+  },
+  "min_time_s": 139.9,
+  "E_complex_kcal": -28343.61,
+  "E_receptor_kcal": -28210.42,
+  "E_ligand_kcal": -93.55
+ },
+ {
+  "slug": "ursolic_acid",
+  "name": "ursolic acid",
+  "vina_top": -9.801,
+  "dG_kcal": -22.39,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -22.39
+  },
+  "min_time_s": 142.4,
+  "E_complex_kcal": -28309.28,
+  "E_receptor_kcal": -28396.85,
+  "E_ligand_kcal": 109.96
+ },
+ {
+  "slug": "ot-82",
+  "name": "OT-82",
+  "vina_top": -9.783,
+  "error": "EmbedMolecule failed in fallback"
+ },
+ {
+  "slug": "stf-118804",
+  "name": "STF-118804",
+  "vina_top": -9.67,
+  "dG_kcal": -19.01,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -19.01
+  },
+  "min_time_s": 141.2,
+  "E_complex_kcal": -28467.23,
+  "E_receptor_kcal": -28479.91,
+  "E_ligand_kcal": 31.7
+ },
+ {
+  "slug": "gne-618",
+  "name": "GNE-618",
+  "vina_top": -9.61,
+  "dG_kcal": -7.28,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -7.28
+  },
+  "min_time_s": 141.6,
+  "E_complex_kcal": -28345.42,
+  "E_receptor_kcal": -28409.5,
+  "E_ligand_kcal": 71.36
+ },
+ {
+  "slug": "losartan",
+  "name": "losartan",
+  "vina_top": -9.419,
+  "dG_kcal": -26.65,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -26.65
+  },
+  "min_time_s": 139.8,
+  "E_complex_kcal": -28409.01,
+  "E_receptor_kcal": -28394.04,
+  "E_ligand_kcal": 11.68
+ },
+ {
+  "slug": "atorvastatin",
+  "name": "atorvastatin",
+  "vina_top": -9.368,
+  "dG_kcal": -70.5,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -70.5
+  },
+  "min_time_s": 139.6,
+  "E_complex_kcal": -28499.3,
+  "E_receptor_kcal": -28403.69,
+  "E_ligand_kcal": -25.11
+ },
+ {
+  "slug": "nat",
+  "name": "NAT",
+  "vina_top": -8.2,
+  "dG_kcal": -20.38,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -20.38
+  },
+  "min_time_s": 140.4,
+  "E_complex_kcal": -28409.88,
+  "E_receptor_kcal": -28387.62,
+  "E_ligand_kcal": -1.88
+ },
+ {
+  "slug": "sbi-797812",
+  "name": "SBI-797812",
+  "vina_top": -8.754,
+  "dG_kcal": -12.35,
+  "charge_method": "mmff94",
+  "poses": {
+   "1": -12.35
+  },
+  "min_time_s": 154.0,
+  "E_complex_kcal": -27301.68,
+  "E_receptor_kcal": -27297.81,
+  "E_ligand_kcal": 8.48
+ }
+]

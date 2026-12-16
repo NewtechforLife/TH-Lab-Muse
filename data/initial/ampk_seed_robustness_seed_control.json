@@ -1,0 +1,48 @@
+{
+  "genistein_seed11": {
+    "energies_kcal_mol": [
+      -8.119,
+      -7.754,
+      -7.695,
+      -7.607,
+      -7.31,
+      -6.653,
+      -6.574,
+      -6.53,
+      -6.522
+    ],
+    "poses_sha256": "7a156131f96b60d375ef1eaaa6599af01382ff2dac4b95fe96b7a3a95739219c"
+  },
+  "genistein_seed11_repeat": {
+    "energies_kcal_mol": [
+      -8.119,
+      -7.754,
+      -7.695,
+      -7.607,
+      -7.31,
+      -6.653,
+      -6.574,
+      -6.53,
+      -6.522
+    ],
+    "poses_sha256": "7a156131f96b60d375ef1eaaa6599af01382ff2dac4b95fe96b7a3a95739219c"
+  },
+  "genistein_seed23": {
+    "energies_kcal_mol": [
+      -8.118,
+      -7.743,
+      -7.611,
+      -7.282,
+      -6.65,
+      -6.562,
+      -6.541,
+      -5.867,
+      -5.772
+    ],
+    "poses_sha256": "df23a86698c4c041215524deac579b1a88c881c6944bf99c3fa599e60913f3d3"
+  },
+  "same_seed_energies_identical": true,
+  "same_seed_poses_identical": true,
+  "different_seed_energies_differ": true,
+  "different_seed_poses_differ": true
+}

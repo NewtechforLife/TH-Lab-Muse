@@ -1,0 +1,38 @@
+[
+  {
+    "pose": 1,
+    "affinity": -10.839
+  },
+  {
+    "pose": 2,
+    "affinity": -10.66
+  },
+  {
+    "pose": 3,
+    "affinity": -10.056
+  },
+  {
+    "pose": 4,
+    "affinity": -9.382
+  },
+  {
+    "pose": 5,
+    "affinity": -9.355
+  },
+  {
+    "pose": 6,
+    "affinity": -9.187
+  },
+  {
+    "pose": 7,
+    "affinity": -8.957
+  },
+  {
+    "pose": 8,
+    "affinity": -8.849
+  },
+  {
+    "pose": 9,
+    "affinity": -8.495
+  }
+]

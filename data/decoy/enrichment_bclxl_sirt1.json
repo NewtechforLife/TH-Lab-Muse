@@ -1,0 +1,313 @@
+{
+  "bclxl": {
+    "target": "bclxl",
+    "n_total": 61,
+    "n_actives": 3,
+    "n_decoys": 58,
+    "decoys_missing": [],
+    "prep_failed": [
+      "bclxl_d041",
+      "bclxl_d043"
+    ],
+    "auc": 0.879,
+    "ef1": 33.33,
+    "ef1_hits": 1,
+    "ef1_k": 1,
+    "ef5": 6.67,
+    "ef5_hits": 1,
+    "ef5_k": 3,
+    "ef10": 3.33,
+    "ef10_hits": 1,
+    "ef10_k": 6,
+    "active_ranks": {
+      "A-1155463": {
+        "rank": 1,
+        "of": 61,
+        "percentile": 1.6,
+        "score": -13.404
+      },
+      "WEHI-539": {
+        "rank": 10,
+        "of": 61,
+        "percentile": 16.4,
+        "score": -12.303
+      },
+      "A-1331852": {
+        "rank": 16,
+        "of": 61,
+        "percentile": 26.2,
+        "score": -11.382
+      }
+    },
+    "consensus_ranks": {
+      "losartan": {
+        "rank": 27,
+        "of": 62,
+        "percentile": 43.5,
+        "score": -10.311
+      },
+      "nordihydroguaiaretic acid": {
+        "rank": 28,
+        "of": 62,
+        "percentile": 45.2,
+        "score": -10.194
+      },
+      "apigenin": {
+        "rank": 28,
+        "of": 62,
+        "percentile": 45.2,
+        "score": -10.063
+      },
+      "pioglitazone": {
+        "rank": 33,
+        "of": 62,
+        "percentile": 53.2,
+        "score": -9.706
+      }
+    },
+    "reference_only_ranks": {
+      "venetoclax": {
+        "rank": 13,
+        "of": 62,
+        "percentile": 21.0,
+        "score": -12.005
+      }
+    },
+    "decoy_score_median": -9.63,
+    "decoy_score_best": -12.911,
+    "decoy_score_worst": -5.01,
+    "top10": [
+      {
+        "rank": 1,
+        "name": "A-1155463",
+        "label": "active",
+        "score": -13.404
+      },
+      {
+        "rank": 2,
+        "name": "bclxl_d052",
+        "label": "decoy",
+        "score": -12.911
+      },
+      {
+        "rank": 3,
+        "name": "bclxl_d050",
+        "label": "decoy",
+        "score": -12.908
+      },
+      {
+        "rank": 4,
+        "name": "bclxl_d051",
+        "label": "decoy",
+        "score": -12.823
+      },
+      {
+        "rank": 5,
+        "name": "bclxl_d054",
+        "label": "decoy",
+        "score": -12.755
+      },
+      {
+        "rank": 6,
+        "name": "bclxl_d055",
+        "label": "decoy",
+        "score": -12.692
+      },
+      {
+        "rank": 7,
+        "name": "bclxl_d008",
+        "label": "decoy",
+        "score": -12.635
+      },
+      {
+        "rank": 8,
+        "name": "bclxl_d006",
+        "label": "decoy",
+        "score": -12.602
+      },
+      {
+        "rank": 9,
+        "name": "bclxl_d053",
+        "label": "decoy",
+        "score": -12.581
+      },
+      {
+        "rank": 10,
+        "name": "WEHI-539",
+        "label": "active",
+        "score": -12.303
+      }
+    ],
+    "collapsed_stereoisomers": {
+      "n_total": 55,
+      "n_decoys": 52,
+      "auc": 0.942,
+      "ef1": 33.33,
+      "ef5": 6.67,
+      "ef10": 6.67,
+      "active_ranks": {
+        "A-1155463": 1,
+        "WEHI-539": 4,
+        "A-1331852": 10
+      }
+    }
+  },
+  "sirt1": {
+    "target": "sirt1",
+    "n_total": 83,
+    "n_actives": 4,
+    "n_decoys": 79,
+    "decoys_missing": [],
+    "prep_failed": [
+      "sirt1_d067"
+    ],
+    "auc": 0.908,
+    "ef1": 25.0,
+    "ef1_hits": 1,
+    "ef1_k": 1,
+    "ef5": 5.0,
+    "ef5_hits": 1,
+    "ef5_k": 4,
+    "ef10": 5.0,
+    "ef10_hits": 2,
+    "ef10_k": 8,
+    "active_ranks": {
+      "4TQ": {
+        "rank": 1,
+        "of": 83,
+        "percentile": 1.2,
+        "score": -7.16
+      },
+      "SRT1720": {
+        "rank": 6,
+        "of": 83,
+        "percentile": 7.2,
+        "score": -6.363
+      },
+      "SRT2183": {
+        "rank": 10,
+        "of": 83,
+        "percentile": 12.0,
+        "score": -6.239
+      },
+      "SRT2104": {
+        "rank": 22,
+        "of": 83,
+        "percentile": 26.5,
+        "score": -5.85
+      }
+    },
+    "consensus_ranks": {
+      "17alpha-estradiol": {
+        "rank": 27,
+        "of": 84,
+        "percentile": 32.1,
+        "score": -5.782
+      },
+      "ursolic acid": {
+        "rank": 9,
+        "of": 84,
+        "percentile": 10.7,
+        "score": -6.307
+      },
+      "dehydroepiandrosterone": {
+        "rank": 22,
+        "of": 84,
+        "percentile": 26.2,
+        "score": -5.851
+      },
+      "simvastatin": {
+        "rank": 48,
+        "of": 84,
+        "percentile": 57.1,
+        "score": -5.459
+      },
+      "dasatinib": {
+        "rank": 27,
+        "of": 84,
+        "percentile": 32.1,
+        "score": -5.782
+      }
+    },
+    "reference_only_ranks": {},
+    "decoy_score_median": -5.545,
+    "decoy_score_best": -7.117,
+    "decoy_score_worst": -3.102,
+    "top10": [
+      {
+        "rank": 1,
+        "name": "4TQ",
+        "label": "active",
+        "score": -7.16
+      },
+      {
+        "rank": 2,
+        "name": "sirt1_d015",
+        "label": "decoy",
+        "score": -7.117
+      },
+      {
+        "rank": 3,
+        "name": "sirt1_d072",
+        "label": "decoy",
+        "score": -6.921
+      },
+      {
+        "rank": 4,
+        "name": "sirt1_d063",
+        "label": "decoy",
+        "score": -6.684
+      },
+      {
+        "rank": 5,
+        "name": "sirt1_d038",
+        "label": "decoy",
+        "score": -6.375
+      },
+      {
+        "rank": 6,
+        "name": "SRT1720",
+        "label": "active",
+        "score": -6.363
+      },
+      {
+        "rank": 7,
+        "name": "sirt1_d016",
+        "label": "decoy",
+        "score": -6.345
+      },
+      {
+        "rank": 8,
+        "name": "sirt1_d025",
+        "label": "decoy",
+        "score": -6.327
+      },
+      {
+        "rank": 9,
+        "name": "sirt1_d060",
+        "label": "decoy",
+        "score": -6.284
+      },
+      {
+        "rank": 10,
+        "name": "SRT2183",
+        "label": "active",
+        "score": -6.239
+      }
+    ],
+    "collapsed_stereoisomers": {
+      "n_total": 82,
+      "n_decoys": 78,
+      "auc": 0.907,
+      "ef1": 25.0,
+      "ef5": 5.0,
+      "ef10": 5.0,
+      "active_ranks": {
+        "4TQ": 1,
+        "SRT1720": 6,
+        "SRT2183": 10,
+        "SRT2104": 22
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "srt1720",
+  "name": "SRT1720",
+  "role": "drugage",
+  "vina_top": -8.998,
+  "dG_kcal": -21.24,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -21.24
+  },
+  "min_time_s": 134.4,
+  "E_complex_kcal": -16977.25,
+  "E_receptor_kcal": -17172.07,
+  "E_ligand_kcal": 216.06
+ },
+ {
+  "slug": "dasatinib",
+  "name": "dasatinib",
+  "role": "drugage",
+  "vina_top": -8.686,
+  "dG_kcal": -47.19,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -47.19
+  },
+  "min_time_s": 113.4,
+  "E_complex_kcal": -17530.49,
+  "E_receptor_kcal": -17435.29,
+  "E_ligand_kcal": -48.0
+ },
+ {
+  "slug": "17alpha-estradiol",
+  "name": "17alpha-estradiol",
+  "role": "drugage",
+  "vina_top": -8.618,
+  "dG_kcal": -16.8,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -16.8
+  },
+  "min_time_s": 116.7,
+  "E_complex_kcal": -17064.4,
+  "E_receptor_kcal": -17119.27,
+  "E_ligand_kcal": 71.67
+ },
+ {
+  "slug": "apigenin",
+  "name": "apigenin",
+  "role": "nad_pathway",
+  "vina_top": -8.365,
+  "dG_kcal": -7.51,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -7.51
+  },
+  "min_time_s": 117.6,
+  "E_complex_kcal": -17497.92,
+  "E_receptor_kcal": -17400.52,
+  "E_ligand_kcal": -89.89
+ },
+ {
+  "slug": "genistein",
+  "name": "genistein",
+  "role": "drugage",
+  "vina_top": -8.123,
+  "dG_kcal": -8.93,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -8.93
+  },
+  "min_time_s": 110.2,
+  "E_complex_kcal": -17460.44,
+  "E_receptor_kcal": -17415.83,
+  "E_ligand_kcal": -35.68
+ },
+ {
+  "slug": "navitoclax",
+  "name": "navitoclax",
+  "role": "drugage",
+  "vina_top": -8.089,
+  "dG_kcal": -22.11,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -22.11
+  },
+  "min_time_s": 139.7,
+  "E_complex_kcal": -16988.48,
+  "E_receptor_kcal": -17209.6,
+  "E_ligand_kcal": 243.23
+ },
+ {
+  "slug": "compound_991",
+  "name": "compound 991",
+  "role": "reference_activator",
+  "vina_top": -11.026,
+  "dG_kcal": -47.2,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -47.2
+  },
+  "min_time_s": 111.9,
+  "E_complex_kcal": -17419.26,
+  "E_receptor_kcal": -17352.0,
+  "E_ligand_kcal": -20.05
+ },
+ {
+  "slug": "mk-8722",
+  "name": "MK-8722",
+  "role": "ampk_activator",
+  "vina_top": -10.91,
+  "dG_kcal": -36.34,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -36.34
+  },
+  "min_time_s": 123.7,
+  "E_complex_kcal": -17258.88,
+  "E_receptor_kcal": -17278.42,
+  "E_ligand_kcal": 55.87
+ },
+ {
+  "slug": "pf-739",
+  "name": "PF-739",
+  "role": "ampk_activator",
+  "vina_top": -10.181,
+  "dG_kcal": -40.78,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -40.78
+  },
+  "min_time_s": 102.9,
+  "E_complex_kcal": -17330.41,
+  "E_receptor_kcal": -17330.61,
+  "E_ligand_kcal": 40.99
+ },
+ {
+  "slug": "a-769662",
+  "name": "A-769662",
+  "role": "ampk_activator",
+  "vina_top": -9.414,
+  "dG_kcal": -16.9,
+  "charge_method": "mmff94",
+  "min_steps": 20,
+  "poses": {
+   "1": -16.9
+  },
+  "min_time_s": 126.6,
+  "E_complex_kcal": -17236.65,
+  "E_receptor_kcal": -17231.51,
+  "E_ligand_kcal": 11.76
+ }
+]

@@ -1,0 +1,99 @@
+## NAMPT (n=52)
+Spearman rho (Vina top vs Vinardo top): 0.925 (p=1.22e-22)
+Vina top-10 in Vinardo top-10: 7/10 -> ['atorvastatin', 'cb30865', 'losartan', 'np-a1-r', 'ot-82', 'srt1720', 'stf-118804']
+Vinardo top-10 (Vina rank in parens):
+   1. losartan                     vinardo -6.44 (vina rank 9, -9.42)
+   2. stf-118804                   vinardo -6.32 (vina rank 7, -9.67)
+   3. epigallocatechin_gallate     vinardo -6.09 (vina rank 11, -9.29)
+   4. dehydroepiandrosterone       vinardo -6.05 (vina rank 14, -9.24)
+   5. np-a1-r                      vinardo -5.97 (vina rank 3, -10.05)
+   6. ot-82                        vinardo -5.95 (vina rank 6, -9.78)
+   7. nordihydroguaiaretic_acid    vinardo -5.89 (vina rank 13, -9.26)
+   8. cb30865                      vinardo -5.71 (vina rank 4, -9.91)
+   9. atorvastatin                 vinardo -5.60 (vina rank 10, -9.37)
+  10. srt1720                      vinardo -5.58 (vina rank 2, -10.20)
+Named candidates:
+  srt1720         vina rank  2 (-10.20) -> vinardo rank 10 (-5.58)
+  ursolic_acid    vina rank  5 (-9.80) -> vinardo rank 14 (-5.25)
+  cb30865         vina rank  4 (-9.91) -> vinardo rank  8 (-5.71)
+  np-a1-r         vina rank  3 (-10.05) -> vinardo rank  5 (-5.97)
+  nat             vina rank 22 (-8.20) -> vinardo rank 18 (-4.67)
+Largest rank shifts (|d|>=10):
+  minocycline                  vina 15 (-8.94) -> vinardo 29 (-4.04)  d=14
+  p7c3                         vina 28 (-7.75) -> vinardo 15 (-4.97)  d=13
+  tryptophan                   vina 33 (-6.98) -> vinardo 21 (-4.45)  d=12
+  caffeine                     vina 39 (-5.45) -> vinardo 51 (-2.36)  d=12
+  kpt-9274                     vina  1 (-11.04) -> vinardo 12 (-5.42)  d=11
+  dehydroepiandrosterone       vina 14 (-9.24) -> vinardo  4 (-6.05)  d=10
+Pose-rank stability (full set, Vina pose order vs Vinardo):
+  kpt-9274        n=9 vinardo-rank of Vina pose1: 3, best Vinardo pose: 5, per-pose rho=0.67
+  srt1720         n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.93
+  np-a1-r         n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.45
+  cb30865         n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.72
+  ursolic_acid    n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.57
+  ot-82           n=9 vinardo-rank of Vina pose1: 4, best Vinardo pose: 2, per-pose rho=0.45
+  stf-118804      n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.62
+  gne-618         n=9 vinardo-rank of Vina pose1: 6, best Vinardo pose: 2, per-pose rho=0.48
+  losartan        n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.07
+  atorvastatin    n=9 vinardo-rank of Vina pose1: 3, best Vinardo pose: 4, per-pose rho=0.75
+  nat             n=9 vinardo-rank of Vina pose1: 2, best Vinardo pose: 9, per-pose rho=-0.08
+Method check |vina score() - dock energy| top pose: max 0.006, mean 0.001
+
+## MTOR (n=53)
+Spearman rho (Vina top vs Vinardo top): 0.776 (p=8.88e-12)
+Vina top-10 in Vinardo top-10: 3/10 -> ['bez235', 'dasatinib', 'torin2']
+Vinardo top-10 (Vina rank in parens):
+   1. bez235                       vinardo -7.92 (vina rank 1, -11.46)
+   2. genistein                    vinardo -6.74 (vina rank 15, -8.63)
+   3. torin2                       vinardo -6.67 (vina rank 3, -10.11)
+   4. urolithin_a                  vinardo -6.51 (vina rank 16, -8.44)
+   5. nordihydroguaiaretic_acid    vinardo -6.49 (vina rank 20, -8.22)
+   6. 17alpha-estradiol            vinardo -6.36 (vina rank 23, -7.96)
+   7. ibuprofen                    vinardo -6.36 (vina rank 27, -7.52)
+   8. dasatinib                    vinardo -6.34 (vina rank 9, -9.02)
+   9. pioglitazone                 vinardo -6.30 (vina rank 21, -8.18)
+  10. pp242                        vinardo -6.13 (vina rank 11, -8.82)
+Named candidates:
+  srt1720         vina rank  4 (-10.05) -> vinardo rank 19 (-5.50)
+  dasatinib       vina rank  9 (-9.02) -> vinardo rank  8 (-6.34)
+  genistein       vina rank 15 (-8.63) -> vinardo rank  2 (-6.74)
+  pp242           vina rank 11 (-8.82) -> vinardo rank 10 (-6.13)
+  bez235          vina rank  1 (-11.46) -> vinardo rank  1 (-7.92)
+  torin1          vina rank  2 (-10.50) -> vinardo rank 12 (-5.94)
+  torin2          vina rank  3 (-10.11) -> vinardo rank  3 (-6.67)
+Largest rank shifts (|d|>=10):
+  dehydroepiandrosterone       vina 24 (-7.64) -> vinardo 50 (-3.02)  d=26
+  ibuprofen                    vina 27 (-7.52) -> vinardo  7 (-6.36)  d=20
+  navitoclax                   vina 10 (-8.87) -> vinardo 29 (-4.75)  d=19
+  17alpha-estradiol            vina 23 (-7.96) -> vinardo  6 (-6.36)  d=17
+  vistusertib                  vina  5 (-9.59) -> vinardo 20 (-5.49)  d=15
+  tryptophan                   vina 30 (-7.24) -> vinardo 15 (-5.79)  d=15
+  srt1720                      vina  4 (-10.05) -> vinardo 19 (-5.50)  d=15
+  nordihydroguaiaretic_acid    vina 20 (-8.22) -> vinardo  5 (-6.49)  d=15
+  ku-0063794                   vina 13 (-8.77) -> vinardo 28 (-4.80)  d=15
+  gdc-0980                     vina 17 (-8.30) -> vinardo 32 (-4.53)  d=15
+  azd8055                      vina  6 (-9.52) -> vinardo 21 (-5.44)  d=15
+  ursolic_acid                 vina 28 (-7.48) -> vinardo 42 (-3.46)  d=14
+  genistein                    vina 15 (-8.63) -> vinardo  2 (-6.74)  d=13
+  caffeine                     vina 40 (-5.33) -> vinardo 53 (-2.44)  d=13
+  urolithin_a                  vina 16 (-8.44) -> vinardo  4 (-6.51)  d=12
+  pioglitazone                 vina 21 (-8.18) -> vinardo  9 (-6.30)  d=12
+  minocycline                  vina 19 (-8.24) -> vinardo 30 (-4.66)  d=11
+  wye-354                      vina  7 (-9.47) -> vinardo 17 (-5.75)  d=10
+  torin1                       vina  2 (-10.50) -> vinardo 12 (-5.94)  d=10
+  spermine                     vina 47 (-4.66) -> vinardo 37 (-3.75)  d=10
+  selegiline                   vina 35 (-6.29) -> vinardo 25 (-5.04)  d=10
+Pose-rank stability (full set, Vina pose order vs Vinardo):
+  bez235          n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.90
+  torin1          n=8 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.67
+  torin2          n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.50
+  srt1720         n=9 vinardo-rank of Vina pose1: 8, best Vinardo pose: 2, per-pose rho=0.30
+  vistusertib     n=9 vinardo-rank of Vina pose1: 2, best Vinardo pose: 2, per-pose rho=0.88
+  azd8055         n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.70
+  wye-354         n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.83
+  pi-103          n=9 vinardo-rank of Vina pose1: 2, best Vinardo pose: 2, per-pose rho=0.88
+  dasatinib       n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.88
+  navitoclax      n=6 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=1.00
+  pp242           n=9 vinardo-rank of Vina pose1: 1, best Vinardo pose: 1, per-pose rho=0.83
+Method check |vina score() - dock energy| top pose: max 0.008, mean 0.001
+

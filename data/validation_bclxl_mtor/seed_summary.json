@@ -1,0 +1,226 @@
+{
+  "bclxl:netarsudil": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -12.592,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -12.536,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -12.603,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -12.611,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -12.538,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "bclxl:pranlukast": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -11.541,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -11.565,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -11.53,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -11.521,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.839,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "bclxl:indacaterol": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -11.353,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -11.33,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -11.327,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -11.354,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -11.292,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "mtor:pranlukast": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -10.0,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -10.29,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -10.412,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -10.209,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.04,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "mtor:perampanel": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -9.907,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -9.944,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -9.912,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -9.941,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -9.929,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "mtor:canagliflozin": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -9.851,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -9.774,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -9.784,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -9.761,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -9.671,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  },
+  "ampk:pranlukast": {
+    "11": {
+      "status": "ok",
+      "top_affinity": -9.857,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "23": {
+      "status": "ok",
+      "top_affinity": -10.251,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "47": {
+      "status": "ok",
+      "top_affinity": -10.107,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "101": {
+      "status": "ok",
+      "top_affinity": -9.911,
+      "n_poses": 9,
+      "note": "checkpoint"
+    },
+    "202": {
+      "status": "ok",
+      "top_affinity": -10.217,
+      "n_poses": 9,
+      "note": "checkpoint"
+    }
+  }
+}

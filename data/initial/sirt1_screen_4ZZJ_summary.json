@@ -1,0 +1,2114 @@
+[
+  {
+    "name": "4TQ",
+    "slug": "4tq",
+    "role": "reference_activator",
+    "top_affinity": -7.16,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -7.16
+      },
+      {
+        "pose": 2,
+        "affinity": -7.06
+      },
+      {
+        "pose": 3,
+        "affinity": -6.942
+      },
+      {
+        "pose": 4,
+        "affinity": -6.891
+      },
+      {
+        "pose": 5,
+        "affinity": -6.809
+      },
+      {
+        "pose": 6,
+        "affinity": -6.747
+      },
+      {
+        "pose": 7,
+        "affinity": -6.603
+      },
+      {
+        "pose": 8,
+        "affinity": -6.581
+      },
+      {
+        "pose": 9,
+        "affinity": -6.498
+      }
+    ],
+    "status": "ok",
+    "seconds": 60.5
+  },
+  {
+    "name": "resveratrol",
+    "slug": "resveratrol",
+    "role": "sirt1_activator_claimed",
+    "top_affinity": -4.793,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.793
+      },
+      {
+        "pose": 2,
+        "affinity": -4.773
+      },
+      {
+        "pose": 3,
+        "affinity": -4.575
+      },
+      {
+        "pose": 4,
+        "affinity": -4.533
+      },
+      {
+        "pose": 5,
+        "affinity": -4.53
+      },
+      {
+        "pose": 6,
+        "affinity": -4.448
+      },
+      {
+        "pose": 7,
+        "affinity": -4.414
+      },
+      {
+        "pose": 8,
+        "affinity": -4.404
+      },
+      {
+        "pose": 9,
+        "affinity": -4.18
+      }
+    ],
+    "status": "ok",
+    "seconds": 13.0
+  },
+  {
+    "name": "SRT1720",
+    "slug": "srt1720",
+    "role": "sirt1_activator_claimed",
+    "top_affinity": -6.363,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.363
+      },
+      {
+        "pose": 2,
+        "affinity": -6.344
+      },
+      {
+        "pose": 3,
+        "affinity": -6.225
+      },
+      {
+        "pose": 4,
+        "affinity": -6.175
+      },
+      {
+        "pose": 5,
+        "affinity": -6.144
+      },
+      {
+        "pose": 6,
+        "affinity": -5.946
+      },
+      {
+        "pose": 7,
+        "affinity": -5.768
+      },
+      {
+        "pose": 8,
+        "affinity": -5.752
+      },
+      {
+        "pose": 9,
+        "affinity": -5.558
+      }
+    ],
+    "status": "ok",
+    "seconds": 59.9
+  },
+  {
+    "name": "SRT2104",
+    "slug": "srt2104",
+    "role": "sirt1_activator_claimed",
+    "top_affinity": -5.85,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.85
+      },
+      {
+        "pose": 2,
+        "affinity": -5.682
+      },
+      {
+        "pose": 3,
+        "affinity": -5.51
+      },
+      {
+        "pose": 4,
+        "affinity": -5.402
+      },
+      {
+        "pose": 5,
+        "affinity": -5.336
+      },
+      {
+        "pose": 6,
+        "affinity": -5.316
+      },
+      {
+        "pose": 7,
+        "affinity": -5.248
+      },
+      {
+        "pose": 8,
+        "affinity": -5.248
+      },
+      {
+        "pose": 9,
+        "affinity": -5.155
+      }
+    ],
+    "status": "ok",
+    "seconds": 75.4
+  },
+  {
+    "name": "SRT2183",
+    "slug": "srt2183",
+    "role": "sirt1_activator_claimed",
+    "top_affinity": -6.239,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.239
+      },
+      {
+        "pose": 2,
+        "affinity": -6.183
+      },
+      {
+        "pose": 3,
+        "affinity": -6.178
+      },
+      {
+        "pose": 4,
+        "affinity": -6.135
+      },
+      {
+        "pose": 5,
+        "affinity": -6.132
+      },
+      {
+        "pose": 6,
+        "affinity": -6.05
+      },
+      {
+        "pose": 7,
+        "affinity": -5.817
+      },
+      {
+        "pose": 8,
+        "affinity": -5.748
+      },
+      {
+        "pose": 9,
+        "affinity": -5.435
+      }
+    ],
+    "status": "ok",
+    "seconds": 65.3
+  },
+  {
+    "name": "piceatannol",
+    "slug": "piceatannol",
+    "role": "sirt1_activator_claimed",
+    "top_affinity": -4.736,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.736
+      },
+      {
+        "pose": 2,
+        "affinity": -4.735
+      },
+      {
+        "pose": 3,
+        "affinity": -4.5
+      },
+      {
+        "pose": 4,
+        "affinity": -4.475
+      },
+      {
+        "pose": 5,
+        "affinity": -4.472
+      },
+      {
+        "pose": 6,
+        "affinity": -4.464
+      },
+      {
+        "pose": 7,
+        "affinity": -4.413
+      },
+      {
+        "pose": 8,
+        "affinity": -4.373
+      },
+      {
+        "pose": 9,
+        "affinity": -4.359
+      }
+    ],
+    "status": "ok",
+    "seconds": 16.1
+  },
+  {
+    "name": "nicotinamide riboside",
+    "slug": "nicotinamide_riboside",
+    "role": "nad_pathway",
+    "top_affinity": -4.305,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.305
+      },
+      {
+        "pose": 2,
+        "affinity": -4.15
+      },
+      {
+        "pose": 3,
+        "affinity": -4.074
+      },
+      {
+        "pose": 4,
+        "affinity": -4.036
+      },
+      {
+        "pose": 5,
+        "affinity": -3.985
+      },
+      {
+        "pose": 6,
+        "affinity": -3.972
+      },
+      {
+        "pose": 7,
+        "affinity": -3.952
+      },
+      {
+        "pose": 8,
+        "affinity": -3.927
+      },
+      {
+        "pose": 9,
+        "affinity": -3.838
+      }
+    ],
+    "status": "ok",
+    "seconds": 18.9
+  },
+  {
+    "name": "nicotinamide mononucleotide",
+    "slug": "nicotinamide_mononucleotide",
+    "role": "nad_pathway",
+    "top_affinity": -4.216,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.216
+      },
+      {
+        "pose": 2,
+        "affinity": -4.031
+      },
+      {
+        "pose": 3,
+        "affinity": -3.919
+      },
+      {
+        "pose": 4,
+        "affinity": -3.862
+      },
+      {
+        "pose": 5,
+        "affinity": -3.753
+      },
+      {
+        "pose": 6,
+        "affinity": -3.739
+      },
+      {
+        "pose": 7,
+        "affinity": -3.706
+      },
+      {
+        "pose": 8,
+        "affinity": -3.649
+      },
+      {
+        "pose": 9,
+        "affinity": -3.595
+      }
+    ],
+    "status": "ok",
+    "seconds": 33.9
+  },
+  {
+    "name": "nicotinamide",
+    "slug": "nicotinamide",
+    "role": "nad_pathway",
+    "top_affinity": -3.164,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.164
+      },
+      {
+        "pose": 2,
+        "affinity": -3.159
+      },
+      {
+        "pose": 3,
+        "affinity": -3.058
+      },
+      {
+        "pose": 4,
+        "affinity": -3.026
+      },
+      {
+        "pose": 5,
+        "affinity": -2.785
+      },
+      {
+        "pose": 6,
+        "affinity": -2.766
+      },
+      {
+        "pose": 7,
+        "affinity": -2.596
+      },
+      {
+        "pose": 8,
+        "affinity": -2.546
+      }
+    ],
+    "status": "ok",
+    "seconds": 4.4
+  },
+  {
+    "name": "nicotinic acid",
+    "slug": "nicotinic_acid",
+    "role": "nad_pathway",
+    "top_affinity": -3.261,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.261
+      },
+      {
+        "pose": 2,
+        "affinity": -3.081
+      },
+      {
+        "pose": 3,
+        "affinity": -3.031
+      },
+      {
+        "pose": 4,
+        "affinity": -3.012
+      },
+      {
+        "pose": 5,
+        "affinity": -2.953
+      },
+      {
+        "pose": 6,
+        "affinity": -2.836
+      },
+      {
+        "pose": 7,
+        "affinity": -2.796
+      },
+      {
+        "pose": 8,
+        "affinity": -2.717
+      },
+      {
+        "pose": 9,
+        "affinity": -2.595
+      }
+    ],
+    "status": "ok",
+    "seconds": 4.6
+  },
+  {
+    "name": "nicotinic acid mononucleotide",
+    "slug": "nicotinic_acid_mononucleotide",
+    "role": "nad_pathway",
+    "top_affinity": -4.153,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.153
+      },
+      {
+        "pose": 2,
+        "affinity": -4.032
+      },
+      {
+        "pose": 3,
+        "affinity": -3.962
+      },
+      {
+        "pose": 4,
+        "affinity": -3.95
+      },
+      {
+        "pose": 5,
+        "affinity": -3.925
+      },
+      {
+        "pose": 6,
+        "affinity": -3.793
+      },
+      {
+        "pose": 7,
+        "affinity": -3.791
+      },
+      {
+        "pose": 8,
+        "affinity": -3.788
+      },
+      {
+        "pose": 9,
+        "affinity": -3.76
+      }
+    ],
+    "status": "ok",
+    "seconds": 34.6
+  },
+  {
+    "name": "tryptophan",
+    "slug": "tryptophan",
+    "role": "nad_pathway",
+    "top_affinity": -4.315,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.315
+      },
+      {
+        "pose": 2,
+        "affinity": -4.097
+      },
+      {
+        "pose": 3,
+        "affinity": -4.035
+      },
+      {
+        "pose": 4,
+        "affinity": -3.973
+      },
+      {
+        "pose": 5,
+        "affinity": -3.966
+      },
+      {
+        "pose": 6,
+        "affinity": -3.955
+      },
+      {
+        "pose": 7,
+        "affinity": -3.849
+      },
+      {
+        "pose": 8,
+        "affinity": -3.777
+      },
+      {
+        "pose": 9,
+        "affinity": -3.656
+      }
+    ],
+    "status": "ok",
+    "seconds": 12.8
+  },
+  {
+    "name": "quinolinic acid",
+    "slug": "quinolinic_acid",
+    "role": "nad_pathway",
+    "top_affinity": -3.329,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.329
+      },
+      {
+        "pose": 2,
+        "affinity": -3.295
+      },
+      {
+        "pose": 3,
+        "affinity": -3.255
+      },
+      {
+        "pose": 4,
+        "affinity": -3.24
+      },
+      {
+        "pose": 5,
+        "affinity": -3.201
+      },
+      {
+        "pose": 6,
+        "affinity": -3.197
+      },
+      {
+        "pose": 7,
+        "affinity": -3.177
+      },
+      {
+        "pose": 8,
+        "affinity": -3.17
+      },
+      {
+        "pose": 9,
+        "affinity": -3.046
+      }
+    ],
+    "status": "ok",
+    "seconds": 8.0
+  },
+  {
+    "name": "1-methylnicotinamide",
+    "slug": "1-methylnicotinamide",
+    "role": "nad_pathway",
+    "top_affinity": -3.241,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.241
+      },
+      {
+        "pose": 2,
+        "affinity": -3.234
+      },
+      {
+        "pose": 3,
+        "affinity": -3.23
+      },
+      {
+        "pose": 4,
+        "affinity": -3.224
+      },
+      {
+        "pose": 5,
+        "affinity": -3.17
+      },
+      {
+        "pose": 6,
+        "affinity": -3.132
+      },
+      {
+        "pose": 7,
+        "affinity": -3.012
+      },
+      {
+        "pose": 8,
+        "affinity": -2.983
+      },
+      {
+        "pose": 9,
+        "affinity": -2.884
+      }
+    ],
+    "status": "ok",
+    "seconds": 4.8
+  },
+  {
+    "name": "apigenin",
+    "slug": "apigenin",
+    "role": "nad_pathway",
+    "top_affinity": -5.028,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.028
+      },
+      {
+        "pose": 2,
+        "affinity": -5.012
+      },
+      {
+        "pose": 3,
+        "affinity": -4.972
+      },
+      {
+        "pose": 4,
+        "affinity": -4.924
+      },
+      {
+        "pose": 5,
+        "affinity": -4.883
+      },
+      {
+        "pose": 6,
+        "affinity": -4.667
+      },
+      {
+        "pose": 7,
+        "affinity": -4.611
+      },
+      {
+        "pose": 8,
+        "affinity": -4.518
+      },
+      {
+        "pose": 9,
+        "affinity": -4.415
+      }
+    ],
+    "status": "ok",
+    "seconds": 13.9
+  },
+  {
+    "name": "78c",
+    "slug": "78c",
+    "role": "nad_pathway",
+    "top_affinity": -4.517,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.517
+      },
+      {
+        "pose": 2,
+        "affinity": -4.451
+      },
+      {
+        "pose": 3,
+        "affinity": -4.441
+      },
+      {
+        "pose": 4,
+        "affinity": -4.426
+      },
+      {
+        "pose": 5,
+        "affinity": -4.414
+      },
+      {
+        "pose": 6,
+        "affinity": -4.359
+      },
+      {
+        "pose": 7,
+        "affinity": -4.35
+      },
+      {
+        "pose": 8,
+        "affinity": -4.267
+      },
+      {
+        "pose": 9,
+        "affinity": -4.141
+      }
+    ],
+    "status": "ok",
+    "seconds": 14.7
+  },
+  {
+    "name": "acarbose",
+    "slug": "acarbose",
+    "role": "drugage",
+    "top_affinity": -3.72,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.72
+      },
+      {
+        "pose": 2,
+        "affinity": -3.636
+      },
+      {
+        "pose": 3,
+        "affinity": -3.625
+      },
+      {
+        "pose": 4,
+        "affinity": -3.569
+      },
+      {
+        "pose": 5,
+        "affinity": -3.568
+      },
+      {
+        "pose": 6,
+        "affinity": -3.515
+      },
+      {
+        "pose": 7,
+        "affinity": -3.472
+      },
+      {
+        "pose": 8,
+        "affinity": -3.471
+      },
+      {
+        "pose": 9,
+        "affinity": -3.467
+      }
+    ],
+    "status": "ok",
+    "seconds": 380.2
+  },
+  {
+    "name": "allopurinol",
+    "slug": "allopurinol",
+    "role": "drugage",
+    "top_affinity": -3.194,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.194
+      },
+      {
+        "pose": 2,
+        "affinity": -3.173
+      },
+      {
+        "pose": 3,
+        "affinity": -3.033
+      },
+      {
+        "pose": 4,
+        "affinity": -2.992
+      },
+      {
+        "pose": 5,
+        "affinity": -2.893
+      },
+      {
+        "pose": 6,
+        "affinity": -2.805
+      },
+      {
+        "pose": 7,
+        "affinity": -2.793
+      },
+      {
+        "pose": 8,
+        "affinity": -2.724
+      },
+      {
+        "pose": 9,
+        "affinity": -2.667
+      }
+    ],
+    "status": "ok",
+    "seconds": 3.7
+  },
+  {
+    "name": "atorvastatin",
+    "slug": "atorvastatin",
+    "role": "drugage",
+    "top_affinity": -4.975,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.975
+      },
+      {
+        "pose": 2,
+        "affinity": -4.435
+      },
+      {
+        "pose": 3,
+        "affinity": -4.376
+      },
+      {
+        "pose": 4,
+        "affinity": -4.34
+      },
+      {
+        "pose": 5,
+        "affinity": -4.322
+      },
+      {
+        "pose": 6,
+        "affinity": -4.277
+      },
+      {
+        "pose": 7,
+        "affinity": -4.263
+      },
+      {
+        "pose": 8,
+        "affinity": -4.249
+      },
+      {
+        "pose": 9,
+        "affinity": -4.248
+      }
+    ],
+    "status": "ok",
+    "seconds": 183.1
+  },
+  {
+    "name": "caffeine",
+    "slug": "caffeine",
+    "role": "drugage",
+    "top_affinity": -3.193,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.193
+      },
+      {
+        "pose": 2,
+        "affinity": -3.189
+      },
+      {
+        "pose": 3,
+        "affinity": -3.154
+      },
+      {
+        "pose": 4,
+        "affinity": -3.152
+      },
+      {
+        "pose": 5,
+        "affinity": -3.116
+      },
+      {
+        "pose": 6,
+        "affinity": -3.106
+      },
+      {
+        "pose": 7,
+        "affinity": -3.1
+      },
+      {
+        "pose": 8,
+        "affinity": -3.092
+      },
+      {
+        "pose": 9,
+        "affinity": -3.001
+      }
+    ],
+    "status": "ok",
+    "seconds": 4.5
+  },
+  {
+    "name": "glucosamine",
+    "slug": "glucosamine",
+    "role": "drugage",
+    "top_affinity": -2.997,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.997
+      },
+      {
+        "pose": 2,
+        "affinity": -2.829
+      },
+      {
+        "pose": 3,
+        "affinity": -2.763
+      },
+      {
+        "pose": 4,
+        "affinity": -2.726
+      },
+      {
+        "pose": 5,
+        "affinity": -2.673
+      },
+      {
+        "pose": 6,
+        "affinity": -2.644
+      },
+      {
+        "pose": 7,
+        "affinity": -2.628
+      },
+      {
+        "pose": 8,
+        "affinity": -2.623
+      },
+      {
+        "pose": 9,
+        "affinity": -2.613
+      }
+    ],
+    "status": "ok",
+    "seconds": 10.8
+  },
+  {
+    "name": "selegiline",
+    "slug": "selegiline",
+    "role": "drugage",
+    "top_affinity": -3.762,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.762
+      },
+      {
+        "pose": 2,
+        "affinity": -3.661
+      },
+      {
+        "pose": 3,
+        "affinity": -3.614
+      },
+      {
+        "pose": 4,
+        "affinity": -3.567
+      },
+      {
+        "pose": 5,
+        "affinity": -3.531
+      },
+      {
+        "pose": 6,
+        "affinity": -3.497
+      },
+      {
+        "pose": 7,
+        "affinity": -3.433
+      },
+      {
+        "pose": 8,
+        "affinity": -3.416
+      },
+      {
+        "pose": 9,
+        "affinity": -3.407
+      }
+    ],
+    "status": "ok",
+    "seconds": 9.5
+  },
+  {
+    "name": "epigallocatechin gallate",
+    "slug": "epigallocatechin_gallate",
+    "role": "drugage",
+    "top_affinity": -5.126,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.126
+      },
+      {
+        "pose": 2,
+        "affinity": -5.122
+      },
+      {
+        "pose": 3,
+        "affinity": -5.12
+      },
+      {
+        "pose": 4,
+        "affinity": -5.031
+      },
+      {
+        "pose": 5,
+        "affinity": -5.018
+      },
+      {
+        "pose": 6,
+        "affinity": -4.868
+      },
+      {
+        "pose": 7,
+        "affinity": -4.831
+      },
+      {
+        "pose": 8,
+        "affinity": -4.828
+      },
+      {
+        "pose": 9,
+        "affinity": -4.798
+      }
+    ],
+    "status": "ok",
+    "seconds": 86.3
+  },
+  {
+    "name": "genistein",
+    "slug": "genistein",
+    "role": "drugage",
+    "top_affinity": -4.727,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.727
+      },
+      {
+        "pose": 2,
+        "affinity": -4.712
+      },
+      {
+        "pose": 3,
+        "affinity": -4.606
+      },
+      {
+        "pose": 4,
+        "affinity": -4.58
+      },
+      {
+        "pose": 5,
+        "affinity": -4.513
+      },
+      {
+        "pose": 6,
+        "affinity": -4.462
+      },
+      {
+        "pose": 7,
+        "affinity": -4.425
+      },
+      {
+        "pose": 8,
+        "affinity": -4.412
+      },
+      {
+        "pose": 9,
+        "affinity": -4.389
+      }
+    ],
+    "status": "ok",
+    "seconds": 13.9
+  },
+  {
+    "name": "melatonin",
+    "slug": "melatonin",
+    "role": "drugage",
+    "top_affinity": -4.221,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.221
+      },
+      {
+        "pose": 2,
+        "affinity": -4.22
+      },
+      {
+        "pose": 3,
+        "affinity": -4.215
+      },
+      {
+        "pose": 4,
+        "affinity": -4.127
+      },
+      {
+        "pose": 5,
+        "affinity": -3.98
+      },
+      {
+        "pose": 6,
+        "affinity": -3.896
+      },
+      {
+        "pose": 7,
+        "affinity": -3.875
+      },
+      {
+        "pose": 8,
+        "affinity": -3.804
+      },
+      {
+        "pose": 9,
+        "affinity": -3.715
+      }
+    ],
+    "status": "ok",
+    "seconds": 12.8
+  },
+  {
+    "name": "minocycline",
+    "slug": "minocycline",
+    "role": "drugage",
+    "top_affinity": -5.309,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.309
+      },
+      {
+        "pose": 2,
+        "affinity": -5.247
+      },
+      {
+        "pose": 3,
+        "affinity": -5.08
+      },
+      {
+        "pose": 4,
+        "affinity": -5.002
+      },
+      {
+        "pose": 5,
+        "affinity": -4.885
+      },
+      {
+        "pose": 6,
+        "affinity": -4.86
+      },
+      {
+        "pose": 7,
+        "affinity": -4.846
+      },
+      {
+        "pose": 8,
+        "affinity": -4.742
+      },
+      {
+        "pose": 9,
+        "affinity": -4.705
+      }
+    ],
+    "status": "ok",
+    "seconds": 36.9
+  },
+  {
+    "name": "acetylcysteine",
+    "slug": "acetylcysteine",
+    "role": "drugage",
+    "top_affinity": -2.932,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.932
+      },
+      {
+        "pose": 2,
+        "affinity": -2.9
+      },
+      {
+        "pose": 3,
+        "affinity": -2.666
+      },
+      {
+        "pose": 4,
+        "affinity": -2.635
+      },
+      {
+        "pose": 5,
+        "affinity": -2.478
+      },
+      {
+        "pose": 6,
+        "affinity": -2.334
+      },
+      {
+        "pose": 7,
+        "affinity": -2.324
+      },
+      {
+        "pose": 8,
+        "affinity": -2.285
+      },
+      {
+        "pose": 9,
+        "affinity": -2.182
+      }
+    ],
+    "status": "ok",
+    "seconds": 7.9
+  },
+  {
+    "name": "pioglitazone",
+    "slug": "pioglitazone",
+    "role": "drugage",
+    "top_affinity": -5.195,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.195
+      },
+      {
+        "pose": 2,
+        "affinity": -5.137
+      },
+      {
+        "pose": 3,
+        "affinity": -5.062
+      },
+      {
+        "pose": 4,
+        "affinity": -5.021
+      },
+      {
+        "pose": 5,
+        "affinity": -4.953
+      },
+      {
+        "pose": 6,
+        "affinity": -4.934
+      },
+      {
+        "pose": 7,
+        "affinity": -4.89
+      },
+      {
+        "pose": 8,
+        "affinity": -4.781
+      },
+      {
+        "pose": 9,
+        "affinity": -4.771
+      }
+    ],
+    "status": "ok",
+    "seconds": 40.3
+  },
+  {
+    "name": "simvastatin",
+    "slug": "simvastatin",
+    "role": "drugage",
+    "top_affinity": -5.459,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.459
+      },
+      {
+        "pose": 2,
+        "affinity": -5.331
+      },
+      {
+        "pose": 3,
+        "affinity": -5.287
+      },
+      {
+        "pose": 4,
+        "affinity": -5.15
+      },
+      {
+        "pose": 5,
+        "affinity": -5.12
+      },
+      {
+        "pose": 6,
+        "affinity": -5.021
+      },
+      {
+        "pose": 7,
+        "affinity": -4.889
+      },
+      {
+        "pose": 8,
+        "affinity": -4.867
+      },
+      {
+        "pose": 9,
+        "affinity": -4.786
+      }
+    ],
+    "status": "ok",
+    "seconds": 50.9
+  },
+  {
+    "name": "taurine",
+    "slug": "taurine",
+    "role": "drugage",
+    "top_affinity": -2.568,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.568
+      },
+      {
+        "pose": 2,
+        "affinity": -2.485
+      },
+      {
+        "pose": 3,
+        "affinity": -2.351
+      },
+      {
+        "pose": 4,
+        "affinity": -2.337
+      },
+      {
+        "pose": 5,
+        "affinity": -2.291
+      },
+      {
+        "pose": 6,
+        "affinity": -2.24
+      },
+      {
+        "pose": 7,
+        "affinity": -2.19
+      },
+      {
+        "pose": 8,
+        "affinity": -2.061
+      },
+      {
+        "pose": 9,
+        "affinity": -2.022
+      }
+    ],
+    "status": "ok",
+    "seconds": 5.5
+  },
+  {
+    "name": "ursolic acid",
+    "slug": "ursolic_acid",
+    "role": "drugage",
+    "top_affinity": -6.307,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.307
+      },
+      {
+        "pose": 2,
+        "affinity": -6.269
+      },
+      {
+        "pose": 3,
+        "affinity": -5.836
+      },
+      {
+        "pose": 4,
+        "affinity": -5.556
+      },
+      {
+        "pose": 5,
+        "affinity": -5.536
+      },
+      {
+        "pose": 6,
+        "affinity": -5.43
+      },
+      {
+        "pose": 7,
+        "affinity": -5.392
+      },
+      {
+        "pose": 8,
+        "affinity": -5.339
+      },
+      {
+        "pose": 9,
+        "affinity": -5.329
+      }
+    ],
+    "status": "ok",
+    "seconds": 19.7
+  },
+  {
+    "name": "valproic acid",
+    "slug": "valproic_acid",
+    "role": "drugage",
+    "top_affinity": -3.289,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.289
+      },
+      {
+        "pose": 2,
+        "affinity": -3.234
+      },
+      {
+        "pose": 3,
+        "affinity": -3.215
+      },
+      {
+        "pose": 4,
+        "affinity": -3.192
+      },
+      {
+        "pose": 5,
+        "affinity": -3.182
+      },
+      {
+        "pose": 6,
+        "affinity": -3.159
+      },
+      {
+        "pose": 7,
+        "affinity": -3.14
+      },
+      {
+        "pose": 8,
+        "affinity": -3.122
+      },
+      {
+        "pose": 9,
+        "affinity": -3.093
+      }
+    ],
+    "status": "ok",
+    "seconds": 9.0
+  },
+  {
+    "name": "dasatinib",
+    "slug": "dasatinib",
+    "role": "drugage",
+    "top_affinity": -5.782,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.782
+      },
+      {
+        "pose": 2,
+        "affinity": -5.536
+      },
+      {
+        "pose": 3,
+        "affinity": -5.334
+      },
+      {
+        "pose": 4,
+        "affinity": -5.327
+      },
+      {
+        "pose": 5,
+        "affinity": -5.308
+      },
+      {
+        "pose": 6,
+        "affinity": -5.256
+      },
+      {
+        "pose": 7,
+        "affinity": -5.219
+      },
+      {
+        "pose": 8,
+        "affinity": -5.189
+      },
+      {
+        "pose": 9,
+        "affinity": -5.028
+      }
+    ],
+    "status": "ok",
+    "seconds": 66.7
+  },
+  {
+    "name": "navitoclax",
+    "slug": "navitoclax",
+    "role": "drugage",
+    "top_affinity": -6.077,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -6.077
+      },
+      {
+        "pose": 2,
+        "affinity": -6.058
+      },
+      {
+        "pose": 3,
+        "affinity": -5.849
+      },
+      {
+        "pose": 4,
+        "affinity": -5.844
+      },
+      {
+        "pose": 5,
+        "affinity": -5.763
+      },
+      {
+        "pose": 6,
+        "affinity": -5.686
+      },
+      {
+        "pose": 7,
+        "affinity": -5.57
+      },
+      {
+        "pose": 8,
+        "affinity": -5.361
+      },
+      {
+        "pose": 9,
+        "affinity": -5.355
+      }
+    ],
+    "status": "ok",
+    "seconds": 917.2
+  },
+  {
+    "name": "17alpha-estradiol",
+    "slug": "17alpha-estradiol",
+    "role": "drugage",
+    "top_affinity": -5.782,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.782
+      },
+      {
+        "pose": 2,
+        "affinity": -5.544
+      },
+      {
+        "pose": 3,
+        "affinity": -5.333
+      },
+      {
+        "pose": 4,
+        "affinity": -5.245
+      },
+      {
+        "pose": 5,
+        "affinity": -5.084
+      },
+      {
+        "pose": 6,
+        "affinity": -5.073
+      },
+      {
+        "pose": 7,
+        "affinity": -4.923
+      },
+      {
+        "pose": 8,
+        "affinity": -4.84
+      },
+      {
+        "pose": 9,
+        "affinity": -4.824
+      }
+    ],
+    "status": "ok",
+    "seconds": 8.4
+  },
+  {
+    "name": "alpha-ketoglutaric acid",
+    "slug": "alpha-ketoglutaric_acid",
+    "role": "drugage",
+    "top_affinity": -2.898,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.898
+      },
+      {
+        "pose": 2,
+        "affinity": -2.791
+      },
+      {
+        "pose": 3,
+        "affinity": -2.767
+      },
+      {
+        "pose": 4,
+        "affinity": -2.723
+      },
+      {
+        "pose": 5,
+        "affinity": -2.706
+      },
+      {
+        "pose": 6,
+        "affinity": -2.652
+      },
+      {
+        "pose": 7,
+        "affinity": -2.635
+      },
+      {
+        "pose": 8,
+        "affinity": -2.582
+      },
+      {
+        "pose": 9,
+        "affinity": -2.543
+      }
+    ],
+    "status": "ok",
+    "seconds": 9.3
+  },
+  {
+    "name": "dehydroepiandrosterone",
+    "slug": "dehydroepiandrosterone",
+    "role": "drugage",
+    "top_affinity": -5.851,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.851
+      },
+      {
+        "pose": 2,
+        "affinity": -5.67
+      },
+      {
+        "pose": 3,
+        "affinity": -5.452
+      },
+      {
+        "pose": 4,
+        "affinity": -5.415
+      },
+      {
+        "pose": 5,
+        "affinity": -5.145
+      },
+      {
+        "pose": 6,
+        "affinity": -5.137
+      },
+      {
+        "pose": 7,
+        "affinity": -5.048
+      },
+      {
+        "pose": 8,
+        "affinity": -4.915
+      },
+      {
+        "pose": 9,
+        "affinity": -4.9
+      }
+    ],
+    "status": "ok",
+    "seconds": 7.2
+  },
+  {
+    "name": "2-deoxyglucose",
+    "slug": "2-deoxyglucose",
+    "role": "drugage",
+    "top_affinity": -2.759,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.759
+      },
+      {
+        "pose": 2,
+        "affinity": -2.546
+      },
+      {
+        "pose": 3,
+        "affinity": -2.439
+      },
+      {
+        "pose": 4,
+        "affinity": -2.408
+      },
+      {
+        "pose": 5,
+        "affinity": -2.314
+      },
+      {
+        "pose": 6,
+        "affinity": -2.295
+      },
+      {
+        "pose": 7,
+        "affinity": -2.284
+      },
+      {
+        "pose": 8,
+        "affinity": -2.242
+      },
+      {
+        "pose": 9,
+        "affinity": -2.209
+      }
+    ],
+    "status": "ok",
+    "seconds": 14.7
+  },
+  {
+    "name": "captopril",
+    "slug": "captopril",
+    "role": "drugage",
+    "top_affinity": -3.362,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.362
+      },
+      {
+        "pose": 2,
+        "affinity": -3.172
+      },
+      {
+        "pose": 3,
+        "affinity": -2.957
+      },
+      {
+        "pose": 4,
+        "affinity": -2.928
+      },
+      {
+        "pose": 5,
+        "affinity": -2.914
+      },
+      {
+        "pose": 6,
+        "affinity": -2.896
+      },
+      {
+        "pose": 7,
+        "affinity": -2.841
+      },
+      {
+        "pose": 8,
+        "affinity": -2.769
+      },
+      {
+        "pose": 9,
+        "affinity": -2.627
+      }
+    ],
+    "status": "ok",
+    "seconds": 12.2
+  },
+  {
+    "name": "losartan",
+    "slug": "losartan",
+    "role": "drugage",
+    "top_affinity": -5.336,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.336
+      },
+      {
+        "pose": 2,
+        "affinity": -5.178
+      },
+      {
+        "pose": 3,
+        "affinity": -5.119
+      },
+      {
+        "pose": 4,
+        "affinity": -5.063
+      },
+      {
+        "pose": 5,
+        "affinity": -4.719
+      },
+      {
+        "pose": 6,
+        "affinity": -4.669
+      },
+      {
+        "pose": 7,
+        "affinity": -4.648
+      },
+      {
+        "pose": 8,
+        "affinity": -4.57
+      },
+      {
+        "pose": 9,
+        "affinity": -4.556
+      }
+    ],
+    "status": "ok",
+    "seconds": 55.0
+  },
+  {
+    "name": "ibuprofen",
+    "slug": "ibuprofen",
+    "role": "drugage",
+    "top_affinity": -4.09,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.09
+      },
+      {
+        "pose": 2,
+        "affinity": -4.074
+      },
+      {
+        "pose": 3,
+        "affinity": -4.07
+      },
+      {
+        "pose": 4,
+        "affinity": -4.067
+      },
+      {
+        "pose": 5,
+        "affinity": -4.063
+      },
+      {
+        "pose": 6,
+        "affinity": -3.884
+      },
+      {
+        "pose": 7,
+        "affinity": -3.87
+      },
+      {
+        "pose": 8,
+        "affinity": -3.855
+      },
+      {
+        "pose": 9,
+        "affinity": -3.496
+      }
+    ],
+    "status": "ok",
+    "seconds": 11.0
+  },
+  {
+    "name": "nordihydroguaiaretic acid",
+    "slug": "nordihydroguaiaretic_acid",
+    "role": "drugage",
+    "top_affinity": -4.277,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -4.277
+      },
+      {
+        "pose": 2,
+        "affinity": -4.246
+      },
+      {
+        "pose": 3,
+        "affinity": -3.954
+      },
+      {
+        "pose": 4,
+        "affinity": -3.884
+      },
+      {
+        "pose": 5,
+        "affinity": -3.866
+      },
+      {
+        "pose": 6,
+        "affinity": -3.809
+      },
+      {
+        "pose": 7,
+        "affinity": -3.764
+      },
+      {
+        "pose": 8,
+        "affinity": -3.751
+      },
+      {
+        "pose": 9,
+        "affinity": -3.709
+      }
+    ],
+    "status": "ok",
+    "seconds": 33.8
+  },
+  {
+    "name": "spermine",
+    "slug": "spermine",
+    "role": "drugage",
+    "top_affinity": -2.931,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.931
+      },
+      {
+        "pose": 2,
+        "affinity": -2.871
+      },
+      {
+        "pose": 3,
+        "affinity": -2.86
+      },
+      {
+        "pose": 4,
+        "affinity": -2.739
+      },
+      {
+        "pose": 5,
+        "affinity": -2.714
+      },
+      {
+        "pose": 6,
+        "affinity": -2.71
+      },
+      {
+        "pose": 7,
+        "affinity": -2.631
+      },
+      {
+        "pose": 8,
+        "affinity": -2.603
+      },
+      {
+        "pose": 9,
+        "affinity": -2.573
+      }
+    ],
+    "status": "ok",
+    "seconds": 32.7
+  },
+  {
+    "name": "putrescine",
+    "slug": "putrescine",
+    "role": "drugage",
+    "top_affinity": -2.344,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -2.344
+      },
+      {
+        "pose": 2,
+        "affinity": -2.276
+      },
+      {
+        "pose": 3,
+        "affinity": -2.266
+      },
+      {
+        "pose": 4,
+        "affinity": -2.262
+      },
+      {
+        "pose": 5,
+        "affinity": -2.223
+      },
+      {
+        "pose": 6,
+        "affinity": -2.201
+      },
+      {
+        "pose": 7,
+        "affinity": -2.184
+      },
+      {
+        "pose": 8,
+        "affinity": -2.18
+      },
+      {
+        "pose": 9,
+        "affinity": -2.156
+      }
+    ],
+    "status": "ok",
+    "seconds": 6.5
+  },
+  {
+    "name": "trehalose",
+    "slug": "trehalose",
+    "role": "drugage",
+    "top_affinity": -3.601,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -3.601
+      },
+      {
+        "pose": 2,
+        "affinity": -3.567
+      },
+      {
+        "pose": 3,
+        "affinity": -3.55
+      },
+      {
+        "pose": 4,
+        "affinity": -3.488
+      },
+      {
+        "pose": 5,
+        "affinity": -3.428
+      },
+      {
+        "pose": 6,
+        "affinity": -3.389
+      },
+      {
+        "pose": 7,
+        "affinity": -3.237
+      },
+      {
+        "pose": 8,
+        "affinity": -3.227
+      },
+      {
+        "pose": 9,
+        "affinity": -3.225
+      }
+    ],
+    "status": "ok",
+    "seconds": 46.4
+  },
+  {
+    "name": "urolithin A",
+    "slug": "urolithin_a",
+    "role": "drugage",
+    "top_affinity": -5.015,
+    "poses": [
+      {
+        "pose": 1,
+        "affinity": -5.015
+      },
+      {
+        "pose": 2,
+        "affinity": -4.808
+      },
+      {
+        "pose": 3,
+        "affinity": -4.692
+      },
+      {
+        "pose": 4,
+        "affinity": -4.678
+      },
+      {
+        "pose": 5,
+        "affinity": -4.578
+      },
+      {
+        "pose": 6,
+        "affinity": -4.532
+      },
+      {
+        "pose": 7,
+        "affinity": -4.517
+      },
+      {
+        "pose": 8,
+        "affinity": -4.504
+      },
+      {
+        "pose": 9,
+        "affinity": -4.48
+      }
+    ],
+    "status": "ok",
+    "seconds": 7.3
+  }
+]

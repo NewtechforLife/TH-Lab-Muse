@@ -1,0 +1,98 @@
+{
+  "ampk": [
+    {
+      "name": "compound 991",
+      "smiles": "Cc1ccc(Oc2nc3cc(-c4ccc5c(ccn5C)c4)c(Cl)cc3[nH]2)cc1C(=O)O",
+      "source": "PDB 4CFE ligand; Xiao et al. Nat Commun 2013",
+      "role": "reference_activator",
+      "props": {
+        "mw": 431.87900000000013,
+        "logp": 6.173920000000004,
+        "hbd": 2,
+        "hba": 3,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "Cc1ccc(Oc2nc3cc(-c4ccc5c(ccn5C)c4)c(Cl)cc3[nH]2)cc1C(=O)O"
+    },
+    {
+      "name": "MK-8722",
+      "smiles": "C1[C@H]([C@@H]2[C@H](O1)[C@@H](CO2)OC3=NC4=NC(=C(C=C4N3)Cl)C5=CC=C(C=C5)C6=CC=CC=C6)O",
+      "source": "PubChem",
+      "role": "ampk_activator",
+      "props": {
+        "mw": 449.8940000000001,
+        "logp": 3.8512000000000026,
+        "hbd": 2,
+        "hba": 6,
+        "rotb": 4,
+        "charge": 0
+      },
+      "canon": "O[C@@H]1CO[C@H]2[C@@H]1OC[C@H]2Oc1nc2nc(-c3ccc(-c4ccccc4)cc3)c(Cl)cc2[nH]1"
+    },
+    {
+      "name": "PF-739",
+      "smiles": "C1CC1(CO)C2=CC=C(C=C2)C3=CC4=C(C=C3Cl)NC(=N4)O[C@@H]5CO[C@H]6[C@@H]5OC[C@H]6O",
+      "source": "PubChem",
+      "role": "ampk_activator",
+      "props": {
+        "mw": 442.89900000000017,
+        "logp": 2.8131000000000017,
+        "hbd": 3,
+        "hba": 6,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "OCC1(c2ccc(-c3cc4nc(O[C@@H]5CO[C@H]6[C@@H]5OC[C@H]6O)[nH]c4cc3Cl)cc2)CC1"
+    },
+    {
+      "name": "A-769662",
+      "smiles": "C1=CC=C(C(=C1)C2=CC=C(C=C2)C3=CSC4=C3C(=C(C(=O)N4)C#N)O)O",
+      "source": "PubChem",
+      "role": "ampk_activator",
+      "props": {
+        "mw": 360.39400000000006,
+        "logp": 4.206480000000003,
+        "hbd": 3,
+        "hba": 5,
+        "rotb": 2,
+        "charge": 0
+      },
+      "canon": "N#Cc1c(O)c2c(-c3ccc(-c4ccccc4O)cc3)csc2[nH]c1=O"
+    }
+  ],
+  "ampk_reference_only": [
+    {
+      "name": "GSK621",
+      "smiles": "COC1=CC=CC(=C1)N2C(=O)C3=C(C=C(N3C4=CC=C(C=C4)C5=C(C(=CC=C5)OC)O)Cl)NC2=O",
+      "source": "PubChem",
+      "role": "ampk_activator",
+      "props": {
+        "mw": 489.91500000000013,
+        "logp": 4.512900000000004,
+        "hbd": 2,
+        "hba": 5,
+        "rotb": 5,
+        "charge": 0
+      },
+      "canon": "COc1cccc(-n2c(=O)[nH]c3cc(Cl)n(-c4ccc(-c5cccc(OC)c5O)cc4)c3c2=O)c1",
+      "note": "weak activator; excluded from active set, rank reported for reference"
+    },
+    {
+      "name": "salicylic acid",
+      "smiles": "C1=CC=C(C(=C1)C(=O)O)O",
+      "source": "PubChem",
+      "role": "ampk_activator",
+      "props": {
+        "mw": 138.12199999999999,
+        "logp": 1.0903999999999998,
+        "hbd": 2,
+        "hba": 2,
+        "rotb": 1,
+        "charge": 0
+      },
+      "canon": "O=C(O)c1ccccc1O",
+      "note": "weak activator; excluded from active set, rank reported for reference"
+    }
+  ]
+}
