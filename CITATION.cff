@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Computational screening for longevity-associated targets: hypothesis list and experiment proposal"
+authors:
+  - family-names: "Kim"
+    given-names: "Taehyeon"
+version: "1.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/NewtechforLife/TH-Lab-Muse"
+license: "CC-BY-4.0"
+abstract: >-
+  Prioritized hypothesis list from docking ~1,195 approved drugs against five
+  aging-related targets (NAMPT, mTOR, AMPK, BCL-xL, SIRT1), with layered
+  computational validation and a critical self-audit. Headline hypotheses:
+  ozanimod as a candidate AMPK activator and netarsudil as a candidate BCL-xL
+  inhibitor, each with stated barriers. Includes a lab-ready experiment
+  proposal with staged assays, controls, pass/fail criteria, and cost
+  estimates. Hypothesis-stage only; nothing here is a validated drug.
+keywords:
+  - longevity
+  - anti-aging
+  - drug discovery
+  - molecular docking
+  - AMPK
+  - BCL-xL
+  - ozanimod
+  - netarsudil
+  - drug repurposing
+  - senolytics
