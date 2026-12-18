@@ -12,6 +12,13 @@ validation and a critical self-audit. The goal is to produce a short,
 honestly-qualified list of predicted target–activity pairs for researchers
 who can test them experimentally.
 
+**🧪 For experimentalists:** a lab-ready experiment proposal with staged
+assays, controls, concentration ranges, pass/fail criteria, and cost
+estimates is in
+[`reports/experiment_proposal_20261218.md`](reports/experiment_proposal_20261218.md).
+Headline hypotheses: ozanimod as a predicted AMPK activator and
+netarsudil as a predicted BCL-xL inhibitor, each with stated barriers.
+
 ## 한국어 요약
 
 다섯 개 노화 관련 타깃(NAMPT·mTOR·AMPK·BCL-xL·SIRT1)에 대해 알려진
