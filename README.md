@@ -15,7 +15,7 @@ who can test them experimentally.
 **🧪 For experimentalists:** a lab-ready experiment proposal with staged
 assays, controls, concentration ranges, pass/fail criteria, and cost
 estimates is in
-[`reports/experiment_proposal_20261218.md`](reports/experiment_proposal_20261218.md).
+[`reports/experiment_proposal_20261220.md`](reports/experiment_proposal_20261220.md).
 Headline hypotheses: ozanimod as a predicted AMPK activator and
 netarsudil as a predicted BCL-xL inhibitor, each with stated barriers.
 
