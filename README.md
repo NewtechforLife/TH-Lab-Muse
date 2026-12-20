@@ -119,10 +119,12 @@ signal, not multi-target evidence), aprepitant (MM-GBSA unconfirmed).
 ## Repository layout
 
 - `reports/` — dated brief reports (Korean), including the five-target
-  synthesis (`five_target_synthesis_20261218.md`, latest; the 20261216
-  version is kept for history), audit and remediation, follow-up studies
+  synthesis (`five_target_synthesis_20261220.md`, latest; earlier versions
+  kept for history), audit and remediation, follow-up studies
   (analog search, scaffold hopping, independent scoring, new-target and
-  GLS1/CD38 work) and the experiment proposal.
+  GLS1/CD38 work), the experiment proposal, and the aging-reversal
+  (rejuvenation) studies: target survey, SIRT6 tool search and screening,
+  DOT1L screening, and HDAC1/2 feasibility.
 - `scripts/` — docking, decoy, MM-GBSA, expansion, validation and audit
   scripts, grouped by target/stage.
 - `data/` — key result JSON/CSV: expansion rankings, decoy enrichment,
