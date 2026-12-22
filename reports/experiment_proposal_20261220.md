@@ -27,7 +27,7 @@ run a small, decisive first test and stop cheaply if the answer is no.
   혈소판 독성 창 확인 순입니다. 점안 제형이라 전신 도달이 안 되므로,
   양성이 나와도 신규 전신 제형 없이는 치료로 이어지지 않습니다.
   한편 사람에서 노화세포 부담을 측정할 도구가 생기기 시작했습니다.
-  튀빙겐대 연구진(Cotton 등, Cell, 2026-12-18 온라인 발표)은
+  튀빙겐대 연구진(Cotton 등, Cell, 2026-12-18 온라인 발표, DOI 10.1016/j.cell.2026.11.032, PMID 43211633)은
   노화 관련 β-갈락토시다아제 기질 기반 PET 추적자 [18F]FPyGal을
   보고했고, 암 환자 1/2상 중간 분석에서 PET 신호가 조직학적
   노화 표지자와 유의하게 상관했습니다. 다만 확인된 것은 종양 내
@@ -133,7 +133,7 @@ that round and produced no candidates (see
 - No literature report of netarsudil binding BCL-xL was found.
 - Translational measurement context (added 2026-12-22): a tool to
   measure senescent-cell burden in humans is beginning to exist.
-  Cotton et al. (University of Tübingen, *Cell*, online 2026-12-18)
+  Cotton et al. (University of Tübingen, *Cell*, online 2026-12-18, DOI 10.1016/j.cell.2026.11.032, PMID 43211633)
   reported [18F]FPyGal, a first-in-class PET tracer based on a
   radiofluorinated substrate of senescence-associated
   β-galactosidase; in an interim analysis of a phase I/II trial in
