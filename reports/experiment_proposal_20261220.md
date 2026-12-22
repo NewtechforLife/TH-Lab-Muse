@@ -26,6 +26,14 @@ run a small, decisive first test and stop cheaply if the answer is no.
   통과 기준은 Ki/IC50 1 µM 이하, 이후 노화세포 선택성 3배 이상,
   혈소판 독성 창 확인 순입니다. 점안 제형이라 전신 도달이 안 되므로,
   양성이 나와도 신규 전신 제형 없이는 치료로 이어지지 않습니다.
+  한편 사람에서 노화세포 부담을 측정할 도구가 생기기 시작했습니다.
+  튀빙겐대 연구진(Cotton 등, Cell, 2026-12-18 온라인 발표)은
+  노화 관련 β-갈락토시다아제 기질 기반 PET 추적자 [18F]FPyGal을
+  보고했고, 암 환자 1/2상 중간 분석에서 PET 신호가 조직학적
+  노화 표지자와 유의하게 상관했습니다. 다만 확인된 것은 종양 내
+  빽빽한 치료 유도 노화세포이며, 나이 들며 몸 곳곳에 드문드문
+  쌓이는 노화세포 촬영은 미증명이고, 네타르수딜 가설의 검증과는
+  무관합니다.
 - **부록 대안** 랄테그라비르(AMPK)와 독사조신(BCL-xL)은 같은 판에
   저비용으로 함께 넣을 것을 권합니다. 장벽이 없는 경구 약물이라,
   모체가 탈락해도 대안이 남을 수 있기 때문입니다.
@@ -123,6 +131,23 @@ that round and produced no candidates (see
   0.05, ~46th percentile of approved drugs), the largest
   docking-vs-independent disagreement among our candidates.
 - No literature report of netarsudil binding BCL-xL was found.
+- Translational measurement context (added 2026-12-22): a tool to
+  measure senescent-cell burden in humans is beginning to exist.
+  Cotton et al. (University of Tübingen, *Cell*, online 2026-12-18)
+  reported [18F]FPyGal, a first-in-class PET tracer based on a
+  radiofluorinated substrate of senescence-associated
+  β-galactosidase; in an interim analysis of a phase I/II trial in
+  cancer patients (EudraCT 2019-002846-19), PET signals correlated
+  significantly with histological senescence markers and revealed
+  marked intratumoral senescence heterogeneity after therapy. If
+  this approach matures, a future senolytic program could in
+  principle check whether senescent-cell burden actually falls in
+  humans, rather than relying on indirect markers. Limits: what was
+  imaged is dense, therapy-induced intratumoral senescence; imaging
+  of sparse senescent cells accumulating with age across tissues is
+  not demonstrated, and this is not evidence for or against
+  netarsudil — it only means the eventual human readout for a
+  BCL-xL senolytic hypothesis may become measurable.
 
 **Palonosetron and bictegravir / DOT1L (appendix)**
 
