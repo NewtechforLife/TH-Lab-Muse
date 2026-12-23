@@ -118,9 +118,10 @@ signal, not multi-target evidence), aprepitant (MM-GBSA unconfirmed).
 
 ## Repository layout
 
-- `reports/` — dated brief reports (Korean), including the five-target
-  synthesis (`five_target_synthesis_20261220.md`, latest; earlier versions
-  kept for history), audit and remediation, follow-up studies
+- `reports/` — dated brief reports (Korean), including the canonical
+  synthesis (`synthesis.md`, current; dated `five_target_synthesis_*.md`
+  files are frozen snapshots kept for history), audit and remediation,
+  follow-up studies
   (analog search, scaffold hopping, independent scoring, new-target and
   GLS1/CD38 work), the experiment proposal, and the aging-reversal
   (rejuvenation) studies: target survey, SIRT6 tool search and screening,
