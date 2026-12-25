@@ -78,3 +78,27 @@
 - Minhas PS et al. Restoring metabolism of myeloid cells reverses cognitive decline in ageing. Nature. 2021;590:122-128. DOI: 10.1038/s41586-020-03160-0 PMID: 33473210
 - Tan YJ et al. Restored clearance of senescent neutrophils by tissue-resident macrophages limits organ aging. Science. 2026;393(6808):eaea3075. DOI: 10.1126/science.aea3075 PMID: 42462036
 - Wu Y et al. Structural insights into selective and dual antagonism of EP2 and EP4 prostaglandin receptors. EMBO J. 2025;44:7242-7262. DOI: 10.1038/s44318-025-00611-0 PMID: 41162752
+
+## 게이트 재시행 (2026-12-25, 사용자 지시)
+
+진짜 재현이 안 되는지 다시 확인하기 위해, 같은 사전 기준(1위 자세
+RMSD ≤2.0Å, 5개 시드 중 3개 이상, 완화 없음)으로 재시행했다.
+이전과 다른 시드 7/31/59/137/271을 쓰고, 수용체는 9JRO.cif에서
+처음부터 다시 준비했다(ep2/scripts/prep_rerun.py).
+
+준비 과정 점검: HETATM은 A1ECS 30원자뿐이고 중심
+(115.194, 126.887, 152.871)이 기존 박스 중심과 일치했다. EP2 구간
+2,142원자, b562 융합 최소 거리 32.1Å, Fab/Nb 52.6Å 이상으로 기존
+기록과 같았고, 6Å 이내 주머니 잔기 31개가 전부 수용체에 포함됐다.
+리간드 최장축 12.31Å, 박스(20Å) 안 최대 오프셋 5.28Å로 박스
+위치·크기 문제도 없었다. 새로 만든 수용체 PDB는 기존 파일과 좌표가
+완전히 동일했고, Meeko로 다시 만든 PDBQT도 기존 파일과 차이가
+없었다(2,579원자). 준비 과정 오류는 발견되지 않았다.
+
+재시행 결과도 0/5였다. 시드별 1위 자세 RMSD는 3.18/3.25/3.21/
+3.18/3.39Å, 1위 점수는 −9.24/−9.28/−9.26/−9.27/−9.10이었다.
+9개 자세 중 최소 RMSD도 3.18–3.28Å로 2.0Å 이내 자세가 없었다.
+기존 5개 시드(3.10–3.20Å)와 합쳐 총 10개 시드 전부 같은 실패
+양상이라, 시드 운이나 준비 실수가 아니라 이 프로토콜로는 결정
+자세를 재현하지 못하는 것으로 확정된다. 판별력·스크리닝 권고는
+기존 결론 그대로다.
