@@ -96,6 +96,10 @@
 - 부록 추가 여부는 사용자 결정이다. 추가하더라도 신뢰도 낮음과
   판별력 실패 전제를 함께 기록해야 한다.
 
+## 사용자 결정 (2026-12-26)
+
+사용자가 프라지콴텔 부록 추가를 거부했습니다. 후보 원장과 종합 보고서에는 올리지 않으며, 위 제안은 기록으로만 남습니다. 본문 가설 2개는 그대로입니다.
+
 ## 참고문헌
 
 - Neelakantan H et al. Small molecule nicotinamide N-methyltransferase inhibitor activates senescent muscle stem cells and improves regenerative capacity of aged skeletal muscle. Biochem Pharmacol. 2019;163:481-492. DOI: 10.1016/j.bcp.2019.02.008 PMID: 30753815
