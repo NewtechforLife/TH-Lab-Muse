@@ -2,7 +2,7 @@
 
 ## Ozanimod as a candidate AMPK activator, netarsudil as a candidate BCL-xL inhibitor, and appendix DOT1L inhibitor candidates palonosetron and bictegravir
 
-**Date:** 2026-12-20 (updated from 2026-12-18 version; DOT1L appendix arm added)
+**Date:** 2026-12-27 (updated from 2026-12-20 version; metabolite test compounds added, pass criteria unchanged)
 **Status:** Hypothesis-stage proposal. Neither compound is a validated
 activator/inhibitor of the proposed target, and neither is a drug
 candidate for aging. This document is written so that a laboratory can
@@ -211,7 +211,18 @@ pharmacology is potent: S1P1 EC50 ≈ 0.16 nM. Therefore:
   scaffold information, but not as drug repurposing.
 - A translationally interesting result requires potency in the
   low-nM range or below, or activity of the metabolite CC112273.
-  We recommend testing CC112273 as well if it can be obtained.
+  CC112273 is a required test compound, not an optional extra:
+  it accounts for 73% of circulating active exposure (CC1084037
+  15%, parent ozanimod only 6%), and in same-batch redocking it
+  scored stronger than the parent (median of 5 seeds, -9.68 vs
+  -9.18 kcal/mol; headline deep validation, 2026-12-24). Testing
+  the parent alone would miss the species that actually
+  circulates. Caveat: CC112273 free concentration is only about
+  0.039 nM, so even the strong-pass criterion EC50 <=100 nM is
+  roughly 2,500x free Cmax; an approved-dose repurposing
+  interpretation is therefore difficult to sustain. Tissue
+  distribution is large and intracellular free concentration is
+  unmeasured, so this is a caveat, not a proof of absence.
 
 **Netarsudil** is an eye drop (0.02%). After bilateral dosing for
 8 days, plasma netarsudil was below the 0.100 ng/mL quantification
@@ -221,6 +232,14 @@ a positive result would require a new systemic formulation and would
 still face on-target platelet toxicity (platelet lifespan is set by
 BCL-xL). The value of a positive result is a new BH3-groove chemotype
 with known human ocular safety, not a ready senolytic.
+
+The active metabolite AR-13503 must be tested alongside as a
+metabolite control. In same-batch redocking it scored about
+2.7 kcal/mol weaker than the parent (-9.73 vs -12.40 kcal/mol;
+headline deep validation, 2026-12-24), suggesting a substantial
+part of the docking signal comes from the ester portion that is
+removed in vivo. Only a parent-vs-metabolite comparison can
+decide whether the binding feature survives metabolism.
 
 **Palonosetron** is a 5-HT3 antagonist antiemetic, approved as a
 single 0.25 mg intravenous dose (and 0.5 mg oral capsules in some
@@ -264,7 +283,10 @@ supplier CoA (≥98%), single lot per compound where possible.
 - Readout: phosphorylation of a peptide substrate (e.g. AMARA/SAMS)
   via ADP-Glo, Kinase-Glo, or radiometric assay — laboratory's
   standard format.
-- Compounds: ozanimod, raltegravir, CC112273 if obtainable.
+- Compounds: ozanimod, CC112273 (required), raltegravir.
+  If CC112273 cannot be obtained, that fact must be stated as a
+  limitation of the result interpretation, since it is the
+  dominant circulating species.
   Range 1 nM–100 µM (covers both the exposure-relevant nM zone and
   the falsification µM zone). Check solubility/aggregation at the
   top concentrations (e.g. ±0.01% Triton X-100 counter-screen;
@@ -323,7 +345,12 @@ S1P effects will dominate. Separation strategies:
   recombinant human BCL-xL and a labeled BH3 peptide (BIM/Bak).
   A commercial BCL-XL TR-FRET kit exists (BPS Bioscience #50223,
   listed from $630 for 96 reactions at time of writing).
-- Compounds: netarsudil, doxazosin. Range 1 nM–100 µM.
+- Compounds: netarsudil, AR-13503 (metabolite control),
+  doxazosin. Range 1 nM–100 µM.
+- Metabolite decision rule: if only the parent binds and
+  AR-13503 does not, record that the ester portion is required
+  for binding as scaffold information, and treat the systemic
+  administration hypothesis as weakened.
   Aggregation counter-screen as in A1 (BH3-groove assays are
   aggregation-prone).
 - Positive controls: A-1155463 (Ki <0.01 nM reported; expect
