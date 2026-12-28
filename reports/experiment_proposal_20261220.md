@@ -2,7 +2,7 @@
 
 ## Ozanimod as a candidate AMPK activator, netarsudil as a candidate BCL-xL inhibitor, and appendix DOT1L inhibitor candidates palonosetron and bictegravir
 
-**Date:** 2026-12-27 (updated from 2026-12-20 version; metabolite test compounds added, pass criteria unchanged)
+**Date:** 2026-12-28 (updated from 2026-12-20 version; metabolite test compounds and localization/bypass audit checks added, pass criteria unchanged)
 **Status:** Hypothesis-stage proposal. Neither compound is a validated
 activator/inhibitor of the proposed target, and neither is a drug
 candidate for aging. This document is written so that a laboratory can
@@ -259,6 +259,21 @@ Therefore:
   not; an IC50 ≤1 µM would still need free-fraction correction
   before any exposure claim, and use outside HIV treatment is not
   proposed.
+
+Two further checks apply to every arm before any cellular or
+in-vivo interpretation (added 2026-12-28; they change no pass
+criterion and no hypothesis status). **Localization / access:**
+can the compound, or its active metabolite, actually reach the
+tissue, cell type and subcellular compartment where the target
+acts? A correct binding pose is irrelevant if the two never meet
+(formulation, distribution and compartment mismatches are the
+usual failure mode; netarsudil's eye-drop formulation above is
+the standing example). **Bypass signaling:** if the target is
+engaged, can a parallel or compensatory pathway restore the
+downstream output and nullify the effect? Where a known bypass
+exists, the cellular readouts in §2 should include the bypass
+node itself, so a negative cellular result can be attributed
+rather than merely recorded.
 
 ---
 
