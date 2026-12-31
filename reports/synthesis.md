@@ -1,9 +1,13 @@
 # 다섯 타깃 종합 정리 — NAMPT·mTOR·AMPK·BCL-xL·SIRT1 (+ 노화 되돌림 표적)
 
-**최종 갱신:** 2026-12-28 (ACMSD 스크리닝 반영, 트라조돈 부록 추가. 이 파일 `synthesis.md`가 종합 보고서 단일 정본이며, 이후 갱신은 날짜별 복사본을 새로 만들지 않고 이 파일을 제자리 수정한다. 이력은 git과 아래 변경 기록으로 남긴다. 기존 날짜 파일 `five_target_synthesis_20261223.md` 이하(`20261220`, `20261218`, `20261216`, `20261213`)는 동결 스냅샷으로 보존하며 삭제하지 않는다)  
+**최종 갱신:** 2026-12-31 (본문 가설 심층·추가 검증, 5차 조사 마감, 6차 조사와 MST1/2 게이트 반영. 본문 가설 2개·부록 지위 변경 없음. 이 파일 `synthesis.md`가 종합 보고서 단일 정본이며, 이후 갱신은 날짜별 복사본을 새로 만들지 않고 이 파일을 제자리 수정한다. 이력은 git과 아래 변경 기록으로 남긴다. 기존 날짜 파일 `five_target_synthesis_20261223.md` 이하(`20261220`, `20261218`, `20261216`, `20261213`)는 동결 스냅샷으로 보존하며 삭제하지 않는다)  
 **성격:** 기존 요약·보고서·데이터를 모은 간략한 종합 보고서다. 논문이 아니다.
 
 ## 변경 기록
+
+- 2026-12-31: 2026-12-24 본문 가설 심층 검증과 2026-12-27 추가
+  검증, 5차 조사 마감(HSD11B1·S6K1 게이트 실패), 6차 조사와
+  MST1/2 게이트 결과를 반영했다. 본문 가설 2개·부록 지위 불변.
 
 - 2026-12-28: 후보 감사 항목에 '위치·접근 가능성'과 '우회 신호
   가능성'을 명시 항목으로 추가했다(§5, 선정 감사표 도구, 실험
@@ -24,7 +28,7 @@
 
 ## 한 줄 결론
 
-현재 손에 있는 것은 검증된 약물이 아니라 **우선순위가 매겨진 가설 목록**이다. 상대적으로 가장 믿을 만한 순위는 AMPK와 BCL-xL에서 나왔고, NAMPT는 후보 간 내부 일관성은 있으나 프로토콜 자체의 변별력과 기능 분류가 약하며, SIRT1은 수치 일관성보다 타깃·대조군의 전제 자체가 논쟁적이라 해석 신뢰도가 가장 낮다. 어떤 화합물도 치료제 후보가 아니며, 아래에서는 “활성화제 후보” 또는 “저해제 후보”로만 부른다. 2026-12-16~18 후속 연구(§6)에서도 본문 가설 2개는 바뀌지 않았고, 독립 점수 방식은 본문 2개를 뒷받침하지 않았으며(반증도 아님), 실험실이 바로 시험할 수 있는 제안서를 만들어 공개했다. 2026-12-19~20 노화 되돌림 연구(§7)에서도 본문 가설 2개는 바뀌지 않았고, DOT1L에서 부록 후보 2개(팔로노세트론·빅테그라비르)가 추가됐으며, SIRT6는 스크리닝까지 마쳤으나 후보가 없고 HDAC1/2는 스크리닝하지 않기로 했다. 2026-12-22~23 되돌림 표적 2차 조사와 15-PGDH 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 에제티미브가 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-23~24 p38α 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 옥사프로진이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-24 되돌림 표적 3차 조사와 KAT7 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 벨주티판이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-25~26 되돌림 표적 4차 조사와 NOTUM 완화 기준 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 에피나스틴이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-27~28 되돌림 표적 5차 조사와 ACMSD 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 트라조돈이 신뢰도 낮은 부록 후보로 추가됐다(1순위 STING1은 게이트 5/5이나 판별력 AUC 0.665로 스크리닝하지 않았다).
+현재 손에 있는 것은 검증된 약물이 아니라 **우선순위가 매겨진 가설 목록**이다. 상대적으로 가장 믿을 만한 순위는 AMPK와 BCL-xL에서 나왔고, NAMPT는 후보 간 내부 일관성은 있으나 프로토콜 자체의 변별력과 기능 분류가 약하며, SIRT1은 수치 일관성보다 타깃·대조군의 전제 자체가 논쟁적이라 해석 신뢰도가 가장 낮다. 어떤 화합물도 치료제 후보가 아니며, 아래에서는 “활성화제 후보” 또는 “저해제 후보”로만 부른다. 2026-12-16~18 후속 연구(§6)에서도 본문 가설 2개는 바뀌지 않았고, 독립 점수 방식은 본문 2개를 뒷받침하지 않았으며(반증도 아님), 실험실이 바로 시험할 수 있는 제안서를 만들어 공개했다. 2026-12-19~20 노화 되돌림 연구(§7)에서도 본문 가설 2개는 바뀌지 않았고, DOT1L에서 부록 후보 2개(팔로노세트론·빅테그라비르)가 추가됐으며, SIRT6는 스크리닝까지 마쳤으나 후보가 없고 HDAC1/2는 스크리닝하지 않기로 했다. 2026-12-22~23 되돌림 표적 2차 조사와 15-PGDH 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 에제티미브가 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-23~24 p38α 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 옥사프로진이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-24 되돌림 표적 3차 조사와 KAT7 조건부 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 벨주티판이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-25~26 되돌림 표적 4차 조사와 NOTUM 완화 기준 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 에피나스틴이 신뢰도 낮은 부록 후보로 추가됐다. 2026-12-27~28 되돌림 표적 5차 조사와 ACMSD 스크리닝(§8)에서도 본문 가설 2개는 바뀌지 않았고, 트라조돈이 신뢰도 낮은 부록 후보로 추가됐다(1순위 STING1은 게이트 5/5이나 판별력 AUC 0.665로 스크리닝하지 않았다). 2026-12-24 심층 검증과 2026-12-27 추가 검증에서도 본문 가설 2개는 유지됐다. 오자니모드는 대사체 신호 유지로 조금 강해졌다가 GNINA 자세 생성에서 1위 모드가 어긋나 다시 좁혀졌고, 네타르수딜은 대사체 약화로 조금 약해졌다가 자세 재현과 BCL 계열 선택성 방향 일치로 일부 회복됐다. 계산 축은 사실상 소진됐고 다음 판별은 효소 실험에서만 나온다.
 
 ## 1. 타깃별 프로토콜 품질과 순위 신뢰도
 
@@ -149,6 +153,25 @@ exhaustiveness 32, AUC 신뢰구간, MM-GBSA 재현성; 상세
    커졌고, 점안 제형의 전신 도달 장벽과 혈소판 감소 독성은
    그대로다. 2026-12-19 DOT1L 스크리닝에서도 원 13위
    (−9.364, 잔차 49위)에 들어, 비특이 신호 우려가 이어진다(§7.3).
+
+### 본문 가설 검증 이력 (2026-12-24 심층 검증·2026-12-27 추가 검증)
+
+- **오자니모드:** 활성 대사체 CC112273(노출 73%) 도킹 −9.68로
+  모체 −9.18보다 강해 체내 실제 물질에서도 신호가 유지됐다
+  (2026-12-24). 다만 GNINA 자체 자세 생성에서는 오자니모드와
+  CC112273 모두 Vina 모드를 1위로 고르지 못했고(1위 RMSD
+  4.76·9.33Å, CNNaffinity 6.28·6.06) 근거가 좁혀졌다
+  (2026-12-27). 약한 활성 대조군도 같은 축에서 무너져 도구
+  한계 안에서 읽으며, 면역억제 장벽과 승인 용량 노출 한계는
+  그대로다. 상세: `headline_deep_validation_20261224.md`,
+  `headline_additional_validation_20261227.md`.
+- **네타르수딜:** 활성 대사체 AR-13503이 모체보다
+  2.7 kcal/mol 약해 에스터 부분이 신호의 상당 부분을 만든다는
+  약화가 있었다(2026-12-24). 다만 GNINA 1위 자세가 Vina
+  자세를 0.53Å로 재현했고(CNNscore 0.942), MCL-1보다
+  BCL-xL에서 2.9–3.6 kcal/mol 강해 BCL-2 대비 선택성 방향과
+  일치했다(2026-12-27). 방향 근거로만 읽으며, 점안 제형·
+  혈소판 독성 장벽은 그대로다.
 
 ### 부록으로 내리는 가설
 
@@ -529,7 +552,7 @@ SIRT6·HDAC1/2의 음성 결론은 검증 불가능한 가설에 남의 시간�
 그대로이며, 다음 가치는 새 표적 확장이 아니라 실험 결과나
 더 나은 독립 방식에서 나온다.
 
-## 8. 되돌림 표적 2·3·4·5차 조사와 15-PGDH·p38α·KAT7·NOTUM·ACMSD (2026-12-22~28)
+## 8. 되돌림 표적 2·3·4·5·6차 조사와 15-PGDH·p38α·KAT7·NOTUM·ACMSD·MST1/2 (2026-12-22~30)
 
 이미 다룬 표적을 제외한 2차 조사에서 15-PGDH(HPGD) 저해를
 1순위로 골랐다. 늙은 생쥐에서 저해제로 근육 질량·힘·운동
@@ -618,6 +641,33 @@ Vinardo 약함, 항우울제 만성 장벽, 직접 결합 문헌 부재,
 `acmsd_feasibility_20261228.md`,
 `acmsd_screening_20261228.md`.
 
+5차 조사의 나머지 두 표적은 게이트에서 막혔다. 3순위
+HSD11B1은 게이트 엄격 0/5(1위 RMSD 2.88–2.93Å), 전체
+AUC 0.760이나 강한 활성 판별이 약했고 뇌·인지 한정 근거와
+HPA 보상·HSD11B2 선택성 장벽이 남아 스크리닝하지 않았다.
+4순위 S6K1도 게이트 엄격 0/5(정답 자세가 전 시드 2위),
+AUC 0.685로 신뢰구간이 무작위를 포함해 스크리닝하지 않았다.
+이로써 5차 조사 4개 중 ACMSD만 부록 후보를 냈고 나머지는
+도구 한계로 막혔으며, 표적 자체의 부정으로 읽지 않는다.
+상세: `hsd11b1_feasibility_20261228.md`,
+`s6k1_feasibility_20261228.md`.
+
+6차 조사에서는 표적 등록부가 53개에서 68개로 늘었다.
+1순위 MST1/2 저해는 23개월 생쥐 기억 회복 근거가 있으나
+종양·면역 장벽으로 단기·간헐 투여 가설로만 성립하고 기대치는
+부록 수준이다. 2순위 ERR와 3순위 AdipoR은 작용제라 결합이
+활성화를 뜻하지 않는 한계가 있고, 4순위 IGF1R은 프리프린트
+근거와 선택성 장벽이 남으며, 나머지 11개는 보류했다.
+MST1/2 게이트는 엄격 5/5(1위 RMSD 약 0.31Å), 판별력
+AUC 0.800이었으나 측정 비활성 패널 대비 선택성 AUC 0.597로
+사전 우려 기준 0.7 미만이라, 점수가 MST1 특이 결합을 약하게만
+가린다. 조건 없는 스크리닝은 비권고로 기록하고 스크리닝
+여부는 별도 결정으로 남긴다. 동물 근거 화합물 XMU-MP-1이
+MST1/2 외 다른 키나아제도 저해한다는 보고가 있어 근거 귀속이
+완전하지 않다는 유의점도 남는다. 본문 가설 2개는 바뀌지
+않았다. 상세: `rejuvenation_targets6_20261230.md`,
+`mst12_feasibility_20261230.md`.
+
 ## 원본 자료
 
 - NAMPT: `nampt_rear_channel/nampt_rear_channel_summary.md`, `rescoring_20261211.md`, `decoy_enrichment_20261211.md`, `nam_free_docking_20261212.md`, `mm_gbsa_20261212.md`, `nampt_expansion_20261215.md`, `nampt_sirt1_new_candidates_validation_20261216.md`
@@ -625,6 +675,6 @@ Vinardo 약함, 항우울제 만성 장벽, 직접 결합 문헌 부재,
 - AMPK: `ampk_4CFE_summary.md`, `ampk_vinardo_20261212.md`, `decoy_enrichment_ampk_20261213.md`, `mm_gbsa_ampk_20261213.md`, `ampk_expansion_20261213.md`, `ampk_new_candidates_validation_20261214.md`
 - BCL-xL: `bclxl_4QVX_summary.md`, `bclxl_vinardo_20261212.md`, `mm_gbsa_bclxl_sirt1_20261213.md`, `decoy_enrichment_bclxl_sirt1_20261213.md`, `bclxl_expansion_20261214.md`, `bclxl_mtor_new_candidates_validation_20261215.md`
 - SIRT1: `sirt1_4ZZJ_summary.md`, `sirt1_vinardo_20261213.md`, `mm_gbsa_bclxl_sirt1_20261213.md`, `decoy_enrichment_bclxl_sirt1_20261213.md`, `sirt1_expansion_20261215.md`, `nampt_sirt1_new_candidates_validation_20261216.md`
-- 공통: `srt1720_conformers_20261212.md`, `target_survey_20261211.md`, `top3_additional_validation_20261216.md`, `audit_20261216.md`, `audit_remediation_20261216.md`
-- 되돌림 연구: `rejuvenation_targets_20261219.md`, `sirt6_screening_20261219.md`, `tool_search_sirt6_20261219.md`, `sirt6_pose_method_20261219.md`, `sirt6_screening_result_20261220.md`, `dot1l_screening_20261219.md`, `hdac12_feasibility_20261220.md`, `rejuvenation_targets2_20261222.md`, `hpgd_feasibility_20261222.md`, `hpgd_screening_20261222.md`, `p38a_feasibility_20261223.md`, `p38a_screening_20261223.md`, `rejuvenation_targets3_20261224.md`, `kat7_feasibility_20261224.md`, `kat7_screening_20261224.md`, `rejuvenation_targets4_20261225.md`, `notum_feasibility_20261226.md`, `notum_screening_20261226.md`, `rejuvenation_targets5_20261227.md`, `sting1_feasibility_20261227.md`, `acmsd_feasibility_20261228.md`, `acmsd_screening_20261228.md`
+- 공통: `srt1720_conformers_20261212.md`, `target_survey_20261211.md`, `top3_additional_validation_20261216.md`, `audit_20261216.md`, `audit_remediation_20261216.md`, `headline_deep_validation_20261224.md`, `headline_additional_validation_20261227.md`
+- 되돌림 연구: `rejuvenation_targets_20261219.md`, `sirt6_screening_20261219.md`, `tool_search_sirt6_20261219.md`, `sirt6_pose_method_20261219.md`, `sirt6_screening_result_20261220.md`, `dot1l_screening_20261219.md`, `hdac12_feasibility_20261220.md`, `rejuvenation_targets2_20261222.md`, `hpgd_feasibility_20261222.md`, `hpgd_screening_20261222.md`, `p38a_feasibility_20261223.md`, `p38a_screening_20261223.md`, `rejuvenation_targets3_20261224.md`, `kat7_feasibility_20261224.md`, `kat7_screening_20261224.md`, `rejuvenation_targets4_20261225.md`, `notum_feasibility_20261226.md`, `notum_screening_20261226.md`, `rejuvenation_targets5_20261227.md`, `sting1_feasibility_20261227.md`, `acmsd_feasibility_20261228.md`, `acmsd_screening_20261228.md`, `hsd11b1_feasibility_20261228.md`, `s6k1_feasibility_20261228.md`, `rejuvenation_targets6_20261230.md`, `mst12_feasibility_20261230.md`
 - 후속 연구: `analog_search_20261216.md`, `scaffold_hopping_20261217.md`, `independent_scoring_20261217.md`, `new_target_20261217.md`, `gls1_cd38_feasibility_20261218.md`, `cd38_filter_test_20261218.md`, `gls1_screening_20261218.md`, `experiment_proposal_20261218.md`, `lessons_classification_20261218.md`
